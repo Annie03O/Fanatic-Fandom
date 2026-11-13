@@ -10543,6 +10543,72 @@ tags: [
                     shortDesc: "Sandy Cohen and Rebecca Bloom share a long, complicated history that began in their college days, well before the events of The O.C., when they were deeply in love and engaged. Both were passionate activists in the early 1980s, but a protest movement they were part of turned tragic when a fire broke out in a research lab, killing a lab assistant, and Rebecca was accused of starting it. Rather than stand trial, she went on the run and vanished, leaving behind her life and Sandy, who was haunted by the incident for years. His unresolved feelings resurface when she unexpectedly returns to Newport Beach in Season 2.",
                     card: true
                    },
+
+                  //  Friends
+                  {
+                    id: generateId("Sandy and Jimmy"),
+                    type: "Friendship",
+                    kindOfFriendship: "Normal",
+                    characters: [
+                      {
+                        content: {
+                          id: SandyCohen_ID,
+                          label: SandyCohen_fullName,
+                          gender: "M",
+                        },
+                      },
+                      {
+                        content: {
+                          id: JimmyCooper_ID,
+                          label: "Jimmy Cooper",
+                          gender: "M"
+                        },
+                      },
+                    ],
+                   },
+                   {
+                    id: generateId("Sandy and Julie"),
+                    type: "Friendship",
+                    kindOfFriendship: "Normal",
+                    characters: [
+                      {
+                        content: {
+                          id: SandyCohen_ID,
+                          label: SandyCohen_fullName,
+                          gender: "M",
+                        },
+                      },
+                      {
+                        content: {
+                          id: JulieCooper_ID,
+                          label: JulieCooper_fullName,
+                          gender: "F"
+                        },
+                      },
+                    ],
+                  },
+                   {
+                    id: generateId("Sandy and Rachel"),
+                    type: "Friendship",
+                    kindOfFriendship: "Normal",
+                    characters: [
+                      {
+                        content: {
+                          id: SandyCohen_ID,
+                          label: SandyCohen_fullName,
+                          gender: "M",
+                        },
+                      },
+                      {
+                        content: {
+                          id: generateId("Rachel Hoffman"),
+                          label: "Rachel Hoffman",
+                          gender: "F"
+                        },
+                      },
+                    ],
+                  },
+                  
               // Julie
                 // Romances
                   {
