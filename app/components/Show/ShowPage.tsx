@@ -53,12 +53,25 @@ const ShowPage = ({genre}: ShowPageProps) => {
                 
                 <h1 className="text-4xl">{series.title}</h1>
                 <section className="flex flex-col-reverse md:flex-row w-full ml-2">
-                    <section className="grid grid-cols-12 col-start-1 col-span-12 row-start-1 row-span-10  h-fit  w-full">
-                       <section className="col-start-1 md:row-start-1 col-span-10">
+                    <section className="grid grid-cols-12 col-start-1 col-span-12 row-start-1 row-span-10  h-fit  w-full border">
+                       <section className="col-start-1 md:row-start-1 col-span-10 border">
                           <h2 className="text-3xl">Plot</h2>
                           <span className="block">{series.plot}</span>
                        </section>
-                       <section className="col-start-1 lg:row-start-3 lg:row-span-5  col-span-10 lg:col-span-6 w-full flex flex-col justify-center items-center gap-3">
+                       <section className={
+                        `
+                           lg:row-start-3 
+                           lg:row-span-5  
+                           col-span-10 
+                           ${seasons.length > 1 ? "lg:col-span-6" : "col-start-2"}  
+                           w-full 
+                           flex 
+                           flex-col 
+                           justify-center 
+                           items-center 
+                           gap-3
+                        `
+                        }>
                           <CharacterPortals genre={genre} show={series} page={false}/>
                            {seasons.length > 1 && series.related ? <SoundtrackPortals genre={genre} page={false} type="soundtrack" show={series} /> : ""}
                        </section>
