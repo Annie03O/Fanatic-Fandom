@@ -29,28 +29,21 @@ export function convertToCharacterInfobox(show: Show, character: Character) {
         relatedCharacters(relationship).find((person) => person.id !== character.id)?.label,
     }))
     .filter((relationship, index, relationships) => {
-      const key = relationship.id ?? [
-        relationship.type,
-        relationship.family,
-        relationship.romantic,
-        relationship.kindOfFriendship,
-        relationship.name,
-        relatedCharacters(relationship).map((person) => person.id).sort().join(","),
+      const keyOf = (r: Relationship) => r.id ?? [
+        r.type,
+        r.family,
+        r.typeOfFamily,
+        r.half,
+        r.romantic,
+        r.kindOfFriendship,
+        r.name,
+        r.gender,
+        r.older,
+        relatedCharacters(r).map((person) => person.id).sort().join(","),
       ].join("|");
 
-      return relationships.findIndex((candidate) => {
-        const candidateKey = candidate.id ?? [
-          candidate.type,
-          candidate.family,
-          candidate.romantic,
-          candidate.kindOfFriendship,
-          candidate.name ??
-            relatedCharacters(candidate).find((person) => person.id !== character.id)?.label,
-          relatedCharacters(candidate).map((person) => person.id).sort().join(","),
-        ].join("|");
-
-        return candidateKey === key;
-      }) === index;
+      const key = keyOf(relationship);
+      return relationships.findIndex((candidate) => keyOf(candidate) === key) === index;
     });
 
     type KindOfFriendship = "Normal" | "Close" | "Best Friend" | "Mentor" | "Father Figure";

@@ -8073,6 +8073,7 @@ tags: [
               older: true,
               extended: true,
               ifExtended: "Maternal",
+              gender: "F",
               dead: true
             },
             {
@@ -8511,11 +8512,35 @@ tags: [
         },
         minorRelationships: [
           {
-            name: "Unnamed older brother",
+            name: "Unnamed",
             type: "Family",
             typeOfFamily: "Biological",
             family: "Sibling",
+            gender: "M",
             older: true
+          },
+          {
+            name: "Unnamed",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Sibling",
+            gender: "F",
+            older: true
+          },
+          {
+            name: "Hailey Nichol",
+            type: "Family",
+            typeOfFamily: "In-Law",
+            family: "Sibling",
+            gender: "F",
+          },
+          {
+            name: "Lindsey Gardner",
+            type: "Family",
+            typeOfFamily: "In-Law",
+            half: "Paternal",
+            family: "Sibling",
+            gender: "F",
           },
         ],
         promo: true,
@@ -10419,6 +10444,51 @@ tags: [
                     ],
                    },
                    
+                  //  Romances
+                  {
+                    id: generateId("Sandy and Kirsten"),
+                    type: "Romantic",
+                    family: "Spouse",
+                    romantic: "Wife/Husband",
+                    started: ["1984"],
+                    characters: [
+                      {
+                        content: {
+                          id: SandyCohen_ID,
+                          label: SandyCohen_fullName,
+                          gender: "M",
+                        },
+                      },
+                      {
+                        content: {
+                          id: KirstenCohen_ID,
+                          label: "Kirsten " + Cohen_Name,
+                          gender: "F"
+                        },
+                      },
+                    ],
+                   },
+                   {
+                    id: generateId("Sandy and Rebecca"),
+                    type: "Romantic",
+                    romantic: "Ex-Fiancé",
+                    characters: [
+                      {
+                        content: {
+                          id: SandyCohen_ID,
+                          label: SandyCohen_fullName,
+                          gender: "M",
+                        },
+                      },
+                      {
+                        content: {
+                          id: generateId("Rebebecca Bloom"),
+                          label: "Rebebecca Bloom",
+                          gender: "F"
+                        },
+                      },
+                    ],
+                   },
               // Julie
                 // Romances
                   {
