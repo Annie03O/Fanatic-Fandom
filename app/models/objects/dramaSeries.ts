@@ -10587,7 +10587,7 @@ tags: [
                       },
                     ],
                   },
-                   {
+                  {
                     id: generateId("Sandy and Rachel"),
                     type: "Friendship",
                     kindOfFriendship: "Normal",
@@ -10608,7 +10608,58 @@ tags: [
                       },
                     ],
                   },
-                  
+              // Kirsten
+                // Family
+                    {
+                      id: generateId("Caleb and Julie"),
+                      type: "Family",
+                      typeOfFamily: "Biological",
+                      family: "Parent/Child",
+                      characters: [
+                        {
+                          content: {
+                            id: KirstenCohen_ID,
+                            label: KirstenCohen_fullName,
+                            gender: "F",
+                          },
+                          older: false
+                        },
+                        {
+                          content: { 
+                            id: CalebNichols_ID,
+                            label: CalebNichols_fullName,
+                            gender: "M"
+                          },
+                          older: true
+                        },
+                      ],
+                  },
+                  {
+                      id: generateId("Kirsten and Julie"),
+                      type: "Family",
+                      typeOfFamily: "Step",
+                      kindOfFriendship: "Best Friend",
+                      family: "Parent/Child",
+                      characters: [
+                        {
+                          content: {
+                            id: KirstenCohen_ID,
+                            label: KirstenCohen_fullName,
+                            gender: "F",
+                          },
+                          older: false
+                        },
+                        {
+                          content: { 
+                            id: JulieCooper_ID,
+                            label: JulieCooper_fullName,
+                            gender: "F"
+                          },
+                          older: true
+                        },
+                      ],
+                  },
+                    
               // Julie
                 // Romances
                   {

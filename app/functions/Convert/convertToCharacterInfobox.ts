@@ -69,6 +69,8 @@ export function convertToCharacterInfobox(show: Show, character: Character) {
     .filter((f): f is string => Boolean(f));
   
   type Family = "Parent/Child" | "Sibling" | "Cousin" | "Grandparent/Grandchild" | "Pibling/Nibling" | "Spouse";
+
+  type TypeOfFamily = "Biological" | "Adoptive" | "Step" | "In-Law" | "God" | "Half";
   
   const familyRank: Record<Family, number> = {
     "Parent/Child": 1, 
@@ -79,10 +81,20 @@ export function convertToCharacterInfobox(show: Show, character: Character) {
     "Spouse": 0
   }
 
-  const rankOfFamily = (r: Relationship) =>
-    r.family ? familyRank[r.family] : Number.MAX_SAFE_INTEGER
+  const typeOfFamilyRank: Record<TypeOfFamily, number> = {
+    "Biological": 0,
+    "Half": 1,
+    "Adoptive": 2,
+    "Step": 3,
+    "In-Law": 4,
+    "God": 5
+  }
 
-  const relsFamily = [...rels].sort((a,b) => rankOfFamily(a) - rankOfFamily(b))
+  const rankOfType = (r: Relationship) => 
+    r.typeOfFamily ? typeOfFamilyRank[r.typeOfFamily] : Number.MIN_SAFE_INTEGER
+
+
+  const relsFamily = [...rels].sort((a,b) => rankOfType(a) - rankOfType(b))
 
   const family = relsFamily
     .map((relationship) => {
