@@ -10,7 +10,6 @@ export const TeenPage = () => {
       <article className="flex flex-wrap w-[90%] p-2 gap-10 items-center justify-center">
      
       {seriesBetaWithSlug.items
-        .filter((i) => i.tags?.some((tag) => tag.toLowerCase() === "drama" || tag.toLowerCase() === "teen drama" || tag.toLowerCase() === "soap opera"))
         .map((i) => {
         
           return <ShowPortal key={i.slug} show={i} genre={i.genre} title={i.slug}/>
