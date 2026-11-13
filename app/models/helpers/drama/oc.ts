@@ -265,9 +265,14 @@ export var OC_ID = generateId(OC_Title);
          export var ocS2Ep4_Title = "The New Era"
          export var ocS2Ep4_ID = generateId(OC_Title + ocS2Ep4_Title)
 
+      //  Ep 11
+         export var ocS2Ep11_Title =  "The Second Chance"
+         export var ocS2Ep11_ID = generateId(OC_Title + ocS2Ep11_Title)
+
+
       //  Ep 12
          export var ocS2Ep12_Title =  "The Lonely Hearts Club"
-         export var ocS2Ep12_ID = generateId(OC_Title + ocS2Ep4_Title)
+         export var ocS2Ep12_ID = generateId(OC_Title + ocS2Ep12_Title)
 
 
         // Ep 14   

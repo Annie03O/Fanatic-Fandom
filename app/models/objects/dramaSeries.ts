@@ -47,7 +47,7 @@ import {
   ocS1Ep7_Title, 
   ocS1Ep9_ID, 
   ocS1Ep9_Title, 
-  ocS2_ID, ocS2Ep12_ID, ocS2Ep12_Title, ocS2Ep14_ID, ocS2Ep14_Title, ocS2Ep16_ID, ocS2Ep16_Title, ocS2Ep18_ID, ocS2Ep18_Title, ocS2Ep1_ID, 
+  ocS2_ID, ocS2Ep11_ID, ocS2Ep12_ID, ocS2Ep12_Title, ocS2Ep14_ID, ocS2Ep14_Title, ocS2Ep16_ID, ocS2Ep16_Title, ocS2Ep18_ID, ocS2Ep18_Title, ocS2Ep1_ID, 
   ocS2Ep1_Title, 
   ocS2Ep20_ID, 
   ocS2Ep20_Title, 
@@ -8510,6 +8510,38 @@ tags: [
             ocS3_ID
           ]
         },
+        personality: "Sandy Cohen is a down-to-earth idealist who never quite sees himself as one of Newport’s elite, despite living there and marrying “Newpsie” Kirsten. Raised in a blue-collar, single-parent household in the Bronx, he shares Julie Cooper’s outsider roots but, unlike her, keeps his distance from the community’s shallow, materialistic and pampered culture. He is openly scornful of it, famously dismissing Harbor School teachers as “preppy little savages” and the housewives’ gatherings as “Newpsie Conventions.” At home, he is the easy-going parent whose “hippie parenting” style often clashes with Kirsten’s firmer approach, as he prefers to let his children learn from the consequences of their own mistakes.",
+        characterArc: [
+          { 
+            seasonNumber: 1,
+            summary: [
+              "Sandy’s relationship with his wife, Kirsten, and their only son, Seth, is largely stable, though it isn’t free of occasional friction. Lingering issues of trust and jealousy resurface around Kirsten’s childhood sweetheart, Jimmy Cooper, who also happens to be their next-door neighbor.",
+              "Sandy leaves the Public Defender’s Office for private practice at Patridge, Savage and Khan, joining his former District Attorney’s office colleague, Rachel Hoffman. Rachel soon becomes a source of tension in his marriage when Kirsten finds the two sharing a drink one evening, a night Sandy was supposed to be at a meeting. Later, the pair work together on a case against Caleb’s company, the Newport Group, and Caleb accuses them of having an affair, pointing to the long hours they spend together. Shortly afterward, while the two are working late at Rachel’s apartment, she makes a pass at him, which he rejects. Sandy and Kirsten then try to set Rachel up with the newly divorced Jimmy, but the match never takes.",
+            ]
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "In season 2, Sandy reunites with his first love, Rebecca Bloom, the daughter of his old Berkeley professor, Max Bloom. Rebecca is wanted by the FBI for a subversive act she committed twenty years earlier, and Sandy helps her hide in Newport, first so she can see her dying father, then so he can defend her in court. The two grow close, aided by Sandy’s silence with his wife, and they share a kiss. The episode remains isolated, however. Sandy chooses to stay with Kirsten, and Rebecca is forced to flee, disappearing for good.",
+              "Unfortunately, the problems in Sandy’s marriage are not resolved. His flirtation with Rebecca contributes to Kirsten’s growing drinking problem, and the distance between the couple leads her to nearly have an affair with Carter Buckley, the editor hired for Newport Living, the magazine run by Kirsten and Julie. Carter is a political activist whom Sandy immediately befriends, but Kirsten develops a strong emotional bond with him, though he leaves before anything happens. His departure plunges Kirsten into a deep depression, which culminates in the death of her father, Caleb Nichol. Despite Sandy staying close to her through this difficult time, Kirsten’s drinking spirals out of control after the funeral. The entire Cohen family and Kirsten’s sister, Hailey, then stage an intervention and put her in rehab.",
+            ]
+          },
+          {
+            seasonNumber: 3,
+            summary: [
+              "In season 3, after Caleb's death Sandy took over management and ownership of the Newport Group. However being The CEO of Newport and the underhanded business dealings neccessary to survive have proven a test for Sandy's character. This leads to a very rough patch with his family. On the night that he is elected \"Man of the Year\" he says he cannot accept the award and decides to devote himself to his family.",
+            ],
+          },
+          {
+            seasonNumber: 4,
+            summary: [
+              "In season 4, Sandy helps Ryan sort things out with Kevin Volchok, who was responsible for Marissa’s death. Kevin is also the one who talks Ryan into helping Taylor Townsend, who is in the middle of a divorce from her French husband, Henri-Michel de Momourant.",
+              "Later in the season, Sandy bumps into a stranger at the New Year’s Eve party and investigates further. The man turns out to be Ryan’s biological father, Frank Atwood, whom Sandy then meets. Frank wants to see Ryan, and when Sandy passes the message along, Ryan refuses. Frank then tells Sandy that he has cancer, so Kirsten invites him to dinner, though Sandy remains suspicious. It is later revealed that Frank lied in a last-ditch attempt to see Ryan, and Sandy punches him in front of everyone.",
+              "Sandy also helps prepare Kirsten’s fortieth birthday. He finds a mail truck identical to the one they lived in during their Berkeley days, while his real present is two first-class tickets around the world. As he tells a stunned Kirsten about the trip, she announces that she is pregnant. After an earthquake hits Newport Beach, Sandy finds Kirsten on the ground and tries to help her up, but falling objects around them make it difficult. At the hospital, the couple learns they are having a daughter.",
+              "Six months later, Sandy and Kirsten move back to Berkeley, into the house where they raised Seth. It is there that Seth and Ryan’s sister, Sophie Rose Cohen, begins her life. In the flashforward set five years later, Sandy is a law professor at UC Berkeley.",
+            ]
+          }
+        ],
         minorRelationships: [
           {
             name: "Unnamed",
@@ -10451,6 +10483,16 @@ tags: [
                     family: "Spouse",
                     romantic: "Wife/Husband",
                     started: ["1984"],
+                    imgUrl: {
+                      src: "https://i.pinimg.com/474x/e3/d4/d9/e3d4d9c06babafc4cdb4cbe1e1193abf.jpg",
+                      alt: "Picture of Sandy and Kirsten.",
+                      pageId: [
+                        OC_ID,
+                        SandyCohen_ID,
+                        KirstenCohen_ID
+                      ],
+                    },
+                    shortDesc: "Sandy and Kirsten are happily married with three children. Throughout the show, the couple tackles numerous of struggles both in their relationship and professionally, but in the end they always work it out.",
                     characters: [
                       {
                         content: {
@@ -10467,11 +10509,21 @@ tags: [
                         },
                       },
                     ],
+                    card: true,
                    },
                    {
                     id: generateId("Sandy and Rebecca"),
                     type: "Romantic",
                     romantic: "Ex-Fiancé",
+                    imgUrl: {
+                      src: "https://i.redd.it/8a69lhsgtp5c1.jpeg",
+                      alt: "Sandy and Rebecca are walking on the pier.",
+                      pageId: [
+                        OC_ID,
+                        ocS2_ID,
+                        ocS2Ep11_ID
+                      ]
+                    },
                     characters: [
                       {
                         content: {
@@ -10482,12 +10534,14 @@ tags: [
                       },
                       {
                         content: {
-                          id: generateId("Rebebecca Bloom"),
-                          label: "Rebebecca Bloom",
+                          id: generateId("Rebecca Bloom"),
+                          label: "Rebecca Bloom",
                           gender: "F"
                         },
                       },
                     ],
+                    shortDesc: "Sandy Cohen and Rebecca Bloom share a long, complicated history that began in their college days, well before the events of The O.C., when they were deeply in love and engaged. Both were passionate activists in the early 1980s, but a protest movement they were part of turned tragic when a fire broke out in a research lab, killing a lab assistant, and Rebecca was accused of starting it. Rather than stand trial, she went on the run and vanished, leaving behind her life and Sandy, who was haunted by the incident for years. His unresolved feelings resurface when she unexpectedly returns to Newport Beach in Season 2.",
+                    card: true
                    },
               // Julie
                 // Romances
