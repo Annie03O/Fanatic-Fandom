@@ -50,6 +50,8 @@ const ShowPage = ({genre}: ShowPageProps) => {
 
     document.title = series.title;
     
+    console.log(season?.episodeBreakdown);
+    
     
     
 
@@ -81,7 +83,7 @@ const ShowPage = ({genre}: ShowPageProps) => {
                                   )}
                               </section>
                        
-                {episodes.length > 0 && (
+                {seasons.length === 1 && season?.episodeBreakdown ? season.episodeBreakdown.length > 0 && (
                     <section className="col-span-10 col-start-1 lg:row-start-8 ">
                         <span className="flex gap-3 items-center">
                             <h1 className="text-3xl ml-2">Episodes</h1>
@@ -107,7 +109,7 @@ const ShowPage = ({genre}: ShowPageProps) => {
                         </section>
 
                     </section>
-                )}
+                ) : null}
                     </section>
                     <section className="md:w-[50%] lg:w-[27%] border border-white border-4 mr-3">
                         <Infobox show={series} type="Show" posterUrl={series.posterUrl.src}/>
