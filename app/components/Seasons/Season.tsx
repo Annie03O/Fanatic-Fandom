@@ -24,7 +24,7 @@ type Props = {
   slug: string;
 };
 
-const EMPTY_EPISODES: SeasonData["episodeBreakdown"] = [];
+export const EMPTY_EPISODES: SeasonData["episodeBreakdown"] = [];
 
 function Season({ season, genre, slug }: Props) {
   const episodeBreakdownList = season.episodeBreakdown ?? EMPTY_EPISODES;

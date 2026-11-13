@@ -6,11 +6,12 @@ import { ShowInfobox as Infobox } from "./ShowInfobox";
 import { Show } from "../../models/types/structure/Show";
 import SoundtrackPortals from "../Music/SoundtrackPortals";
 import RelatedPortal from "../RelatedPortal";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { SoundtrackBreakDown } from "../Music/SoundtrackBreakdown";
 import { MoviePortal } from "../Movies/MoviePortal";
 import { EpisodeBreakdownComponent } from "@/app/models/objects/EpisodeBreakdownComponent";
 import { slugCatalog } from "@/app/models/objects/slugCatalog";
+import { EMPTY_EPISODES } from "../Seasons/Season";
 
 type ShowPageProps = {
     genre:  Genre;
@@ -20,33 +21,60 @@ const ShowPage = ({genre}: ShowPageProps) => {
     const {slug} = useParams<{slug: string}>();
     const [showEpisodes, setShowEpisodes ] = useState(false);
     const [showSoundtrack, setShowSoundtrack ] = useState(false);
-
+    const [selectedEpisode, setSelectedEpisode] = useState<number | null>(null);
+    const [expand, setExpand] = useState(false);
+    
+    
     let series: Show | undefined;
-
+    
     slugCatalog.map((i) => {
         if (genre === i.genre) {
             series = i.item.items.find((s) => s.slug === slug)
         }
     })
-
+    
     if (series === undefined) return null;
     
     const relatedShow = series?.related?.[0] as { title?: string; id?: string } | undefined;
-
+    
     const seasons = series?.seasons ?? [];
     const season = seasons.find((s) => s.id);
     if (seasons === undefined) {
-      console.error("Season is undefined");
-      return null;
+        console.error("Season is undefined");
+        return null;
     }
     
     const movies = series?.movies ?? [];
     
     if (!series) return <section>Series not found</section>
 
+    if (season === undefined)return console.error("Season not found");
+    
+    
     document.title = series.title;
-       
+    
+    const episodeBreakdownList = season.episodeBreakdown ?? EMPTY_EPISODES;
 
+    const episodes = useMemo(() => {
+      const episodeNumbers = episodeBreakdownList.flatMap((episode) =>
+        Array.isArray(episode.episodeNumber)
+          ? episode.episodeNumber
+          : [episode.episodeNumber],
+      );
+      return Array.from(new Set(episodeNumbers)).sort((a, b) => a - b);
+    }, [episodeBreakdownList]);
+    
+    const visibleEpisodes = useMemo(() => {
+       if (selectedEpisode === null) return episodeBreakdownList;
+       return episodeBreakdownList.filter((episode) =>
+         Array.isArray(episode.episodeNumber)
+           ? episode.episodeNumber.includes(selectedEpisode)
+           : episode.episodeNumber === selectedEpisode,
+       );
+  }, [episodeBreakdownList, selectedEpisode]);
+
+
+    
     return (
         <main className="flex flex-col ">
             <article className=" text-[#d1c3e3] md:w-full p-1 flex flex-col">            
@@ -89,13 +117,37 @@ const ShowPage = ({genre}: ShowPageProps) => {
                               </section>
                        
                 {seasons.length === 1 && season?.episodeBreakdown ? season.episodeBreakdown.length > 0 && (
-                    <section className="col-span-10 col-start-1 lg:row-start-8 ">
+                    <section className="col-span-10 col-start-1 lg:row-start-8 h-[1000px]">
                         <span className="flex gap-3 items-center">
                             <h1 className="text-3xl ml-2">Episodes</h1>
-                            {showEpisodes === true ? <button className="text-blue-300 underline" onClick={() =>setShowEpisodes(false)}>Collapse</button> : <button className="tex<t-blue-300 underline" onClick={() =>setShowEpisodes(true)}>Expand</button> }
+                            {
+                              visibleEpisodes.length > 1 ? 
+                                 showEpisodes === true 
+                                   ? <button className="text-blue-300 underline" onClick={() =>setShowEpisodes(false)}>Collapse</button> 
+                                   : <button className="tex<t-blue-300 underline" onClick={() =>setShowEpisodes(true)}>Expand</button> 
+                              : null}
+
                         </span>
-                        <section className={`${showEpisodes === false ? " h-1/3 overflow-y-scroll" : "block"} border-b`}>
-                            {season?.episodeBreakdown.map((episode, index) => (
+                        <section className={`${showEpisodes === false && visibleEpisodes.length > 1 ? " h-1/3 overflow-y-scroll" : "block"} border-b`}>
+                                                              <select
+                                    className="w-fit rounded-md border bg-[#f2e8ff] px-3 py-2 text-black"
+                                    value={selectedEpisode ?? ""}
+                                    onChange={(e) => {
+                                      const v = e.target.value;
+                                      setSelectedEpisode(v === "" ? null : Number(v))
+                                    }}
+                                  >
+                                    <option value="">All Episodes</option>
+                                    {
+                                      episodes.map((ep) => (
+                                        <option value={Number(ep)} key={Number(ep)}>
+                                          Episode {ep}
+                                        </option>
+                                      ))
+                                    }
+                                  </select>
+
+                            {visibleEpisodes.map((episode, index) => (
                                 <EpisodeBreakdownComponent
                                   key={`${season.id}-${episode.id || "episode"}-${index}`}
                                   episode={episode}
