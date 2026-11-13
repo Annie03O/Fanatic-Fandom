@@ -157,10 +157,40 @@ const ShowPage = ({genre}: ShowPageProps) => {
                         </section>
                         <span className="flex gap-3 items-center">
                             <h1 className="text-3xl ml-2">Soundtrack</h1>
-                            {showSoundtrack === true ? <button className="text-blue-300 underline" onClick={() =>setShowSoundtrack(false)}>Collapse</button> : <button className="tex<t-blue-300 underline" onClick={() =>setShowSoundtrack(true)}>Expand</button> }
+                            {
+                              showSoundtrack === true 
+                              ? <button 
+                                  className="text-blue-300 underline" 
+                                  onClick={
+                                    () => setShowSoundtrack(false)
+                                  }
+                                >
+                                    Collapse
+                                </button> 
+                              : <button 
+                                 className="tex<t-blue-300 underline" 
+                                 onClick={
+                                    () =>setShowSoundtrack(true)
+                                    }
+                                >
+                                  Expand
+                                </button> 
+                               }
                         </span>
-                        <section className={`${showSoundtrack === false ? " h-1/6 overflow-y-scroll" : "block"} border-b`}>
-                            {series.soundtrack !== undefined ? series.soundtrack.map((s) => (
+                        <section className={
+                            `
+                              ${
+                                 showSoundtrack === false && series.soundtrack.length > 1 
+                                 ? " h-1/6 overflow-y-scroll" 
+                                 : "block"
+                                } 
+                                border-b
+                                `
+                              }
+                              >
+                            {
+                              series.soundtrack !== undefined 
+                              ? series.soundtrack.map((s) => (
                                 <SoundtrackBreakDown key={s.id} songs={s.songs}/>
                             )) : undefined}
                         </section>
