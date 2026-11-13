@@ -41,19 +41,11 @@ const ShowPage = ({genre}: ShowPageProps) => {
     }
     
     const movies = series?.movies ?? [];
-    const episodes = seasons.length === 1
-        ? (seasons[0]?.episodeBreakdown ?? [])
-        : [];
-    
     
     if (!series) return <section>Series not found</section>
 
     document.title = series.title;
-    
-    console.log(season?.episodeBreakdown);
-    
-    
-    
+       
 
     return (
         <main className="flex flex-col ">
@@ -71,11 +63,11 @@ const ShowPage = ({genre}: ShowPageProps) => {
                            {seasons.length > 1 && series.related ? <SoundtrackPortals genre={genre} page={false} type="soundtrack" show={series} /> : ""}
                        </section>
                               <section className="col-span-10 col-start-1 lg:col-start-7 lg:row-start-3 lg:row-span-5  lg:col-span-6 w-full">
-                                  {seasons.length === 1 ? (
+                                  {seasons.length === 1 ? series.related ? (
                                       <>
                                           <RelatedPortal title={relatedShow?.title ?? relatedShow?.id ?? ""} show={series} page={true} />
                                       </>
-                                  ) : (
+                                  ) : null : (
                                     <section className="flex flex-col">
                                       {seasons.length > 0 ?  <SeasonsPortals show={series} page={false} genre={genre}/> : movies.length > 0 ? <MoviePortal show={series} page={false} genre={genre}/> : ""}
                                       {series.related ? <RelatedPortal title={relatedShow?.title ?? relatedShow?.id ?? ""} show={series} page={true} /> : <SoundtrackPortals genre={genre} page={false} type="soundtrack" show={series} />}
