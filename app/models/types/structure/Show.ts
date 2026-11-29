@@ -3,10 +3,11 @@
 import { Season } from "../seasons/Season";
 import { CastMember } from "./CastMember"; 
 import { Character } from "../characters/Character";
-import { Soundtrack } from "../music/Soundtrack";
+import { EpisodeSongInfo, Soundtrack } from "../music/Soundtrack";
 import { Movie } from "./Movie";
 import { Image } from "../characters/Image";
 import { Relationship } from "./Relationship";
+import { EpisodeBreakdown } from "../seasons/episode/EpisodeBreakdown";
 
 export type Show = {
   id: string;
@@ -28,6 +29,7 @@ export type Show = {
   recurring: Character[],
   movies?: Movie[];  // for shows that have movies instead of seasons, like "The Hunger Games"
   seasons?: Season[];
+  episodeBreakdown?: EpisodeBreakdown[];
   creator: string[] | string;
   director: string[] | string;
   writtenBy: string[] | string;
@@ -43,7 +45,7 @@ export type Show = {
   prodCompanies: string[] | string;
   network: string[] | string;
   related?: (Pick<Show, "id" | "posterUrl"> & { title?: string })[];
-  soundtrack: Soundtrack[];
+  soundtrack: EpisodeSongInfo[];
   genre: "drama" | "kids" | "crime" | "comedy" | "fantasy";
   relationships: Relationship[];
 };

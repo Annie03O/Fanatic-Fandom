@@ -4,41 +4,46 @@ import { seriesBetaWithSlug } from "@/app/functions/dramaSeriesTop50WithSlug";
 import { toggleImage } from "@/app/functions/toggleImage";
 import { createImages, findImageByPageId, getCharacterRelationships, relationshipImages } from "@/app/models/objects/images";
 import { ModalComponent } from "@/app/models/objects/ModalComponent";
-import { EpisodeBreakdown as Episode } from "@/app/models/types/seasons/episode/EpisodeBreakdown"
+import { EpisodeBreakdown as EpisodeType } from "@/app/models/types/seasons/episode/EpisodeBreakdown";
 import type { Image } from "@/app/models/types/structure/Image";
 import { useState } from "react";
 
 type Props = {
-    episode: Episode;
+    episode: EpisodeType;
     page?: boolean;
     slug: string;
 }
 
-export const EpisodeBreakdown = ({episode, page, slug} : Props) => {
+export const EpisodeBreakdown = ({ episode, page, slug} : Props) => {
     const [isModalOpen, setIsModalOpen] = useState(false)
     const [chosenImage, setChosenImage] = useState<string>("");
 
-    if (episode === undefined) return console.error("Episode not found");
-
       const show = seriesBetaWithSlug.items.find((i) => i.slug === slug)
-    
+
+  
+      
       if (!show) {
         console.error(`Show not found for slug "${slug}"`);
         return null;
       }
-    
+      
+      if (!episode) {
+        console.error("Episode not found");
+        return null;
+      }
+
       const images = createImages(show) ?? [];
 
+      // Shows without seasons (episodes stored directly on the show) have no matching season.
+      const season = show.seasons?.find((i) => i.seasonNumber === episode.seasonNumber);
 
-      const season = show.seasons?.find((i) => i.seasonNumber === episode.seasonNumber)
+      const seasonImages = season
+        ? images.filter((img) => img.pageId.includes(season.id))
+        : images;
 
-      if (season === undefined) return console.error("Season not found");
-
-      const seasonImages = images.filter((img) => img.pageId.includes(season.id));
-
-      const modalImages = seasonImages.some((image) => image.src === season.posterUrl.src)
-    ? seasonImages
-    : [season.posterUrl, ...seasonImages];
+      const modalImages = season && season.posterUrl && !seasonImages.some((image) => image.src === season.posterUrl.src)
+        ? [season.posterUrl, ...seasonImages]
+        : seasonImages;
 
     const characterGallery = show.mainCharacters.flatMap((character) => [
       character.imageUrl,
@@ -63,6 +68,7 @@ export const EpisodeBreakdown = ({episode, page, slug} : Props) => {
         toggleImage(episodeImage.src, setChosenImage)
         setIsModalOpen(true);
     }
+    
     return <section className="flex flex-col border-b p-2 text-[#d1c3e3]">
                <section>
                   <h1 className="text-2xl">{episode.episodeTitle}</h1>
@@ -94,12 +100,12 @@ export const EpisodeBreakdown = ({episode, page, slug} : Props) => {
                 </section>
                    { isModalOpen === true ? (
                             <ModalComponent
-                             title={season.title ? season.title : `Season ${season.seasonNumber}`}
+                             title={season?.title ? season.title : `Season ${episode.seasonNumber}`}
                              images={episodeModalImages}
                              imgUrl={chosenImage}
                              toggleImage={setChosenImage}
                              onClose={() => setIsModalOpen(false)}
-                             id={season.id}
+                             id={season?.id ?? show.id}
                              type="Season"
                           />
                         ) : null}

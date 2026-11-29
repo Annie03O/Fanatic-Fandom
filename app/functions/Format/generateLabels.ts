@@ -1,6 +1,9 @@
-import { Relationship } from "@/app/models/types/structure/Relationship";
+import { MiniCharacter, Relationship } from "@/app/models/types/structure/Relationship";
 
-export const generateLabel = (i: Relationship, gender: boolean | "F"  | "M" | "Non-Binary"): string => {
+export const generateLabel = (i: Relationship, gender: boolean | "F"  | "M" | "Non-Binary", mini: MiniCharacter): string => {
+
+  console.log(mini);
+  
   
   // FRIENDSHIP
   if (i.type === "Friendship") {
@@ -59,7 +62,7 @@ export const generateLabel = (i: Relationship, gender: boolean | "F"  | "M" | "N
           if (i.typeOfFamily ===  "In-Law") return `${base} In Law`
         }
 
-        i.older === true ? `Older ${base}`: `Younger ${base}`
+        mini.older === true ? `Older ${base}`: `Younger ${base}`
       return base;
     }
     if (i.family === "Parent/Child") {
@@ -84,21 +87,27 @@ export const generateLabel = (i: Relationship, gender: boolean | "F"  | "M" | "N
          : gender === "M" ? "Grand-Father" 
          : "Grandparent";
 
-      const Grandchild = 
+      const grandChild = 
         gender === "F" ? "Grand-Daughter" 
          : gender === "M" ? "Grand-Son"
          : "Grandchild"
 
+      const base =
+        mini.older === true ? grandparent :
+        mini.older === false ? grandChild :
+        ""
+        
+
         if (i.typeOfFamily) {
-          if (i.typeOfFamily === "Biological" && i.adopted)  return `Birth ${grandparent}`
-          if (i.typeOfFamily === "Step")  return `Step ${grandparent}`
-          if (i.typeOfFamily === "Adoptive") return `Adoptive ${grandparent}`
-          if (i.typeOfFamily === "God") return `God ${grandparent}`
-          if (i.typeOfFamily ===  "In-Law") return `${grandparent} In Law`
+          if (i.typeOfFamily === "Biological" && i.adopted)  return `Birth ${base}`
+          if (i.typeOfFamily === "Step")  return `Step ${base}`
+          if (i.typeOfFamily === "Adoptive") return `Adoptive ${base}`
+          if (i.typeOfFamily === "God") return `God ${base}`
+          if (i.typeOfFamily ===  "In-Law") return `${base} In Law`
         }
      
     
-      return grandparent;
+      return base;
     }
 
     return "Family";

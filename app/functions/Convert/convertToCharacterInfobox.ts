@@ -93,10 +93,16 @@ export function convertToCharacterInfobox(show: Show, character: Character) {
   const rankOfType = (r: Relationship) => 
     r.typeOfFamily ? typeOfFamilyRank[r.typeOfFamily] : Number.MIN_SAFE_INTEGER
 
+  
+  const rankOfFam = (r: Relationship) =>
+    r.family ? familyRank[r.family] : Number.MIN_SAFE_INTEGER;
+  
+  const relsFamily = [...rels].sort((a, b) => rankOfFam(a) - rankOfFam(b))
+  
+  const typesOfFamily = [...relsFamily].sort((a,b) => rankOfType(a) - rankOfType(b))
 
-  const relsFamily = [...rels].sort((a,b) => rankOfType(a) - rankOfType(b))
 
-  const family = relsFamily
+  const family = typesOfFamily
     .map((relationship) => {
       const relationshipGender =
         relatedCharacters(relationship).find((person) => person.id !== character.id)?.gender ??
@@ -126,21 +132,40 @@ export function convertToCharacterInfobox(show: Show, character: Character) {
     })
     .filter((s): s is string => Boolean(s));
 
+    type Romance = "Girlfriend/Boyfriend" | "Dated" | "Fling" | "Crush" | "Ex-Boyfriend/Ex-Girlfriend" | "Wife/Husband" | "Ex-Wife/Ex-Husband" | "Hook-Up" | "Fiancé" | "Ex-Fiancé" | "Kissed" | "One Date" | "Affair";
 
-    const isCurrentPartner = (r: Relationship) =>
-      r.romantic === "Wife/Husband" || r.romantic === "Fiancé" || r.romantic === "Girlfriend/Boyfriend";
+     const romanceRank: Record<Romance, number> = {
+       "Girlfriend/Boyfriend": 2, 
+       "Dated" : 7, 
+       "Fling": 8, 
+       "Crush": 10, 
+       "Ex-Boyfriend/Ex-Girlfriend": 5, 
+       "Wife/Husband": 0, 
+       "Ex-Wife/Ex-Husband": 3, 
+       "Hook-Up": 9, 
+       "Fiancé": 1,
+       "Ex-Fiancé": 4, 
+       "Kissed": 11, 
+       "One Date": 12,
+        "Affair": 6
+     }
+
+      const rankOfRomance = (r: Relationship) => 
+        r.romantic ? romanceRank[r.romantic] : Number.MIN_SAFE_INTEGER
 
     const relsRomance = [...rels].sort(
-      (a, b) => Number(isCurrentPartner(b)) - Number(isCurrentPartner(a))
+      (a, b) => rankOfRomance(a) - rankOfRomance(b) 
     );
 
   const romance = relsRomance
     .map((ship) => {
+      
       const otherGender =
         relatedCharacters(ship).find((person) => person.id !== character.id)?.gender ??
-        character.gender;
+        ship.gender;
 
-      return formatRomance(ship, otherGender);
+      // Saknas kön: visa ändå romansen, formatRomance faller tillbaka på neutral etikett (Partner/Spouse/Ex)
+      return formatRomance(ship, otherGender ?? "Non-Binary");
     })
     .filter((s): s is string => Boolean(s));
 

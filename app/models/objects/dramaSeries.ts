@@ -12,6 +12,7 @@ import {
   Cooper_Name, DawnAtwood_firstName, DawnAtwood_fullName, DawnAtwood_ID, DougLiman_Name, IanToynton_Name, JaneEspenson_Name, JimmyCooper_fullName, JimmyCooper_ID, JimmyCooper_label, JulieCaleb_ID, JulieCooper_fullName, JulieCooper_ID, 
   KaitlinCooper_firstName, 
   KaitlinCooper_fullName, 
+  KaitlinCooper_ID, 
   KirstenCohen_firstName, KirstenCohen_fullName, KirstenCohen_ID, 
   LindseyGardner_firstName, 
   LindseyGardner_fullName, 
@@ -23,6 +24,7 @@ import {
   MarissaCooper_firstName, MarissaCooper_fullName, MarissaCooper_ID, 
   MarissaLuke_ID, 
   MichaelLange_Name, 
+  NPGroup, 
   OC_ID, OC_Title, ocPilot_ID, 
   ocPilot_Title, 
   ocS1_ID, 
@@ -51,12 +53,16 @@ import {
   ocS2Ep1_Title, 
   ocS2Ep20_ID, 
   ocS2Ep20_Title, 
+  ocS2Ep23_Title, 
   ocS2Ep4_Title, 
-  ocS3_ID, ocS3Ep16_ID, ocS3Ep16_Title, ocS3Ep17_ID, ocS3Ep18_ID, ocS3Ep18_Title, ocS3Ep20_ID, ocS3Ep20_Title, ocS3Ep21_ID, ocS3Ep21_Title, ocS3ep8_ID, 
+  ocS2Ep7_ID, 
+  ocS2Ep7_Title, 
+  ocS3_ID, 
+  ocS3ep10_ID, ocS3ep10_Title, ocS3Ep16_ID, ocS3Ep16_Title, ocS3Ep17_ID, ocS3Ep18_ID, ocS3Ep18_Title, ocS3ep1_Title, ocS3Ep20_ID, ocS3Ep20_Title, ocS3Ep21_ID, ocS3Ep21_Title, ocS3ep2_ID, ocS3ep2_Title, ocS3ep3_Title, ocS3ep8_ID, 
   ocS3ep8_Title, 
   ocS3Finale_ID, 
   ocS3Finale_Title, 
-  ocS4_ID, ocS4Ep15_ID, ocS4Ep15_Title, ocS4Ep5_ID, ocS4Ep6_Title, ocSeriesFinale_ID, 
+  ocS4_ID, ocS4Ep15_ID, ocS4Ep15_Title, ocS4Ep5_ID, ocS4Ep6_Title, ocS4Ep7_Title, ocSeriesFinale_ID, 
   ocSeriesFinale_Title, 
   OliverTrask_firstName, 
   OliverTrask_ID, 
@@ -96,6 +102,7 @@ import { Alex_Name, Anna_Name, DanielAttias_Name, JoshSchwartz_Name, Julie_Name,
 import { generatePrime } from "crypto";
 import { generateLabel } from "@/app/functions/generateLabel";
 import { mscl_Title } from "../helpers/drama/my-so-called-life";
+import { bhReboot_Title } from "../helpers/drama/90210/bh-reboot";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -2712,7 +2719,7 @@ export const dramaSeries: Show[] = [
               "Andrea agrees to go on a date with him, but when he announces that he will staying in L.A. to teach at an all girls Private School, he further reveals that his hitherto unknown to Andrea, girlfriend, is packing up and leaving Chicago to live with him. Andrea is heartbroken and throws him out. Andrea goes to the Beverly Hills Beach Club end of the summer luau, where Brenda comforts her and the girls reconcile their friendship. The whole gang goes on a trip to Yosemite before the end of summer, but end up stuck in a cabin during a torrential downpour. Everyone gets on each other's nerves and starts discussing what is really important in life, when a newlywed couple next door involves the gang in their problems. Andrea argues that the meaning of life is love. After Dylan saves Brandon's life on a morning hike, unbeknownst to the group, Brandon's near-death experience reaction is to give Andrea a giant hug.",
               "Starting her junior year, Andrea returns as the editor at The Blaze. Though she was adamant that she and Brandon should just stay friends, Andrea is visibly jealous when Brandon takes an interest in new girl Emily Valentine, who also starts working at the paper to be closer to Brandon. Although it's hard for Andrea to see Brandon with someone else, she never tells him how she really feels or changes her mind about wanting to be with him. They continue to be friends and Andrea attends the Walsh barbecue where Emily is invited, too. Later, she and Brandon watch the girls perform at 'Hello Day' together. Andrea continues to hang out with the gang, spending an evening at Casa Walsh with everyone and meeting the twins' cousin, Bobby. Brandon accidentally gets Andrea worried when he submits her work for a journalism competition and she wins, prompting an interviewer to want to visit her home, though she lives out of district.",
               "The girls help decorate Andrea's area of her grandmother's Beverly Hills apartment, although Andrea's grandmother Rose proves another obstacle as she is tough on Andrea and refuses to lie about the situation. Brandon is especially concerned, visiting multiple times and supporting Andrea emotionally throughout the crisis. Andrea has to move in permanently with her grandmother to stay at West Beverly and she agrees to do so when she and her grandmother work through their family issues. The experience ends up bonding Andrea further with the gang as they help her and celebrate her staying at West Beverly with a cake at The Pit, showing Andrea that she has made true friends at school. Andrea and Brandon represent The Blaze in a school event to unearth a time capsule and later bury one themselves to mark the death of fellow student, Scott Scanlon.",
-              "Awhile after this tragic event, Emily invites the gang to a secret underground club, and Andrea hesitates to attend, eventually agreeing saying she can write about it, but really it's because she's feeling threatened by Emily. Steve and Andrea are both late and go together, having a tough time figuring out where the location is. Steve presses Andrea about being jealous of Brandon & Emily, and he encourages her to 'stop apologizing for who she is and get in the game', and Andrea reluctantly admits that she is insecure. Before Andrea can get the scoop on why the police are breaking up the party, she and Steve run into the drugged up Emily and Brandon. Brandon kisses Andrea and she freaks at his behaviour. The next day, Brandon confides in Andrea about how Emily spiked his drink and apologises to her for his behaviour. Andrea accepts and seems relieved that Emily and Brandon are over.",
+              "Awhile after this tragic event, Emily invites the gang to a secret underground club, and Andrea hesitates to attend, eventually agreeing saying she can write about it, but really it's because she's feeling threatened by Emily. Steve and Andrea are both late and go together, having a tough time figuring out where the location is. Steve presses Andrea about being jealous of Brandon & Emily, and he encourages her to 'stop apologizing for who she is and get in the game', and Andrea reluctantly admits that she is insecure. Before Andrea can get the scoop on why the police are breaking up the party, she and Steve run into the drugged up Emily and Brandon. Brandon kisses Andrea and she bnt his behaviour. The next day, Brandon confides in Andrea about how Emily spiked his drink and apologises to her for his behaviour. Andrea accepts and seems relieved that Emily and Brandon are over.",
               "Emily and Andrea generally have an adversarial relationship, with Emily well aware of Andrea's feelings for Brandon. Andrea is a friend to Brandon following the euphoria incident, but, despite Emily telling Andrea she and Brandon had sex, Andrea reaches out a hand in friendship to Emily when Emily feels left out of the group, an experience Andrea can relate to. Once Emily starts harassing Brandon, Andrea is the first to point out that there seems to be something going on with Emily and that she needs help rather than being rejected by everyone for her behaviour. Andrea doesn't enjoy the holidays as she's Jewish, but her parents celebrate neither occasion. She spends her first Christmas ever at the Walsh household with everyone and happily takes her first ever turn at telling Santa what she wants for Christmas. Andrea and Brandon's intense friendship continues as Andrea meets a celebrity ice skating champion whom she admires, but recoils upon realising Brandon is dating her.",
               "Andrea and Brandon work together to expose the use of steroids on the West Beverly track team, where Andrea puts herself in the line of fire from the jocks in order to shield Brandon from retribution. She takes it upon herself to lead the fight against the school board's unrealistic sex-ed policy by distributing free condoms at West Beverly. She and Brandon get into a fight and he calls her a hypocrite because she's never had sex, which embarrasses and hurts Andrea. When everyone's going to demonstrate, except Kelly and Steve, Andrea lags behind. Kelly left her books at The Blaze and when she returns she notices that Andrea's upset. Kelly tries to talk to Andrea, who says that she feels hypocritical, but really it's because of Brandon. They have a conversation about Andrea wishing she'd have had sex already to avoid what she's feeling now, but Kelly tells her that she's lucky and 'the other side' of things isn't necessarily where one wants to live. Andrea asserts whether Kelly's ever been rejected and she says by one guy — Brandon. This makes Andrea feels better and their bond grows stronger from their conversation. Brandon later apologises to Andrea for his rude behaviour and they make amends. They continue to be friends and spend time together, while Andrea's insecurity about whether or not she's really part of the gang abates."
             ],
@@ -7580,17 +7587,19 @@ tags: ["Teen drama", "Drama"],
         promo: true,
       },
     ],
-    seasons: [
-      {
-        seasonNumber: 1,
-        episodeCount: 6,
-        episodeBreakdown: [
+    episodeBreakdown: [
           {
             id: "bh-90210-the-reunion",
             seasonNumber: 1,
             episodeNumber: 1,	
             episodeTitle: "The Reunion",	
-            imageUrl: toImage("https://soaps.sheknows.com/wp-content/uploads/2019/08/bh90210-cast-meeting-sh.jpg?resize=681%2C397", "Character image"),
+            imageUrl: {
+              src: "https://soaps.sheknows.com/wp-content/uploads/2019/08/bh90210-cast-meeting-sh.jpg?resize=681%2C397", 
+              alt: "Character image",
+              pageId: [
+                generateId(bhReboot_Title + " Season 1")
+              ]
+            },
             director: "Elizabeth Allen Rosenbaum",	
             writtenBy: [
               "Teleplay by : Mike Chessler & Chris Alberghini and Paul Sciarrotta",
@@ -7604,7 +7613,13 @@ tags: ["Teen drama", "Drama"],
             id: "bh-90210-the-pitch",
             seasonNumber: 1,
             episodeNumber: 2,
-            imageUrl: toImage("https://m.media-amazon.com/images/M/MV5BNDUzYzhlMjMtOTg4Ny00MjI0LTg1OTctZjgxZjYwYTBmYzYwXkEyXkFqcGc@._V1_.jpg", "Character image"),
+            imageUrl: {
+              src: "https://m.media-amazon.com/images/M/MV5BNDUzYzhlMjMtOTg4Ny00MjI0LTg1OTctZjgxZjYwYTBmYzYwXkEyXkFqcGc@._V1_.jpg", 
+              alt: "Character image",
+              pageId: [
+                generateId(bhReboot_Title + " Season 1")
+              ]
+            },
             episodeTitle: "The Pitch",	
             director: "Howard Deutch",
             writtenBy:"Katie Wech",
@@ -7616,7 +7631,13 @@ tags: ["Teen drama", "Drama"],
             id: "bh-90210-the-photo-shoot",
             seasonNumber: 1,
             episodeNumber: 3,	
-            imageUrl: toImage("https://m.media-amazon.com/images/M/MV5BMzYzMDIwNGMtMTJmNC00ZGMxLTk4OTQtMTE5MjY5MGZkYTcxXkEyXkFqcGc@._V1_.jpg", "Character image"),
+            imageUrl: {
+              src: "https://m.media-amazon.com/images/M/MV5BMzYzMDIwNGMtMTJmNC00ZGMxLTk4OTQtMTE5MjY5MGZkYTcxXkEyXkFqcGc@._V1_.jpg", 
+              alt: "Character image",
+              pageId: [
+                generateId(bhReboot_Title + " Season 1")
+              ]
+            },
             episodeTitle: "The Photo Shoot",
             director:	"Jason Priestley",	
             writtenBy: [
@@ -7631,7 +7652,13 @@ tags: ["Teen drama", "Drama"],
             id: "bh-90210-the-table-read",
             seasonNumber: 1,
             episodeNumber: 4,
-            imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuI6foR7mMWjOeDOvK01VH0SaCiPLgPO2m8ITIGSe-Yo2pVdCH2vJ2Dsjl&s=10", "Character image"),
+            imageUrl: {
+              src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuI6foR7mMWjOeDOvK01VH0SaCiPLgPO2m8ITIGSe-Yo2pVdCH2vJ2Dsjl&s=10",
+              alt: "Character image",
+              pageId: [
+                generateId(bhReboot_Title + " Season 1")
+              ]
+            },
             episodeTitle:	"The Table Read",
             director:	"Melanie Mayron",
             writtenBy:	[
@@ -7647,7 +7674,13 @@ tags: ["Teen drama", "Drama"],
             seasonNumber: 1,
             episodeNumber: 5,
             episodeTitle:	"Picture's Up",
-            imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFdPI98_7IqH2Gce1GVPinOE2381jOqTxiMPlJs4fGk9dnTEhZtGYk6nQ&s=10", "Character image"),
+            imageUrl: {
+              src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFdPI98_7IqH2Gce1GVPinOE2381jOqTxiMPlJs4fGk9dnTEhZtGYk6nQ&s=10", 
+              alt: "Character image",
+              pageId: [
+                generateId(bhReboot_Title + " Season 1")
+              ]
+            },
             director:	"Kabir Akhtar",
             writtenBy:	[
               "Teleplay by : Mike Chessler & Chris Alberghini",
@@ -7661,7 +7694,13 @@ tags: ["Teen drama", "Drama"],
             id: "bh-90210-the-long-wait",
             seasonNumber: 1,
             episodeNumber: 6,	
-            imageUrl: toImage("https://m.media-amazon.com/images/M/MV5BZDFlZDg1NGUtMzJhMC00NGJiLWJiMjctMTdjOGQ4NWUxYTc2XkEyXkFqcGc@._V1_.jpg", "Character image"),
+            imageUrl: {
+              src: "https://m.media-amazon.com/images/M/MV5BZDFlZDg1NGUtMzJhMC00NGJiLWJiMjctMTdjOGQ4NWUxYTc2XkEyXkFqcGc@._V1_.jpg", 
+              alt: "Character image",
+              pageId: [
+                generateId(bhReboot_Title + " Season 1")
+              ]
+            },
             episodeTitle: "The Long Wait",
             director:	"Gina Lamar",	
             writtenBy: [
@@ -7673,8 +7712,140 @@ tags: ["Teen drama", "Drama"],
             plot: "As the cast members celebrate the wrap of the pilot, they await news from the network. Ian realises his relationship with Anna might be a little too casual, and Jennie thinks Wyatt might be in too deep. Later, Tori gets frustrated with Nate.",
           }
         ],
-      }
-    ],
+      
+    // seasons: [
+    //   {
+    //     id: generateId(bhReboot_Title + " Season 1"),
+    //     seasonNumber: 1,
+    //     episodeCount: 6,
+    //     episodeBreakdown: [
+    //       {
+    //         id: "bh-90210-the-reunion",
+    //         seasonNumber: 1,
+    //         episodeNumber: 1,	
+    //         episodeTitle: "The Reunion",	
+    //         imageUrl: {
+    //           src: "https://soaps.sheknows.com/wp-content/uploads/2019/08/bh90210-cast-meeting-sh.jpg?resize=681%2C397", 
+    //           alt: "Character image",
+    //           pageId: [
+    //             generateId(bhReboot_Title + " Season 1")
+    //           ]
+    //         },
+    //         director: "Elizabeth Allen Rosenbaum",	
+    //         writtenBy: [
+    //           "Teleplay by : Mike Chessler & Chris Alberghini and Paul Sciarrotta",
+    //           "Story by : Tori Spelling & Jennie Garth & Mike Chessler & Chris Alberghini",
+    //         ],	
+    //         releaseDate: "August 7, 2019",	
+    //         usViewers: 3.86,
+    //         plot: "Having gone their separate ways since the series `Beverly Hills, 90210' ended 19 years ago, the cast members reunite at a 30th anniversary fan convention in Las Vegas, causing old flames, feuds and feelings to reignite."
+    //       },
+    //       {
+    //         id: "bh-90210-the-pitch",
+    //         seasonNumber: 1,
+    //         episodeNumber: 2,
+    //         imageUrl: {
+    //           src: "https://m.media-amazon.com/images/M/MV5BNDUzYzhlMjMtOTg4Ny00MjI0LTg1OTctZjgxZjYwYTBmYzYwXkEyXkFqcGc@._V1_.jpg", 
+    //           alt: "Character image",
+    //           pageId: [
+    //             generateId(bhReboot_Title + " Season 1")
+    //           ]
+    //         },
+    //         episodeTitle: "The Pitch",	
+    //         director: "Howard Deutch",
+    //         writtenBy:"Katie Wech",
+    //         releaseDate: "August 14, 2019",	
+    //         usViewers: 2.52,
+    //         plot: "When FOX greenlights a reboot, Tori and Jennie confront each of their former castmates and are met with more resistance than they had anticipated; the gang deals with the repercussions of their actions in Las Vegas."
+    //       },  
+    //       {
+    //         id: "bh-90210-the-photo-shoot",
+    //         seasonNumber: 1,
+    //         episodeNumber: 3,	
+    //         imageUrl: {
+    //           src: "https://m.media-amazon.com/images/M/MV5BMzYzMDIwNGMtMTJmNC00ZGMxLTk4OTQtMTE5MjY5MGZkYTcxXkEyXkFqcGc@._V1_.jpg", 
+    //           alt: "Character image",
+    //           pageId: [
+    //             generateId(bhReboot_Title + " Season 1")
+    //           ]
+    //         },
+    //         episodeTitle: "The Photo Shoot",
+    //         director:	"Jason Priestley",	
+    //         writtenBy: [
+    //           "Teleplay by : Jason Coffey & Merigan Mulhern and Mike Chessler & Chris Alberghini",
+    //           "Story by : Jason Coffey & Merigan Mulhern"
+    //         ],	
+    //         releaseDate: "August 21, 2019",	
+    //         usViewers: 2.19,
+    //         plot: "Tori starts to feel the pressure of balancing the requirements of the cast; Jason and Ian both struggle with their marriage issues; Jennie meets her new bodyguard; Brian hires a new assistant; Gabby asks Christine for advice.",
+    //       },
+    //       {
+    //         id: "bh-90210-the-table-read",
+    //         seasonNumber: 1,
+    //         episodeNumber: 4,
+    //         imageUrl: {
+    //           src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuI6foR7mMWjOeDOvK01VH0SaCiPLgPO2m8ITIGSe-Yo2pVdCH2vJ2Dsjl&s=10",
+    //           alt: "Character image",
+    //           pageId: [
+    //             generateId(bhReboot_Title + " Season 1")
+    //           ]
+    //         },
+    //         episodeTitle:	"The Table Read",
+    //         director:	"Melanie Mayron",
+    //         writtenBy:	[
+    //           "Teleplay by : Mike Chessler & Chris Alberghini",
+    //           "Story by : Michelle Furtney-Goodman & Conner Good",
+    //         ],	
+    //         releaseDate: "August 28, 2019",	
+    //         usViewers: 1.94,
+    //         plot: "When the table read serves up major disappointment, the cast band together to try and rewrite the script, but can't come to an agreement on storylines. Meanwhile, Shannen questions her decision to join the reboot.",
+    //       },  
+    //       {  
+    //         id: "bh-90210-picture's-up",
+    //         seasonNumber: 1,
+    //         episodeNumber: 5,
+    //         episodeTitle:	"Picture's Up",
+    //         imageUrl: {
+    //           src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFdPI98_7IqH2Gce1GVPinOE2381jOqTxiMPlJs4fGk9dnTEhZtGYk6nQ&s=10", 
+    //           alt: "Character image",
+    //           pageId: [
+    //             generateId(bhReboot_Title + " Season 1")
+    //           ]
+    //         },
+    //         director:	"Kabir Akhtar",
+    //         writtenBy:	[
+    //           "Teleplay by : Mike Chessler & Chris Alberghini",
+    //           "Story by : Mike Deas & Ben O'Hara",
+    //         ],
+    //         releaseDate:	"September 4, 2019",
+    //         usViewers: 1.89,
+    //         plot: "The first day of filming is halted due to a threat, and the cast sets their eyes on a former co-star who may be holding a vendetta against them. Jason's insensitivity while directing causes frustration, and Tori stresses over an upcoming sex scene.",
+    //       },  
+    //       {  
+    //         id: "bh-90210-the-long-wait",
+    //         seasonNumber: 1,
+    //         episodeNumber: 6,	
+    //         imageUrl: {
+    //           src: "https://m.media-amazon.com/images/M/MV5BZDFlZDg1NGUtMzJhMC00NGJiLWJiMjctMTdjOGQ4NWUxYTc2XkEyXkFqcGc@._V1_.jpg", 
+    //           alt: "Character image",
+    //           pageId: [
+    //             generateId(bhReboot_Title + " Season 1")
+    //           ]
+    //         },
+    //         episodeTitle: "The Long Wait",
+    //         director:	"Gina Lamar",	
+    //         writtenBy: [
+    //           "Teleplay by : Aaron Fullerton and Mike Chessler & Chris Alberghini",
+    //           "Story by : Paul Sciarrotta",
+    //         ],
+    //         releaseDate:	"September 11, 2019",
+    //         usViewers: 1.90,
+    //         plot: "As the cast members celebrate the wrap of the pilot, they await news from the network. Ian realises his relationship with Anna might be a little too casual, and Jennie thinks Wyatt might be in too deep. Later, Tori gets frustrated with Nate.",
+    //       }
+    //     ],
+      
+    //   },
+    // ],
     plot: "The series focuses on the original cast members of Beverly Hills, 90210—Jason Priestley, Jennie Garth, Ian Ziering, Gabrielle Carteris, Brian Austin Green, Tori Spelling, and Shannen Doherty—playing heightened, fictionalized versions of themselves. Having parted ways 19 years after the original series ended, they reunite to get a reboot up and running, and must reconcile their new lives with the complications of their histories together.",
     genre: "drama",
 tags: [
@@ -7937,7 +8108,13 @@ tags: [
       {
         id: "beverly-hills-90210",
         title: "Beverly Hills, 90210",
-        posterUrl: toImage("https://static1.colliderimages.com/wordpress/wp-content/uploads/sharedimages/2024/04/beverly-hills-90210-tv-show-poster.jpg?q=49&fit=contain&w=480&dpr=2", "Poster image"),
+        posterUrl: {
+          src: "https://static1.colliderimages.com/wordpress/wp-content/uploads/sharedimages/2024/04/beverly-hills-90210-tv-show-poster.jpg?q=49&fit=contain&w=480&dpr=2", 
+          alt: "Poster image",
+          pageId: [
+            "beverly-hills-90210"
+          ]
+        },
       },
       {
         id: "models-inc.",
@@ -8162,22 +8339,8 @@ tags: [
             ]
           },
           minorRelationships: [
-            // Family
-              // Immediate
-                
               
               // Extended
-                {
-                  id: generateId("Seth and Caleb"),
-                  name: CalebNichols_fullName,
-                  type: "Family",
-                  family: "Grandparent/Grandchild",
-                  typeOfFamily: "Biological",
-                  extended: true,
-                  ifExtended: "Maternal",
-                  gender: "M",
-                  dead: true,
-                },
                 {
                   name: "Hailey Nichols",
                   type: "Family",
@@ -8217,25 +8380,6 @@ tags: [
                   gender: "M",
                   dead: true
                 },
-            // Romances
-            //    {
-            //       id: SethSummer_ID,
-            //       name: SummerRoberts_fullName,
-            //       type: "Romantic",
-            //       imgUrl: {
-            //         src: "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVbWgWAlPNYcTtPss7vL1ivKlL92DKPwJlIAQq8UDqQi7618cC",
-            //         alt: "Seth and Summer almost kiss.",
-            //         pageId:  [
-            //           ocS2_ID,
-            //           SethCohen_ID,
-            //           SummerRoberts_ID
-            //         ]
-            //       },
-            //       romantic: "Wife/Husband",
-            //       gender: "F",
-            //       card: true,
-            //       shortDesc: "When Ryan first arrives in Newport, Summer thinks he is hot and hits on him. However, since Ryan's new adoptive brother,  Seth is in love with Summer, Ryan rejects her. Later, when Summer and Seth start dating, and Ryan begins dating Summer's best friend, Marissa, Ryan and Summer form a close friendship. In the series finale, Summer and Seth get married, which makes them in-laws.",
-            // }, 
           ],
           characterArc: [
             {
@@ -8612,7 +8756,7 @@ tags: [
           },
           {
             title: "C.E.O",
-            place: "The Newport Group",
+            place: NPGroup,
             hasEnded: true,
             started: "2005",
             ended: "2007"
@@ -8647,6 +8791,42 @@ tags: [
         seasons: [ocS1_ID, ocS2_ID, ocS3_ID, ocS4_ID],
         firstName: KirstenCohen_firstName,
         lastName: Cohen_Name,
+        personality: "Kirsten is kind, but tough and strict. She is an all-around good mother, despite her inability to cook a decent meal (“I have my secret recipe. It’s takeout”). She knows that she’s lucky to have such a loving family, especially in the materialistic and shallow environment of Newport Beach. She’ll do anything she can to keep her family together.",
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "During Season 1, Kirsten has to adjust to an unexpected new teenager in her life. She's firmly against letting Ryan live with the Cohens at first. That changes in the third episode, when she and Seth go to juvenile hall and bring him home. Later, Ryan's birth mother, Dawn Atwood, causes a humiliating scene at a high-society event that embarrasses her son and everyone around them. After that, Kirsten and Sandy decide to legally adopt Ryan.",
+              "Kirsten also has a major role in her father's company. She's very good at her job, and her success sometimes leaves Sandy feeling a bit insecure."
+            ]
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "When the boys leave Newport for the summer, Kirsten and Sandy's marriage starts to crack. They argue constantly, blaming each other for the boys leaving and fighting over money while their house is being remodeled. Things improve briefly once the boys come home, but then Kirsten learns that her father fathered a daughter, Lindsay, seventeen years earlier while her mother was dying of ovarian cancer. Worse, Sandy had known about it, and that hurts their relationship. Things get even harder when Rebecca, Sandy's ex-girlfriend, shows up again. She's a wanted fugitive, and she asks Sandy to help her get away. Kirsten starts burying herself in work to avoid going home. She turns more and more to alcohol, and she develops feelings for her coworker, Carter Buckley.",
+              "While Sandy takes the boys to Miami, Kirsten invites Carter to dinner. Carter realizes there's something real between them and is ready to pursue it, but Kirsten soon regrets letting things get that far. When Carter tells her to choose between him and Sandy, she picks Sandy, and Carter leaves Newport for good. Meanwhile her drinking gets worse, and Sandy starts to notice. At first he puts it down to stress, but then he finds small bottles of vodka hidden in their underwear drawer. He tells her she has to choose between the bottle and her family. She chooses her family and pours out all her alcohol.",
+              "Later, Caleb tries to talk to Kirsten about her drinking and compares her to her mother, who also drank. Kirsten lashes out and says terrible things to him. It's the last conversation they ever have. That night, Caleb has a heart attack, falls into the pool at his mansion and drowns.",
+              "Kirsten hits rock bottom at Caleb's funeral when she shows up drunk and makes a scene at the reception. Sandy, Ryan and Hailey urge her to get help, and once she sees the look on Seth's face, she finally agrees to go to rehab.",
+            ]
+          },
+          { 
+            seasonNumber: 3,
+            summary: [
+              "Kirsten starts the season in rehab, going through detox. With the Cohens and their friends behind her, she gradually becomes the old \"Kiki\" again, someone who doesn't need a drink to feel okay. Then she meets Charlotte Morgan, a con artist who pretends to want her friendship but is really after her money. Julie Cooper steps in and foils the scheme, and Charlotte leaves town.",
+              "Back in Newport, Kirsten starts an upscale matchmaking business with Julie.",
+              "In the season finale, she supports Sandy's decision to go back to the public defender's office and walk away from the Newport Group for good.",
+            ],
+          },
+          {
+            seasonNumber: 4, 
+            summary: [
+              "As the season opens, five months have passed since Marissa was killed in a car crash caused by Kevin Volchok. Kirsten, Sandy, Seth and Summer bring a deeply depressed Ryan back home to the Cohen house. Later, Kirsten and Sandy head to Mexico after Ryan and Seth go there looking for Volchok.",
+              "On Thanksgiving, Taylor Townsend is reeling after her mother, Veronica, throws her out of the house in the middle of the holiday. Kirsten invites her to spend the day with the Cohens, and the two of them end up cooking the meal together with help from Summer and Seth.",
+              "At work, Kirsten keeps running NewMatch, her matchmaking agency. Her friendship with Julie takes a hit when Kirsten finds out that Julie has been using the business as a sort of escort service for rich women. Kirsten cuts ties with her at first, but Julie works to make things right. The two reconcile and agree to keep working together, this time running the business honestly.",
+              "On her 40th birthday, Kirsten learns she's pregnant, which brings back memories of when she dated Jimmy Cooper. During the big earthquake she's bruised and shaken, but her unborn daughter is unharmed. In the finale, the baby is born and named Sophie Rose, after Sophie \"Nana\" Cohen and the late Rose Nichol. In the same episode, Kirsten, Sandy and Sophie Rose move back into the couple's old house in Berkeley.",
+            ],
+          }
+        ],
         actor: "Kelly Rowan",
         gender: "F",
         imageUrl: {
@@ -8664,15 +8844,71 @@ tags: [
             KirstenCohen_ID
           ]
         },
+        residence: [
+          {
+            place: "Berkley, California",
+            started: "2007",
+            hasEnded: false,
+          },
+          {
+            place: "Newport Beach, California",
+            started: "At birth",
+            hasEnded: true,
+            ended: "2007"
+          },
+          {
+            place: "Berkley, California",
+            started: "mid 80s",
+            hasEnded: true,
+            ended: "Approx. 1996"
+          },
+        ],
+        occupation: [
+          {
+            title: "Business Women",
+            started: "2005",
+            hasEnded: false,
+          },
+          {
+            title: "Architect",
+            place: NPGroup,
+            started: "Approx. 1996",
+            ended: "2007",
+            hasEnded: true
+          },
+        ],
+        education: [
+          {
+            title: "University of California, Berkley",
+            started: "Early 80s",
+            hasEnded: true,
+            ended: "Approx. 1984"
+          },
+          {
+            title: "Harbor High School",
+            started: "Late 70s",
+            hasEnded: true,
+            ended: "Early 80s"
+          },
+
+        ],
         promo: true,
+        everyEpisode: true
       },
       {
         id: JulieCooper_ID,
         seasons: [ocS1_ID, ocS2_ID, ocS3_ID, ocS4_ID],
         firstName: Julie_Name,
         lastName: Cooper_Name,
+        nickname: [
+          "Ju-Ju (by Caleb Nichol)",
+          "Jules (by Jimmy Cooper)",
+          "Julie Cooper-Nichol-Cooper-Roberts (by Summer Roberts)",
+        ],
+        personality: "Julie is introduced as snobby and condecending. She immediately developes a distaste for her new neighbor, Ryan since he is from Chino and is appaled when her daughter Marissa starts a relationship with him. However, underneath her shallow exterior are deep insecureties rooted in the fact that Julie herself grew up poor.",
         actor: "Melinda Clarke",
         gender: "F",
+        birthday: "1970",
         imageUrl: {
           src: "https://i.pinimg.com/236x/f9/85/13/f9851318235ed756690c732e2191b779.jpg",
           alt: "Julie in the Series Finale.",
@@ -8681,6 +8917,114 @@ tags: [
             ocSeriesFinale_ID
           ]
         },
+        minorRelationships: [
+          // Family
+            {
+              name: "Unnamed",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: true,
+              gender: "M"
+            },
+            {
+              name: "Unnamed",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: true,
+              gender: "F"
+            },
+            {
+              name: "Cindy",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Sibling",
+              older: false,
+              gender: "F"
+            },
+            {
+              name: "Unnamed",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: false,
+              gender: "M"
+            },
+            ],
+        characterArc: [
+          {
+            seasonNumber: 1, 
+            summary: [
+              "In the first season, Julie comes across as the stereotypical woman who will do anything for money. She falls for Jimmy Cooper, a wealthy family man, and gets pregnant at eighteen. The two marry soon after, and Julie gives birth to their first daughter, Marissa Cooper. Going from years of poverty straight into high society changes her. She is no longer the girl from Riverside. She becomes polished but also cruel, scheming and calculating. She stays with Jimmy only for his wealth, spending it freely on herself and her daughters. When Jimmy is caught stealing from his clients' trust funds, Julie quickly divorces him, insisting she deserves more. She then has a heated affair with Luke Ward, her daughter's ex-boyfriend, and later starts dating Kirsten's father, Caleb Nichol."
+            ],
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "After marrying Caleb Nichol, Julie rises to become one of the most influential women in Newport. Caleb names her CEO of his company, the Newport Group, and to refresh its image she launches a magazine, Newport Living.",
+              "Her new public profile, however, brings an old secret back to the surface. Her former boyfriend, Lance Baldwin, threatens to release an adult film she made with him in the '80s unless she pays him $50,000. With so much more to lose now, and two teenage daughters to think about, Julie looks for a way to get rid of him. Her efforts fail, and Lance secretly plays the video at the Newport Living launch party.",
+              "Caleb seems to take it calmly and even surprises them both with a two-week trip to Paris. In reality, he is furious and humiliated, and has quietly filed for divorce. Under their prenuptial agreement, Julie would receive $3 million only if the marriage lasted a full year. Caleb files at 11 months and 27 days and also removes her as CEO, and Julie realizes his moves against her were calculated from the start.",
+              "Facing the prospect of being poor again, this time as a single mother of two, Julie starts scheming to win back the life she had. Lance offers to kill Caleb, but she turns him down and instead writes him a $50,000 check to make him go away for good.",
+              "Once Julie learns that Caleb rushed the divorce filing just days before their first anniversary, she changes her mind and decides to go through with killing him by slipping sleeping pills into his drink. But as the two share a heartfelt conversation, she finds she can't do it and pours the drink out. Shortly afterward, Caleb dies of a heart attack.",
+              "At the funeral, Julie plays the part of the grieving widow, and then gets a surprise when Jimmy returns to town and comforts her. Despite their bitter split, they realize their shared history runs too deep to end there. Old feelings resurface, and they decide to give their relationship another chance.   ",
+            ]
+          },
+          {
+            seasonNumber: 3,
+            summary: [
+              "With Marissa's future at stake after she shoots Trey, Julie goes as far as trying to pin the shooting on Trey's brother, Ryan. Her plan falls apart when Marissa finds out and persuades Trey, still in the hospital, to change his story. The whole affair pushes Julie and Marissa even further apart.",
+              "Julie and Jimmy Cooper plan to marry a second time, but she doesn't know that Jimmy is really after Caleb Nichol's fortune to pay off a debt. When it turns out Caleb died bankrupt, Jimmy flees Newport to get away from the loan sharks who beat him badly. Julie is alone again with no idea what comes next. She sends Marissa to stay with her best friend, Summer, and moves into a run-down trailer on the edge of Newport Beach.",
+              "While planning a charity event for Newport's wealthy residents, she meets Charlotte Morgan. Julie discovers Charlotte is a con artist when she finds fake credit cards and IDs in her purse. Since Julie is broke, Charlotte talks her into going along with the scheme: they would keep the donations and split them evenly, Charlotte would take the blame and disappear, and Julie could go back to living well. But Julie realizes how much her friendship with Kirsten means to her and calls it all off at the last moment. Kirsten is upset at first, but comes to see that Julie is her only true friend, and the two go into business together with a new dating service, NewMatch.",
+              "Meanwhile, Julie's younger daughter, Kaitlin, comes home from boarding school and wants to live with her and Marissa. After the incident involving Marissa's friend Johnny Harper, Kaitlin decides to go back to school, but before she leaves she tells Julie she felt abandoned by her, leaving their relationship strained.",
+              "Julie begins seeing the charming surgeon Neil Roberts, Summer's father. Eventually Neil asks her to marry him and settle down, and Julie moves in with him. She also keeps a close eye on Marissa's relationship with Kevin Volchok, a dangerous boy from Newport Union. Julie goes to Volchok's apartment and tells him Marissa is only with him because her life is off track, and that she will soon see she has been making poor choices. Marissa first accuses her of being a terrible mother, but later admits Julie was right.",
+              "When Marissa decides to leave Newport after graduation, Julie, now more understanding, accepts her choice. On the day Marissa is set to leave, Julie tells her that whatever mistakes she made, she made them for her, because she wanted to give her a better life than her own. Moved, Marissa tells her mother she loves her (for the first time in the series) and that she is proud to be her daughter because of the strength Julie shows in every situation. She also asks Kaitlin, who has now moved back to Newport, to look after their mother. Their bond is stronger than ever, but that same night Marissa dies in a crash that Volchok causes deliberately.",
+            ]
+          },
+          {
+            seasonNumber: 4,
+            summary: [
+              "After Marissa's death, Julie becomes dependent on prescription pills and is consumed by the need to find the man responsible. She hires a private investigator and passes what he finds on to Ryan, which sends Ryan and Seth after Volchok all the way to Mexico. Sandy and Kirsten go after their sons. Furious with Julie for sending the boys on what he calls a \"homicidal mission,\" Sandy bans her from the Cohens' Thanksgiving dinner. Once Volchok is arrested, Julie shows up at the Cohens' house to apologize, and Sandy lets her in. Before dinner, Julie and Ryan slip out to the pool house to talk about Marissa and share their memories of her.",
+              "With Volchok behind bars, Julie can finally begin again. She ends things with Neil, who moves to Seattle, but manages to keep living in his house with Kaitlin, Taylor and eventually Summer. Before long she is having a string of flings with younger men, among them her German personal trainer and Kaitlin's tennis coach, Spencer Bullit. With Spencer she starts turning NewMatch into what is essentially an escort service. She also gets involved with his father, the Texan Gordon Bullit.",
+              "When Frank Atwood arrives in Newport to reconnect with his son, Julie welcomes him warmly and falls for him. She keeps their relationship secret for a long time before they finally go public. Kaitlin isn't thrilled about Frank as a potential stepfather and pushes her mother to marry Bullit instead, but Julie chooses to stay with Frank.",
+              "During the earthquake, she ends up trapped with Kaitlin in an ice cream shop but comes out unhurt. In the series finale, Julie is pregnant with Frank's child. Still, she decides to stay single so that, for once in her life, she can stand on her own. She turns down both Bullit and Frank's marriage proposal, yet the three of them remain on good terms. In a flash-forward to 2015, Julie graduates from college, most likely with a business degree, and is congratulated by Kaitlin, who has recently finished college herself, along with her young son, Frank Jr., and Frank.",
+            ]
+          }
+        ],
+        residence: [
+          {
+            place: "Newport Beach",
+            started: "1988",
+            hasEnded: false
+          }, 
+          {
+            place: "Riverside, California",
+            hasEnded: true,
+            started: "1970",
+            ended: "1988"
+          }
+        ],
+        occupation: [
+          {
+            title: "Co-founder",
+            place: "NewMatch",
+            started: "2006",
+            hasEnded: false,
+          },
+          {
+            title: "CEO",
+            place: NPGroup,
+            started: "2004",
+            hasEnded: true, 
+            ended: "2004"
+          },
+          {
+            title: "Interior Designer",
+            hasEnded: true,
+            started: "1990s",
+            ended: "2004",
+          },
+        ],
         posterUrl:{ 
           src: "https://static.wikia.nocookie.net/ocwikia/images/6/63/JulieCooper-S4.jpg/revision/latest?cb=20220716161029",
           alt: "Julie Cooper poster from season 4. She is wearing a black dress while sitting on the floor.",
@@ -8689,6 +9033,224 @@ tags: [
           ]
         },
         promo: true,
+        episodeCount: 90,
+        firstAndLast: true
+      },
+      {
+        id: JimmyCooper_ID,
+        firstName: "James",
+        lastName: "Cooper",
+        nickname: ["Jimmy"],
+        imageUrl: {
+          src: "https://resizing.flixster.com/jqjunJwal6OeheKwj0hwLyLS_oo=/620x336/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p2850887_e_h10_ab.jpg",
+          alt: "Close-up on Jimmy",
+          pageId: [
+            JimmyCooper_ID,
+            ocS2_ID,
+            ocS2Ep7_ID
+          ]
+        },
+        posterUrl: {
+          src: "https://static.wikia.nocookie.net/ocwikia/images/b/bb/JimmyCooper-S1-1.jpg/revision/latest/scale-to-width-down/250?cb=20060515064725",
+          alt: "Poster of Jimmy from season 1.",
+          pageId: [
+            JimmyCooper_ID,
+            ocS1_ID
+          ]
+        },
+        goesByNickname: true,
+        personality: "Jimmy is warm, charming and easygoing, a genuinely kind man who is often the most likable adult in Newport. He adores his daughters, especially Marissa, and is usually the parent she turns to for comfort and understanding, in sharp contrast to Julie. His big weakness is that he's well-meaning but unreliable. He's careless with money, makes impulsive and sometimes dishonest choices (like stealing from his clients' trust funds), and when things fall apart he tends to run away rather than face the consequences. He has a lot of heart and good intentions, but not much backbone, which makes him both sympathetic and frustrating.",
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "James Cooper, known to everyone as Jimmy, was a stockbroker who handled the investment portfolios of many Newport Beach residents and also made investments of his own. When the market took a downturn, he ran into serious money trouble. To get by, he quietly sold off his clients' stocks and kept the money. The U.S. Securities and Exchange Commission began investigating him, and one of his clients, Greg Fischer, eventually uncovered what he had done.",
+              "His next-door neighbor, the lawyer Sandy Cohen, represented him in court and helped him stay out of prison. Jimmy still had to pay his clients back, though, and that left him bankrupt. Around the same time, his wife Julie filed for divorce.",
+              "Jimmy eventually moved into an apartment nearby and started rebuilding his life. He went into the restaurant business with Sandy, but Caleb Nichol, the father of Jimmy's ex-girlfriend Kirsten, made some deals behind the scenes that forced Jimmy to sell his stake. The sale made him wealthy again, and he used the money to buy a mansion in Newport Beach."
+            ]
+          },
+          {
+            seasonNumber: 2,
+            summary: [ 
+              "His relationship with Hailey Nichol never really got going, and he started an affair with his ex-wife Julie, who was now married to Caleb. Once the affair became public, Jimmy decided to leave town before he hurt anyone else. He spent one last night on the beach with his daughter Marissa and then left for Maui.",
+              "Jimmy came back to Newport Beach for a short time to attend Caleb's funeral and support Julie and Marissa. While talking with Julie, he told her he wanted to move back to be near his daughters again, and to be with her now that Caleb was gone. The two went to Catalina, where they worked through their problems and tried to bring the family back together, which made Marissa very happy.",
+            ],
+          },
+          {
+            seasonNumber: 3,
+            summary: [
+              "It turned out Jimmy had slipped back into his old habits and lost money that a man named Don had given him. Don kept pressing him to pay it back, and Jimmy kept putting him off. Meanwhile, he told Julie that everything was fine and even proposed to her a second time. She happily said yes.",
+              "Jimmy was counting on Caleb's will to give him enough money to pay Don back. But when the will was read, it came out that Caleb had died with nothing, and Jimmy was left in deep trouble. The next time Don came for his money, Jimmy admitted he didn't have it. Don and two of his men took Jimmy out to the pier and beat him badly.",
+              "Bruised and beaten, Jimmy asked Marissa to meet him on his boat and told her he had to leave town again. She accepted it, but only if he promised never to come back to Newport. She couldn't bear to say goodbye to him a third time if he came back and then left again. Jimmy asked her to give his wedding ring back to Julie, and she did. Then he left Newport once more, leaving Julie and Marissa heartbroken. He did come back one more time, though, for Marissa's funeral after she died in a car accident, a scene that isn't shown on screen.",
+            ]
+          },
+          {
+            seasonNumber: 4,
+            summary: [ 
+              "Jimmy briefly appears in the episode The Chrismukk-huh?, an \"alternate universe\", that show us what would have happened had Ryan never arrived in Newport. Jimmy would have eventually divorced Julie, and married Kirsten. Jimmy's appearance throughout the episode however, was purely non-canonical. He also appeared in flashbacks in The Case of the Franks.",
+              "During the flashbacks, we discover that Kirsten and Jimmy were planning on going to USC together. However, Kirsten decided to go to Berkeley, causing them to break up. We also find out that she was pregnant with Jimmy's child at the time but aborted the baby, unbeknownst to Jimmy.",
+            ]
+          }
+        ],
+        minorRelationships: [
+          {
+            name: "Unnamed",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child", 
+            older: true,
+            gender: "M"
+          },
+          {
+            name: "Sharon Cooper",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child", 
+            older: true,
+            gender: "F"
+          },
+          {
+            name: "Unnamed",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Sibling",
+            gender: "M"
+          },
+        ],
+        residence: [
+          {
+            place: "Around the world",
+            started: "2004",
+            hasEnded: false
+          },
+          {
+            place: "Newport Beach, California",
+            started: "1970",
+            hasEnded: true,
+            ended: "2004"
+          }
+        ],
+        occupation: [
+          {
+            title: "Ship Captain",
+            hasEnded: false,
+            started: "2004"
+          },
+          {
+            title: "Stock Broker",
+            hasEnded: true,
+            started: "1990s",
+            ended: "2003"
+          },
+        ],
+        gender: "M",
+        actor: "Tate Donavan",
+        promo: true,
+        firstEpisode: ocPilot_Title,
+        lastEpisode: ocS4Ep7_Title
+      },
+      {
+        id: CalebNichols_ID,
+        firstName: "Caleb",
+        lastName: "Nichol",
+        actor: "Alan Dale",
+        gender: "M",
+        status: "Deceased",
+        dateOfDeath: "2004",
+        personality: "Caleb Nichol is Kirsten's father and Newport's most powerful businessman: ruthless, controlling and used to getting his way. He runs the Newport Group like a king, sees people as assets or obstacles, and is not above bullying, manipulation or shady deals to protect his empire and reputation. He's sharp-tongued and arrogant, and he openly disapproves of Sandy and often clashes with Kirsten. Underneath that, though, there are flashes of a lonely man who wants his family's respect and affection, and he can be surprisingly vulnerable in rare moments. His secrets, including a hidden daughter (Lindsay) and his crooked business dealings, show how much of his life is built on control and image.",
+        causeOfDeath: "Heart Attack",
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [            
+              "Caleb Nichol is one of the richest and most powerful men in Newport Beach. He owns the Newport Group, a real estate company that holds so much property in town that people often say he \"owns\" Newport. He is also Kirsten's father.",
+              "He starts dating Julie, but he breaks it off when he gets tired of having her around all the time. He ends up missing her anyway, so he asks her to come back and marry him. She says yes, mostly because she likes the idea of marrying a billionaire again. At the end of the first season, Caleb and Julie marry in a small, low-key ceremony. Plenty of people suspect they're both in it for money and status, and it soon becomes clear the marriage will be a stormy one. Also at the end of the first season, Caleb admits to Sandy that the Newport Group is in serious financial trouble. ",
+            ],
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "A secret Caleb had kept for years came back to haunt him: he had a daughter, Lindsay Gardner, from an affair. At first he tried to get to know her and even planned to adopt her. That fell apart when he gave in to Julie's insistence on a DNA test. The test proved Lindsay was his daughter, but she left town with her mother soon afterward. Caleb also had a heart attack after a heated argument with Ryan Atwood, whom he blamed for meddling in his relationship with Lindsay.",
+              "His rocky marriage to Julie finally ended when he found out she'd been having an affair with Lance Baldwin, a man from her past. Lance released a sex tape of Julie, which humiliated them both. When Julie learned she'd get nothing in the divorce because they hadn't been married a full year, she planned to poison Caleb. She backed out at the last moment, but that same night Caleb had a fatal heart attack and drowned in their pool.",
+            ]
+          }
+        ],
+        minorRelationships: [
+          // Family
+             {
+              name: "Unnamed",
+              type: "Family",
+              family: "Parent/Child",
+              older: true,
+              typeOfFamily: "Biological",
+              gender: "M"
+             },
+             {
+              name: "Unnamed",
+              type: "Family",
+              family: "Parent/Child",
+              older: true,
+              typeOfFamily: "Biological",
+              gender: "F"
+             },
+             {
+              name: "Sofie Cohen Jr.",
+              type: "Family",
+              family: "Grandparent/Grandchild",
+              older: false,
+              typeOfFamily: "Biological",
+              gender: "F"
+             },
+
+          // Romances 
+            {
+              name: "Rose Nichols",
+              type: "Romantic",
+              romantic: "Wife/Husband",
+              dead: true,
+              gender: "F"
+            },
+            {
+              name: "Gabrielle",
+              type: "Romantic",
+              romantic: "Ex-Boyfriend/Ex-Girlfriend",
+              gender: "F"
+            },
+            {
+              name: "Renee Wheeler",
+              type: "Rivalry",
+              romantic: "Affair",
+            }  
+        ],
+        occupation: [
+          {
+            title: "CEO",
+            place: NPGroup,
+            started: "Before 2003",
+            ended: "2004",
+            hasEnded: true
+          },
+        ],
+        residence: [
+          { 
+            place: "Newport Beach, California",
+            started: "Approx. 1950s",
+            ended: "2004",
+            hasEnded: true
+          }
+        ],
+        imageUrl: {
+          src: "https://static.wikia.nocookie.net/ocwikia/images/5/52/Calebnichol.jpg/revision/latest/scale-to-width-down/250?cb=20060522095535",
+          alt: "Caleb at his wedding to Julie.",
+          pageId: [
+            OC_ID,
+            ocS1_ID,
+            ocS1Ep27_ID,
+          ]
+        },
+        promo: true,
+        firstEpisode: ocS1Ep6_Title,
+        lastEpisode: ocS2Ep23_Title,
       },
       {
         id: LukeWard_ID,
@@ -9406,18 +9968,9 @@ tags: [
                           id: generateId("Ryan and Caleb"),
                           type: "Family",
                           family: "Grandparent/Grandchild",
-                          older: true,
                           typeOfFamily: "Adoptive",
                           extended: true,
                           ifExtended: "Maternal",
-                          imgUrl: {
-                            src: "https://static.wikia.nocookie.net/ocwikia/images/6/66/Caleb_Nichol.jpg/revision/latest?cb=20190216142637",
-                            alt: "Close-up on Caleb sitting in his chair.",
-                            pageId: [
-                              CalebNichols_ID
-                            ]
-                          },
-                          dead: true,
                           card: true,
                           shortDesc: "Right from the moment Ryan arrived in Newport, Caleb expressed obvious distaste for him. Caleb has never given Ryan a chance and mostly see him as a problem.",
                           characters: [
@@ -9773,6 +10326,35 @@ tags: [
                           ], 
                           shortDesc: "Much like with Sandy, Seth has a close relationship with his mother. When Kirsten was struggling with alcoholism and refused to go to rehab in Season 2, Seth was the one who convinced her to go.",
                         },
+                        
+                         {
+                           id: generateId("Seth and Caleb"),
+                           type: "Family",
+                           family: "Grandparent/Grandchild",
+                           typeOfFamily: "Biological",
+                           extended: true,
+                           ifExtended: "Maternal",
+                           gender: "M",
+                           dead: true,
+                           characters: [
+                            {
+                              content: {
+                                id: SethCohen_ID,
+                                label: SethCohen_fullName,
+                                gender: "M",
+                              },
+                              older: false
+                            },
+                            {
+                              content: {
+                                id: CalebNichols_ID,
+                                label: CalebNichols_fullName,
+                                gender: "M",
+                              },
+                              older: true
+                            },
+                           ],
+                         },
                       // Romances
                         {
                           id: SethSummer_ID,
@@ -10375,7 +10957,7 @@ tags: [
                   type: "Romantic",
                   romantic: "Ex-Boyfriend/Ex-Girlfriend",
                   started: ["The Way We Were"],
-                  ended: ["The O.Sea"],
+                  ended: [ocS2Ep23_Title],
                   characters: [
                     {
                       content: {
@@ -10476,6 +11058,55 @@ tags: [
                       },
                     ],
                    },
+                   {
+                    id: generateId("Sandy and Caleb"),
+                    type: "Family",
+                    typeOfFamily: "In-Law",
+                    family: "Parent/Child",
+                    characters: [
+                      {
+                        content: {
+                          id: SandyCohen_ID,
+                          label: SandyCohen_fullName,
+                          gender: "M",
+                        },
+                        older: false,
+                      },
+                      {
+                        content: {
+                          id: CalebNichols_ID,
+                          label: CalebNichols_fullName,
+                          gender: "M"
+                        },
+                        older: true
+                      },
+                    ],
+                   },
+                   {
+                    id: generateId("Sandy and Sofie Jr"),
+                    type: "Family",
+                    typeOfFamily: "Biological",
+                    family: "Parent/Child",
+                    characters: [
+                      {
+                        content: {
+                          id: SandyCohen_ID,
+                          label: SandyCohen_fullName,
+                          gender: "M",
+                        },
+                        older: true,
+                      },
+                      {
+                        content: {
+                          id: generateId("Sophie " + Cohen_Name + "Jr."),
+                          label: "Sophie " + Cohen_Name + " Jr.",
+                          gender: "F"
+                        },
+                        older: false
+                      },
+                    ],
+                   },
+                   
                    
                   //  Romances
                   {
@@ -10611,8 +11242,32 @@ tags: [
                   },
               // Kirsten
                 // Family
+                {
+                    id: generateId("Kirsten and Sofie Jr"),
+                    type: "Family",
+                    typeOfFamily: "Biological",
+                    family: "Parent/Child",
+                    characters: [
+                      {
+                        content: {
+                          id: KirstenCohen_ID,
+                          label: KirstenCohen_fullName,
+                          gender: "F",
+                        },
+                        older: true,
+                      },
+                      {
+                        content: {
+                          id: generateId("Sophie " + Cohen_Name + "Jr."),
+                          label: "Sophie " + Cohen_Name + " Jr.",
+                          gender: "F"
+                        },
+                        older: false
+                      },
+                    ],
+                   },
                     {
-                      id: generateId("Caleb and Julie"),
+                      id: generateId("Caleb and Kirsten"),
                       type: "Family",
                       typeOfFamily: "Biological",
                       family: "Parent/Child",
@@ -10660,13 +11315,140 @@ tags: [
                         },
                       ],
                   },
+                  {
+                      id: generateId("Kirsten and Sofie Sr."),
+                      type: "Family",
+                      typeOfFamily: "In-Law",
+                      family: "Parent/Child",
+                      characters: [
+                        {
+                          content: {
+                            id: KirstenCohen_ID,
+                            label: KirstenCohen_fullName,
+                            gender: "F",
+                          },
+                          older: false
+                        },
+                        {
+                          content: { 
+                            id: generateId("Sofie Cohen Sr."),
+                            label: "Sofie Cohen Sr.",
+                            gender: "F"
+                          },
+                          older: true
+                        },
+                      ],
+                  },
+
+                  // Romances
+                  {
+                      id: generateId("Kirsten and Jimmy"),
+                      type: "Romantic",
+                      imgUrl: {
+                        src: "https://i.pinimg.com/736x/0a/42/65/0a4265c77572462738a92bc840180272.jpg",
+                        alt: "Jimmy and Kirsten stand next to each other.",
+                        pageId: [
+                          OC_ID,
+                          ocS4Ep7_Title
+                        ]
+                      },
+                      romantic: "Ex-Boyfriend/Ex-Girlfriend",
+                      kindOfFriendship: "Close",
+                      shortDesc: "Jimmy and Kirsten dated in high school, however, when Kirsten was amitted to the University of California, she broke up with him -at least, that was her excuse for the break-up. The truth was that she was pregnant but she decided to abort (a secret she never revealed to Jimmy).",
+                      started: [
+                        "High School"
+                      ],
+                      ended: [
+                        "High School"
+                      ],
+                      characters: [
+                        {
+                          content: {
+                            id: KirstenCohen_ID,
+                            label: KirstenCohen_fullName,
+                            gender: "F",
+                          },
+                        },
+                        {
+                          content: { 
+                            id: JimmyCooper_ID,
+                            label: JimmyCooper_fullName,
+                            gender: "M"
+                          },
+                        },
+                      ],
+                      card: true
+                  },
+                  {
+                    id: generateId("Kirsten and Carter"),
+                    type: "Romantic",
+                    romantic: "Crush",
+                    characters: [
+                        {
+                          content: {
+                            id: KirstenCohen_ID,
+                            label: KirstenCohen_fullName,
+                            gender: "F",
+                          },
+                        },
+                        {
+                          content: { 
+                            id: generateId("Carter Buckley"),
+                            label: "Carter Buckley",
+                            gender: "M"
+                          },
+                        },
+                      ],
+                  },
                     
               // Julie
+                //  Family 
+                {
+                  id: generateId("Julie and Kaitlin"),
+                  type: "Family",
+                  typeOfFamily: "Biological",
+                  family: "Parent/Child",
+                  characters: [
+                    {
+                      content: {
+                        id: JulieCooper_ID,
+                        label: JulieCooper_fullName,
+                        gender: "F",
+                      },
+                      older: true
+                    },
+                    {
+                      content: {
+                        id: KaitlinCooper_ID,
+                        label: KaitlinCooper_fullName,
+                        gender: "F"
+                      },
+                      older: false
+                    }
+                  ]
+                },
                 // Romances
                   {
                     id: generateId("Caleb and Julie"),
                     type: "Romantic",
                     romantic: "Ex-Wife/Ex-Husband",
+                    imgUrl: {
+                      src: "https://m.media-amazon.com/images/M/MV5BMTg5MjgzMTkwMV5BMl5BanBnXkFtZTcwNjgzMjM4NA@@._V1_.jpg",
+                      alt: "Caleb and Julie at their wedding",
+                      pageId: [
+                        OC_ID,
+                        ocS1_ID,
+                        ocS1Ep27_ID
+                      ]
+                    },
+                    dead: true,
+                    started: [
+                      "Season 1"
+                    ],
+                    ended: [
+                      "Season 2"
+                    ],
+                    shortDesc: "Julie and Caleb get married shortly after Julie divorces her first husband Jimmy. Their relationship is tumultuous, which is mostly due to Julie marrying Caleb for financial security, rathar then actually loving him. After Caleb finds out that Julie's ex-boyfriend Lance has released a sex tape of the two of them, Caleb files for divorce.",
                     characters: [
                       {
                         content: {
@@ -10678,16 +11460,35 @@ tags: [
                       {
                         content: { 
                           id: CalebNichols_ID,
-                          label: CalebNichols_ID,
+                          label: CalebNichols_fullName,
                           gender: "M"
                         },
                       },
                     ],
+                    card: true,
                   },
                   {
                     id: generateId("Jimmy and Julie"),
                     type: "Romantic",
                     romantic: "Ex-Wife/Ex-Husband",
+                    imgUrl: {
+                      src: "https://static0.srcdn.com/wordpress/wp-content/uploads/2021/08/theoc-julie-jimmy.jpg?q=50&fit=crop&w=825&dpr=1.5",
+                      alt: "Jimmy and Julie at dinner.",
+                      pageId: [
+                        JimmyCooper_ID,
+                        JulieCooper_ID,
+                        ocS3ep2_ID
+                      ],
+                    },
+                    shortDesc: "Julie and Jimmy met sometime after Jimmy broke up with his first girlfriend, Kirsten. The two fell in love, got married and had two daughters. However, Julie was always jealous of Jimmy's relationahip with Kirsten, causing problems in their relationship. When Jimmy gets charged with fraud, Julie divorces Jimmy. The two briefly reconcile in Season 3, but it's only brief since Jimmy has to leave Newport because of yet another fraud situation, leaving Julie heartbroken. ",
+                    started: [
+                      "Before Season 1",
+                      ocS3ep1_Title
+                    ],
+                    ended: [
+                      "Season 1",
+                      ocS3ep3_Title    
+                    ],
                     characters: [
                       {
                         content: {
@@ -10704,6 +11505,36 @@ tags: [
                         }
                       },
                     ],
+                    card: true
+                  },
+                  {
+                    id: generateId("Neil and Julie"),
+                    type: "Romantic",
+                    romantic: "Ex-Fiancé",
+                    started: [
+                      ocS3ep10_Title
+                    ],
+                    ended: [
+                      "Season 1",
+                      ocS3ep3_Title    
+                    ],
+                    characters: [
+                      {
+                        content: {
+                          id: JulieCooper_ID,
+                          label: JulieCooper_fullName,
+                          gender: "F",
+                        }
+                      },
+                      {
+                        content: {
+                          id: generateId("Neil Roberts"),
+                          label: "Neil Roberts",
+                          gender: "M"
+                        }
+                      },
+                    ],
+                    card: true
                   },
                   {
                     id: generateId("Luke and Julie"),
@@ -10726,6 +11557,191 @@ tags: [
                               },            },
                     ],
                   },
+                  {
+                    id: generateId("Bullit and Julie"),
+                    type: "Romantic",
+                    romantic: "Ex-Fiancé",
+                    characters: [
+                      {
+                        content: {
+                          id: JulieCooper_ID,
+                          label: JulieCooper_fullName,
+                          gender: "F",
+                        }
+                      },
+                      {
+                        content: {
+                          id:  "gordon-bullit",
+                          label: "Gordon Bullit",
+                          gender: "M"
+                        },            
+                      },
+                    ],
+                  },
+                  {
+                    id: generateId("Frank and Julie"),
+                    type: "Romantic",
+                    romantic: "Ex-Boyfriend/Ex-Girlfriend",
+                    characters: [
+                      {
+                        content: {
+                          id: JulieCooper_ID,
+                          label: JulieCooper_fullName,
+                          gender: "F",
+                        }
+                      },
+                      {
+                        content: {
+                          id:  generateId("Frank Atwood"),
+                          label: "Frank Atwood",
+                          gender: "M"
+                        },            
+                      },
+                    ],
+                  },
+                  {
+                    id: generateId("Lance and Julie"),
+                    type: "Romantic",
+                    romantic: "Ex-Boyfriend/Ex-Girlfriend",
+                    characters: [
+                      {
+                        content: {
+                          id: JulieCooper_ID,
+                          label: JulieCooper_fullName,
+                          gender: "F",
+                        }
+                      },
+                      {
+                        content: {
+                          id:  generateId("Lance Baldwin"),
+                          label: "Lance Baldwin",
+                          gender: "M"
+                        },            
+                      },
+                    ],
+                  },
+                  {
+                    id: generateId("Bullit and Julie"),
+                    type: "Romantic",
+                    romantic: "Hook-Up",
+                    characters: [
+                      {
+                        content: {
+                          id: JulieCooper_ID,
+                          label: JulieCooper_fullName,
+                          gender: "F",
+                        }
+                      },
+                      {
+                        content: {
+                          id:  "spencer-bullit",
+                          label: "Spencer Bullit",
+                          gender: "M"
+                        },            
+                      },
+                    ],
+                  },
+                  // Jimmy 
+                    // Romances
+                       {
+                        id: generateId("Jimmy and Hailey"),
+                        type: "Romantic",
+                        romantic: "Ex-Boyfriend/Ex-Girlfriend",
+                        characters: [
+                          {
+                            content: {
+                              id: JimmyCooper_ID,
+                              label: JimmyCooper_fullName,
+                              gender: "M",
+                            },
+                          },
+                          {
+                            content: {
+                              id: generateId("Hailey Nichols"),
+                              label: "Hailey Nichols",
+                              gender: "F"
+                            }
+                          }
+                        ],
+                       },
+                  // Caleb 
+                    // Family
+                       {
+                         id: generateId("Caleb and Hailey"),
+                         type: "Family",
+                         typeOfFamily: "Biological",
+                         family: "Parent/Child",
+                         characters: [
+                           {
+                             content: {
+                               id: generateId("Hailey Nichols"),
+                               label: "Hailey Nichols",
+                               gender: "F",
+                             },
+                             older: false
+                           },
+                           {
+                             content: { 
+                               id: CalebNichols_ID,
+                               label: CalebNichols_fullName,
+                               gender: "M"
+                             },
+                             older: true
+                           },
+                         ],
+                      },
+                      {
+                         id: generateId("Caleb and Lindsey"),
+                         type: "Family",
+                         typeOfFamily: "Biological",
+                         family: "Parent/Child",
+                         characters: [
+                           {
+                             content: {
+                               id: generateId("Lindsey Gardner"),
+                               label: "Lindsey Gardner",
+                               gender: "F",
+                             },
+                             older: false
+                           },
+                           {
+                             content: { 
+                               id: CalebNichols_ID,
+                               label: CalebNichols_fullName,
+                               gender: "M"
+                             },
+                             older: true
+                           },
+                         ],
+                      },
+                      
+
+                  // Jimmy
+                    // Family 
+                      {
+                        id: generateId("Jimmy and Kaitlin"),
+                        type: "Family",
+                        family: "Parent/Child",
+                        characters: [
+                          {
+                            content: {
+                              id: JimmyCooper_ID,
+                              label: JimmyCooper_fullName,
+                              gender: "M",
+                            },
+                            older: true
+                          },
+                          {
+                            content: {
+                              id: KaitlinCooper_ID,
+                              label: KaitlinCooper_fullName,
+                              gender: "F",
+                            },
+                            older: false
+                          },
+                        ]
+                      }
+                      
 
     ],
     seasons: [
@@ -11361,10 +12377,10 @@ tags: [
           plot: "Caleb is on the verge of facing serious jail time, but Sandy tells him to confess his involvement with Renee, which could destroy both their relationships with Kirsten and the rest of the family. Jimmy and Julie's feelings for each other deepen.",
         },
         {
-            id: generateId(OC_Title + " " + "The Family Ties"),
+            id: generateId(OC_Title + " " + ocS2Ep7_Title),
             seasonNumber: 2,
             episodeNumber: 7,
-            episodeTitle: "The Family Ties",
+            episodeTitle: ocS2Ep7_Title,
             plot: "Ryan and Lindsay try to keep their relationship a secret from Kirsten to avoid any more awkwardness. Seth changes his image in an attempt to impress Alex. After realizing his relationship with Julie can only lead to trouble, Jimmy decides to leave for Maui, and a drunken Marissa shows up at his going away party to confront both her parents.",
             director: "Lesli Glatter",
             writtenBy: "Drew Greenberg & Josh Schwartz",
@@ -11527,10 +12543,10 @@ tags: [
           releaseDate: "May 5, 2005*",
         },
         {
-          id: generateId(OC_Title + " " + "The O.Sea"),
+          id: generateId(OC_Title + " " + ocS2Ep23_Title),
           seasonNumber: 2,
           episodeNumber: 23,
-          episodeTitle: "The O.Sea",
+          episodeTitle: ocS2Ep23_Title,
           plot: "Caleb and Kirsten reach their breaking point as he tries to confront her drinking. Ryan heads home to Chino to find Trey, but runs into someone unexpected. Meanwhile, Seth and Zach are hit with a major conflict as their big comic book meeting is the same night as their junior prom. Julie devises a plan to protect her and her daughters, but it quickly goes awry.",
           director: "Michael Lange",
           writtenBy: "J. J. Philbin",
@@ -11574,10 +12590,10 @@ tags: [
         episodeCount: 25,
         episodeBreakdown: [
           {
-            id: generateId(OC_Title + " " + "The Aftermath"),
+            id: generateId(OC_Title + " " + ocS3ep1_Title),
             seasonNumber: 3,
             episodeNumber: 1,
-            episodeTitle: "The Aftermath",
+            episodeTitle: ocS3ep1_Title,
             plot: "Three months after the shooting, the aftermath is still being felt. Ryan and his friends feel like on thin ice as the investigation is still ongoing. Julie takes desperate measures to protect Marissa's future. Jimmy finds himself back into an familiar situation. Sandy takes over Kirsten's job, while Kirsten meets a new friend while in rehab.",
             director: "Ian Toynton",
             writtenBy: [
@@ -11587,10 +12603,10 @@ tags: [
             releaseDate: "September 8, 2005",
           },
           {
-            id: generateId(OC_Title + " " + "The Shape of Things to Come"),
+            id: generateId(OC_Title + " " + ocS3ep2_Title),
             seasonNumber: 3,
             episodeNumber: 2,
-            episodeTitle: "The Shape of Things to Come",
+            episodeTitle: ocS3ep2_Title,
             plot: "Sandy tries to encourage Kirsten to come home, but her friendship with Charlotte keeps her at rehab. The new Dean of Discipline determines Ryan and Marissa's fates at Harbor. Meanwhile, Summer is not pleased with Taylor Townsend arranging the school's kick-off carnival. Jimmy has an unexpected proposal for Julie.",
             director: "Tony Wharmby",
             writtenBy: "J. J. Philbin",
@@ -11667,10 +12683,10 @@ tags: [
             releaseDate: "December 8, 2005",
           },
           {
-            id: generateId(OC_Title + " " + "The Chrismukkah Bar-Mitzvahkkah"),
+            id: ocS3ep10_ID,
             seasonNumber: 3,
             episodeNumber: 10,
-            episodeTitle: "The Chrismukkah Bar-Mitzvahkkah",
+            episodeTitle: ocS3ep10_Title,
             plot: "Johnny's sudden misfortune forces him to take matters into his own hands, but Marissa and Ryan are determined to help. Kirsten reaches out to Julie about her living situation. Meanwhile, the holidays lead Summer to question Neil about her mother.",
             director: "Ian Toynton",
             writtenBy: "Josh Schwartz",
@@ -11911,10 +12927,10 @@ tags: [
                     writtenBy: "Josh Schwartz & Stephanie Savage",
                     releaseDate: "December 7, 2006",
                   },  {
-                    id: generateId(OC_Title + " " + "The Chrismukk-huh?"),
+                    id: generateId(OC_Title + " " + ocS4Ep7_Title),
                     seasonNumber: 4,
                     episodeNumber: 7,
-                    episodeTitle: "The Chrismukk-huh?",
+                    episodeTitle: ocS4Ep7_Title,
                     plot: "Ryan and Taylor fall off a ladder and end up in the hospital. Taylor confronts Veronica about her attitude. Meanwhile, a letter from Marissa is sent to the Cohen house.",
                     director: "Ian Toynton",
                     writtenBy: "J. J. Philbin & John Stephens",
@@ -13263,7 +14279,7 @@ tags: [
             ], 
           },
           {
-            episodeTitle: "The Family Ties",
+            episodeTitle: ocS2Ep7_Title,
             song: [
               {
                 id: generateId("Let's Go Olympic Hopefuls"),
@@ -14127,7 +15143,7 @@ tags: [
                     ]   
                   },
                   {
-                    episodeTitle: "The O.Sea",
+                    episodeTitle: ocS2Ep23_Title,
                     song: [
                       {
                         id: generateId("Dirty Lives Love as Laughter"),
@@ -14231,7 +15247,7 @@ tags: [
         noImage: false,
         songs: [
           {
-            episodeTitle: "The Aftermath",
+            episodeTitle: ocS3ep1_Title,
             song: [
                {
                  id: generateId("Beretta Manishevitz"),
@@ -14266,7 +15282,7 @@ tags: [
             ]
           },
           {
-            episodeTitle: "The Shape of Things to Come",
+            episodeTitle: ocS3ep2_Title,
             song: [
                 {
                   id: generateId("In Dreams Crash My Model Car"),
@@ -20838,6 +21854,7 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         finaleDate:  "1995-01-26" ,
         premiereEpisode: pilotLabel,
         finaleEpisode: "In Dreams Begin Responsibilities",
+        hasNewMainCast: false,
         title: "My So-Called Life, Season 1",
         posterUrl:
           toImage("https://m.media-amazon.com/images/I/61QvkI-155L._AC_UF894,1000_QL80_.jpg", "Poster image"),
@@ -21036,14 +22053,79 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         ],
       },
       ],
-    soundtrack: [
+      soundtrack: [
       {
         id: "my-so-called-life-sountrack",
-        type: "soundtrack",
-        noImage: true,
-        songs: []
-      }
-    ],
+        song: [
+               {
+                id: generateId("Make It Home Juliana Hatfield"),
+                title: "Make It Home",
+                artist: "Juliana Hatfield"
+              },
+              {
+                id: generateId("Soda Jerk Buffalo Tom"),
+                title: "Soda Jerk",
+                artist: "Buffalo Tom"
+              },
+              {
+                id: generateId("Genetic Sonic Youth"),
+                title: "Genetic",
+                artist: "Sonic Youth"
+              },
+              {
+                id: generateId("Petty Core Further"),
+                title: "Petty Core",
+                artist: "Further"
+              },
+              {
+                id: generateId("Drop A Bomb Madder Rose"),
+                title: "Drop A Bomb",
+                artist: "Madder Rose"
+              },
+              {
+                id: generateId("Fountain and Fairfax The Afghan Whigs (as Afghan Whigs)"),
+                title: "Fountain and Fairfax",
+                artist: "The Afghan Whigs (as Afghan Whigs)"
+              },
+              {
+                id: generateId("South Carolina 'Archers of Loaf'"),
+                title: "South Carolina",
+                artist: "'Archers of Loaf'"
+              },
+              {
+                id: generateId("Dawn Can't Decide The Lemonheads"),
+                title: "Dawn Can't Decide",
+                artist: "The Lemonheads"
+              },
+              {
+                id: generateId("The Book Song Frente!"),
+                title: "The Book Song",
+                artist: "Frente!"
+              },
+              {
+                id: generateId("Come See Me Tonight Daniel Johnston"),
+                title: "Come See Me Tonight",
+                artist: "Daniel Johnston"
+              },
+              {
+                id: generateId("Everybody Hurts R.E.M."),
+                title: "Everybody Hurts",
+                artist: "R.E.M."
+              },
+              {
+                id: generateId("Late At Night Buffalo Tom"),
+                title: "Late At Night",
+                artist: "Buffalo Tom"
+              },
+              
+              {
+                id: generateId("My So-Called Life W.G. Snuffy Walden (Guitars)"),
+                title: "My So-Called Life",
+                artist: "W.G. Snuffy Walden (Guitars)"
+              },
+             ]
+          }
+          ],
     narrator: ["Claire Danes"],
     themeSong: ["'My So-Called Life Theme' by W. G. Snuffy Walden"],
     creator: ["Winnie Holzman"],
@@ -21062,7 +22144,7 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
     title: "Freaks and Geeks",
     plot: "In a Michigan high school, a bright student begins hanging out with a group of 'freaks' while her younger brother navigates life with the 'geeks,' capturing the awkwardness and humor of growing up.",
     genre: "drama",
-tags: ["Comedy-drama", "Teen drama", "Coming-of-age"],
+   tags: ["Comedy-drama", "Teen drama", "Coming-of-age"],
     firstAirDate: "September 25, 1999",
     lastAirDate: "July 08, 2000",
     status: "Cancelled",
@@ -21203,6 +22285,8 @@ tags: ["Comedy-drama", "Teen drama", "Coming-of-age"],
     prodLocation: ["Santa Clarita, California"],
     prodCompanies: ["Apatow Productions", "DreamWorks Television"],
     network: ["NBC"],
+  },
+  ]
   },
   {
     id: "gilmore-girls",
@@ -24281,7 +25365,7 @@ tags: ["drama", "family", "teen-siblings"],
       "Steven Robman",
       "Daniel Attias",
       "Ian Biederman",
-      "${AllanHeinberg_Name}",
+      AllanHeinberg_Name,
     ],
     prodCompanies: [
       "Keyser/Lippman Productions",
@@ -24293,10 +25377,8 @@ tags: ["drama", "family", "teen-siblings"],
       {
        id:  "time-of-your-life",
        title: "Time of Your Life",
-       posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BNGNmMGEyYzMtMmU0Zi00NzMyLTg5Y2ItYzNlM2Y4ZDZhNzlmXkEyXkFqcGc@._V1_.jpg", "Poster image")
+       posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BNGNmMGEyYzMtMmU0Zi00NzMyLTg5Y2ItYzNlM2Y4ZDZhNzlmXkEyXkFqcGc@._V1_.jpg", "Poster image"),
       }
     ],
   },
-],
-}
 ]

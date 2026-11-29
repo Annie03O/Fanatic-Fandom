@@ -4,13 +4,14 @@ import { Song } from "./Song";
 export type Soundtrack = {
     id: string;
     type: "soundtrack" | "album";
-    songs: EpisodeSongInfo[];
+    songs: EpisodeSongInfo[]; 
     imgUrl?: string;
     noSeason?: number;
     noImage: boolean;
 }
 
 export type EpisodeSongInfo = {
-    episodeTitle: string;
+    id: string;
+    episodeTitle?: string;
     song?: Song[];
 }

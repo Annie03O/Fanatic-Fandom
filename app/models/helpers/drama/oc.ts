@@ -64,7 +64,7 @@ export var OC_ID = generateId(OC_Title);
               export var SummerRoberts_ID = generateId(SummerRoberts_fullName!)
     
             // Caleb
-               export var CalebNichols_lastName = "Nichols";
+               export var CalebNichols_lastName = "Nichol";
                export var CalebNichols_fullName = generateLabel(Caleb_Name, CalebNichols_lastName);
                export var CalebNichols_ID = generateId(CalebNichols_fullName!);
 
@@ -265,6 +265,10 @@ export var OC_ID = generateId(OC_Title);
          export var ocS2Ep4_Title = "The New Era"
          export var ocS2Ep4_ID = generateId(OC_Title + ocS2Ep4_Title)
 
+      //  Ep 7
+         export var ocS2Ep7_Title = "The Family Ties"
+         export var ocS2Ep7_ID = generateId(OC_Title + ocS2Ep7_Title)
+
       //  Ep 11
          export var ocS2Ep11_Title =  "The Second Chance"
          export var ocS2Ep11_ID = generateId(OC_Title + ocS2Ep11_Title)
@@ -291,13 +295,35 @@ export var OC_ID = generateId(OC_Title);
           export var ocS2Ep20_Title = "The O.C Confidential";
           export var ocS2Ep20_ID = generateId(OC_Title + ocS2Ep20_Title);
 
+        // Ep 23
+          export var ocS2Ep23_Title = "The O.Sea";
+          export var ocS2Ep23_ID = generateId(OC_Title + ocS2Ep23_Title);
+
 
     // season 3
        export var ocS3_ID = generateId(OC_Title + " Season 3");
 
-       //Ep 8
+       // Ep 1
+          export var ocS3ep1_Title = "The Aftermath";
+          export var ocS3ep1_ID = generateId(OC_Title + " " + ocS3ep1_Title)
+
+      // Ep 2
+          export var ocS3ep2_Title = "The Shape of Things to Come";
+          export var ocS3ep2_ID = generateId(OC_Title + " " + ocS3ep2_Title) 
+       
+
+       // Ep 3
+          export var ocS3ep3_Title = "The End of Innoncence";
+          export var ocS3ep3_ID = generateId(OC_Title + " " + ocS3ep3_Title) 
+      
+      //Ep 8
           export var ocS3ep8_Title = "The Game Plan";
           export var ocS3ep8_ID = generateId(OC_Title + " " + ocS3ep8_Title)
+
+      // Ep 10
+          export var ocS3ep10_Title = "The Chrismukkah Bar-Mitzvahkkah";
+          export var ocS3ep10_ID = generateId(OC_Title + " " + ocS3ep10_Title)
+
 
        // Ep 16
           export var ocS3Ep16_Title = "The Road Warrior";
@@ -338,6 +364,10 @@ export var OC_ID = generateId(OC_Title);
            export var ocS4Ep6_Title = "The Summer Bummer";
            export var ocS4Ep6_ID = generateId(OC_Title + " " + ocS4Ep6_Title);
 
+        // Ep 7
+           export var ocS4Ep7_Title = "The Chrismukk-huh?"
+           export var ocS4Ep7_ID = generateId(OC_Title + " " + ocS4Ep7_Title);
+
         //Ep 15   
            export var ocS4Ep15_Title = "The Night Moves";
            export var ocS4Ep15_ID = generateId(OC_Title + " " + ocS4Ep15_Title);
@@ -345,3 +375,6 @@ export var OC_ID = generateId(OC_Title);
         //Ep 16
            export var ocSeriesFinale_Title = "The End's Not Near, It's Here"
            export var ocSeriesFinale_ID = generateId(OC_Title + " " + ocSeriesFinale_Title);    
+
+// Places
+   export const NPGroup = "the Newport Group"

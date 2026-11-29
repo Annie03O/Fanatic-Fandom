@@ -6,7 +6,7 @@ import { ShowInfobox as Infobox } from "./ShowInfobox";
 import { Show } from "../../models/types/structure/Show";
 import SoundtrackPortals from "../Music/SoundtrackPortals";
 import RelatedPortal from "../RelatedPortal";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { SoundtrackBreakDown } from "../Music/SoundtrackBreakdown";
 import { MoviePortal } from "../Movies/MoviePortal";
 import { EpisodeBreakdownComponent } from "@/app/models/objects/EpisodeBreakdownComponent";
@@ -22,39 +22,25 @@ const ShowPage = ({genre}: ShowPageProps) => {
     const [showEpisodes, setShowEpisodes ] = useState(false);
     const [showSoundtrack, setShowSoundtrack ] = useState(false);
     const [selectedEpisode, setSelectedEpisode] = useState<number | null>(null);
-    const [expand, setExpand] = useState(false);
     
     
-    let series: Show | undefined;
-    
-    slugCatalog.map((i) => {
-        if (genre === i.genre) {
-            series = i.item.items.find((s) => s.slug === slug)
-        }
-    })
-    
-    if (series === undefined) return null;
-    
+    const series: Show | undefined = slugCatalog
+        .filter((i) => i.genre === genre)
+        .flatMap((i) => i.item.items)
+        .find((s) => s.slug === slug);
+
     const relatedShow = series?.related?.[0] as { title?: string; id?: string } | undefined;
-    
     const seasons = series?.seasons ?? [];
     const season = seasons.find((s) => s.id);
-    if (seasons === undefined) {
-        console.error("Season is undefined");
-        return null;
-    }
-    
     const movies = series?.movies ?? [];
-    
-    if (!series) return <section>Series not found</section>
+    const soundtrack = series?.soundtrack.find((i) => i.id);
 
-    if (season === undefined)return console.error("Season not found");
+    if (soundtrack === undefined) return console.error("Soundtrack not found");
     
-    
-    document.title = series.title;
-    
-    const episodeBreakdownList = season.episodeBreakdown ?? EMPTY_EPISODES;
 
+    // Shows without seasons keep episodes on the series itself; otherwise fall back to the first season.
+    const episodeBreakdownList = series?.episodeBreakdown ?? season?.episodeBreakdown ?? EMPTY_EPISODES;
+    
     const episodes = useMemo(() => {
       const episodeNumbers = episodeBreakdownList.flatMap((episode) =>
         Array.isArray(episode.episodeNumber)
@@ -73,8 +59,18 @@ const ShowPage = ({genre}: ShowPageProps) => {
        );
   }, [episodeBreakdownList, selectedEpisode]);
 
+    useEffect(() => {
+        if (series) document.title = series.title;
+    }, [series]);
 
+    if (!series) return <section>Series not found</section>;
+
+    const hasRelated = (series.related?.length ?? 0) > 0;
+    const hasOwnEpisodes = (series.episodeBreakdown?.length ?? 0) > 0;
+
+    console.log(seasons.length);
     
+
     return (
         <main className="flex flex-col ">
             <article className=" text-[#d1c3e3] md:w-full p-1 flex flex-col">            
@@ -88,11 +84,13 @@ const ShowPage = ({genre}: ShowPageProps) => {
                        </section>
                        <section className={
                         `
+                           row-start-1
+                           w-full
                            lg:row-start-3 
                            lg:row-span-5  
-                           col-span-10 
-                           ${seasons.length > 1 ? "lg:col-span-6" : "col-start-2"}  
-                           w-full 
+                           border
+                           border-gray-800
+                           ${seasons.length > 0 || (hasOwnEpisodes && hasRelated) ?"lg:col-span-6 " : "col-start-2 w-full col-span-10 "}   
                            flex 
                            flex-col 
                            justify-center 
@@ -116,15 +114,15 @@ const ShowPage = ({genre}: ShowPageProps) => {
                                   )}
                               </section>
                        
-                {seasons.length === 1 && season?.episodeBreakdown ? season.episodeBreakdown.length > 0 && (
-                    <section className="col-span-10 col-start-1 lg:row-start-8 h-[1000px]">
+                    {series.numberOfSeasons === 1 && episodeBreakdownList.length > 0 ? (
+                    <section className="col-span-12 col-start-1 lg:row-start-8 h-[1000px]">
                         <span className="flex gap-3 items-center">
                             <h1 className="text-3xl ml-2">Episodes</h1>
                             {
                               visibleEpisodes.length > 1 ? 
                                  showEpisodes === true 
-                                   ? <button className="text-blue-300 underline" onClick={() =>setShowEpisodes(false)}>Collapse</button> 
-                                   : <button className="tex<t-blue-300 underline" onClick={() =>setShowEpisodes(true)}>Expand</button> 
+                                   ? <button className="text-blue-300 underline" onClick={() => setShowEpisodes(false)}>Collapse</button> 
+                                   : <button className="text-blue-300 underline" onClick={() => setShowEpisodes(true)}>Expand</button> 
                               : null}
 
                         </span>
@@ -149,7 +147,7 @@ const ShowPage = ({genre}: ShowPageProps) => {
 
                             {visibleEpisodes.map((episode, index) => (
                                 <EpisodeBreakdownComponent
-                                  key={`${season.id}-${episode.id || "episode"}-${index}`}
+                                  key={`${episode.seasonNumber}-${episode.id || "episode"}-${index}`}
                                   episode={episode}
                                   slug={slug}
                                 />
@@ -168,9 +166,9 @@ const ShowPage = ({genre}: ShowPageProps) => {
                                     Collapse
                                 </button> 
                               : <button 
-                                 className="tex<t-blue-300 underline" 
+                                 className="text-blue-300 underline" 
                                  onClick={
-                                    () =>setShowSoundtrack(true)
+                                    () => setShowSoundtrack(true)
                                     }
                                 >
                                   Expand
@@ -180,19 +178,15 @@ const ShowPage = ({genre}: ShowPageProps) => {
                         <section className={
                             `
                               ${
-                                 showSoundtrack === false && series.soundtrack.length > 1 
-                                 ? " h-1/6 overflow-y-scroll" 
-                                 : "block"
+                                 showSoundtrack === false && soundtrack 
+                                 ? " h-1/3 overflow-hidden flex w-full justify-center" 
+                                 : "block flex items-center justify-center"
                                 } 
                                 border-b
                                 `
                               }
                               >
-                            {
-                              series.soundtrack !== undefined 
-                              ? series.soundtrack.map((s) => (
-                                <SoundtrackBreakDown key={s.id} songs={s.songs}/>
-                            )) : undefined}
+                            { <SoundtrackBreakDown showSoundtrack={showSoundtrack} songs={series.soundtrack}/>}
                         </section>
 
                     </section>

@@ -60,9 +60,8 @@ export const findSecondPageId = (
   ,
   character: MiniCharacter,
 ) => {
-  console.log("findSecondPageId: ", character);
   
-  const secondCharacter = characters.find((i) => i.content.id !== character.content.id);
+  const secondCharacter = characters.find((i) => i.content.id === character.content.id);
   
   return secondCharacter;
 };

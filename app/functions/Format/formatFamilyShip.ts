@@ -64,7 +64,33 @@ export function formatFamilyShip(ship: Relationship, gender: "F"  | "M" | "Non-B
       return named(base);
     }
 
-    if (ship.extended === true) {  
+    if (ship.family === "Grandparent/Grandchild") {
+      const grandparent =
+        gender === "F" ? "Grandmother"
+        : gender === "M" ? "Grandfather"
+        : "Grandparent"
+
+      const grandchild =
+        gender === "F" ? "Granddaughter"
+        : gender === "M" ? "Grandson"
+        : "Grandchild"
+
+      const base =
+        charater.older === true ? grandparent
+        : charater.older === false ? grandchild
+        : "Grandparent/Grandchild"
+
+      // mest specifikt först
+      if (tof === "Biological" && ship.adopted) return named(`Birth ${base}`);
+      if (tof === "Biological") return named(base);
+      if (tof === "Step") return named(`Step ${base}`);
+      if (tof === "Adoptive") return named(`Adoptive ${base}`);
+      if (tof === "In-Law") return named(`${base} In Law`);
+
+      return named(base);
+    }
+
+    if (ship.extended === true) {
       const side = ship.ifExtended === "Maternal" && charater.older === true ? "Maternal" : charater.older === true ? "Paternal" : ""
       if (ship.family === "Pibling/Nibling") {
         const pibling =
@@ -102,34 +128,6 @@ export function formatFamilyShip(ship: Relationship, gender: "F"  | "M" | "Non-B
         if (tof === "Adoptive") return named(`${side} Adoptive Cousin`);
       
         return named("Cousin");
-      }
-      
-
-      if (ship.family === "Grandparent/Grandchild") {
-        const grandparent = 
-         gender === "F" ? "Grandmother" 
-          : gender === "M" ? "Grandfather" 
-          : "Grandparent"
-
-        const grandchild =
-         gender === "F" ? "Grandaughter" 
-          : gender === "M" ? "Grandson"
-          : "Grandchild"
-
-        const base =
-         charater.older === true ? grandparent 
-          : charater.older === false ? grandchild 
-          : "Grandparent/Grandchild"
-
-
-        // mest specifikt först
-        if (tof === "Biological" && ship.adopted) return named(`Birth ${base}`);
-        if (tof === "Biological") return named(base);
-        if (tof === "Step") return named(`Step ${base}`);
-        if (tof === "Adoptive") return named(`Adoptive ${base}`);
-        if (tof === "In-Law") return named(`${base} In Law`);
-      
-        return named(base);
       }
     }
 

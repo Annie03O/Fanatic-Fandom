@@ -53,7 +53,7 @@ export const generateLabel = (i: Relationship): string => {
           if (i.typeOfFamily ===  "In-Law") return `${i.name} ${base} In Law`
         }
 
-        i.older === true ? `Older ${base}` : `Younger ${base}` 
+        mini.older === true ? `Older ${base}` : `Younger ${base}` 
       return base;
     }
     if (i.family === "Parent/Child") {
