@@ -8478,7 +8478,7 @@ tags: [
           ]
         },
         status: "Deceased",
-        birthday: "May 4, 1998",
+        birthday: "May 4, 1988",
         dateOfDeath: "May 18, 2006",
         causeOfDeath: "Car Accident",
         residence: [
@@ -9257,16 +9257,142 @@ tags: [
         seasons: [ocS1_ID, ocS2_ID],
         firstName: Luke_Name,
         lastName: LukeWard_lastName,
+        gender: "M",
+        birthday: "1988",
+        personality: "Luke Ward starts out as the classic Newport jock: Marissa's water polo boyfriend, cocky and possessive, and a bully who instantly sees Ryan as a threat. He's not very deep at first and goes along with the crowd, and he cheats on Marissa with Holly. As the first season goes on, he turns out to be more decent and loyal than he seemed. He becomes a good friend to Ryan and shows real vulnerability, especially when it comes out that his father is gay and Luke struggles with the gossip. His judgment is still shaky, as his secret affair with Julie shows, but overall he grows from a one-note bully into a fairly good-hearted, if impulsive, guy.",
+        minorRelationships: [
+          // Family
+             {
+              name: "Carson Ward", 
+              type: "Family",
+              family: "Parent/Child",
+              older: true,
+              typeOfFamily: "Biological",
+              gender: "M",
+             },
+             {
+              name: "Meredith Ward", 
+              type: "Family",
+              family: "Parent/Child",
+              older: true,
+              typeOfFamily: "Biological",
+              gender: "F",
+             },
+             {
+              name: "Eric Ward", 
+              type: "Family",
+              family: "Sibling",
+              older: false,
+              typeOfFamily: "Biological",
+              gender: "M",
+             },
+             {
+              name: "Brad Ward", 
+              type: "Family",
+              family: "Sibling",
+              older: false,
+              typeOfFamily: "Biological",
+              gender: "M",
+             },
+          // Romances
+             {
+               name: "Amanda",
+               type: "Romantic",
+               romantic: "Girlfriend/Boyfriend",
+               gender: "F"
+             },
+             {
+               name: "Holly Fisher",
+               type: "Romantic",
+               romantic: "Fling",
+             },
+             {
+               name: "Julie",
+               type: "Romantic",
+               romantic: "Fling",
+             },
+        ],
         actor: "Chris Carmack",
         imageUrl: {
           src: "https://i.pinimg.com/736x/99/8f/5b/998f5b42beea469a1cd82a008fd3d3d1.jpg",
           alt: "Close up on Luke smiling in the car.",
           pageId: [
             ocS1_ID,
-            ocS1Ep12_ID
+            ocS1Ep12_ID,
+            LukeWard_ID
           ],  
         },
+        posterUrl: {
+          src: "https://static.wikia.nocookie.net/ocwikia/images/1/11/LukeWard-S1.jpg/revision/latest?cb=20220720204455",
+          alt: "Poster of Luke",
+          pageId: [
+            OC_ID,
+            LukeWard_ID,
+            ocS1_ID
+          ]
+        },
+        residence: [
+          {
+            place: "Portland",
+            started: "2004",
+            hasEnded: false
+          },
+          {
+            place: "Newport Beach, California",
+            started: "1988",
+            ended: "2004",
+            hasEnded: true
+          }
+        ],
+        education: [
+          {
+            place: "Unnamed School in Portland",
+            started: "2004",
+            ended: "2007",
+            hasEnded: true
+          },
+          {
+            place: "Harbor High School",
+            started: "2003",
+            ended: "2004",
+            hasEnded: true
+          },
+        ],
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "Luke is a wealthy, spoiled, popular student in Newport Beach and the captain of the water polo team. He has little patience for outsiders, which he proves in the pilot when he gets into a fight with Ryan Atwood, the new kid from Chino. After beating Ryan up, Luke delivers what may be the show's most famous line, \"Welcome to the O.C., bitch!\", which later became the tagline in the first season's trailers. He also picks on Seth Cohen all the time. After an unlikely series of events, though, Luke ends up close friends with Ryan and Seth. He even makes peace with his ex-girlfriend Marissa and accepts her relationship with Ryan.",
+              "Luke and Marissa Cooper dated from fifth grade until their junior year. He can't stand Ryan at first, and the two clash often. Still, Luke shows a softer side early on. He pulls Ryan out of the burning model home in the second episode and helps Ryan's mother when she gets drunk and falls apart at Vegas Night. Not long after, Marissa loses her virginity to Luke. Then, on a trip to Tijuana, she catches him cheating on her with Holly Fischer, one of her best friends. Devastated, she overdoses on painkillers in an alley. Ryan finds her and gets her to the hospital, where her mother, Julie, tries to push her into rehab. Luke shows up feeling guilty about his part in what happened and helps Ryan and Marissa sneak out.",
+              "After that, Luke mostly fades into the background until he and Ryan get stuck together on a school project. They connect over cars when Luke takes Ryan to his father's dealership to check out the newest sports cars. Right after that, they see Luke's father, Carson, kissing another man. Once his father comes out, Luke loses his place in his old crowd and finds himself at the bottom of the social ladder for the first time. Ryan and Seth welcome him in, and he becomes friends with them, Marissa, Summer and Anna.",
+              "As part of the group, Luke turns friendlier and more relaxed, and he becomes known for being a lovable goofball who's always up for a beer. He joins the others at a Rooney concert, where he shows off his guitar playing and songwriting, and on a trip to a golf resort, where he proves to be a loyal friend to Ryan. After Ryan, he's the next one to get suspicious of Oliver Trask, and he backs Ryan through all the drama that follows, even offering to \"drop the Great Gatsby.\" He also makes a move on Summer Roberts, who laughs it off and stays loyal to her best friend, Marissa.",
+              "Lonely, Luke eventually starts sleeping with Marissa's mother, Julie Cooper, and Marissa later finds out. When his parents divorce, Luke decides to move to Portland to live with his father, but first he wants to tell everyone goodbye. Marissa won't talk to him. Upset, he drives off drunk and crashes his car. Ryan and Marissa visit him in the hospital, where Marissa forgives him and tells him she'll miss him. In his last scene of the season, Ryan promises to come see him in Portland. Luke jokes that he'll turn into the next Ryan: he'll fall for the football captain's girlfriend, get into a fight with the captain, and hear him say, \"Welcome to Portland, bitch.\"",
+            ],
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "Luke and his father show up in the first episode of Season 2. Seth has run away from home after Ryan left Newport, and he's been staying with them in Portland. Sandy asks Ryan to go up there and talk Seth into coming home, and the three boys are shown playing video games together in the living room. After that, Luke barely comes up for the rest of the season, though he seems to be doing well and has a new girlfriend, Amanda."
+            ],
+          },
+          {
+            seasonNumber: 3,
+            summary: [
+              "Marissa mentions to Volchok how her and Summer, the only time they really fought, was when she sat with Luke on the bus on the way to the Museum of Tolerance, while Summer and Luke were engaged in second grade."
+            ],
+          },
+          {
+            seasonNumber: 4,
+            summary:  [
+              "Luke appears only in a cartoon drawing of Seth's in \"The Avengers\" when Ryan, Seth, Summer, Sandy and Kirsten are at the comic book shop watching a slide show.",
+              "In another episode, Luke briefly appeared in a flashback sequence in the episode \"The Case of the Franks\" set in 1998 when he was ten years old. He attended class with Seth, Summer, Holly, Taylor, and Marissa, who is not seen in the flashback.",
+            ]
+          }
+        ],
         promo: true,
+        firstEpisode: ocPilot_Title,
+        lastEpisode: ocS2Ep1_Title,
+        
       },
       {
         id: generateId(TaylorTownsend_fullName),

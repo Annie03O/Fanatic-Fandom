@@ -155,7 +155,7 @@ export const CharacterInfobox = ({ show, character }: Props) => {
   }
 
   return (
-    <section className="flex flex-col justify-content items-center bg-[#f2e8ff] text-black shadow-sm shadow-gray-400">
+    <section className="flex flex-col justify-content items-center bg-[#f2e8ff] text-black shadow-sm shadow-gray-400 ">
       <header className="bg-black text-[#f2e8ff] w-full ">
         <h2 className="text-3xl text-center">{displayName}</h2>
         </header>
@@ -173,7 +173,7 @@ export const CharacterInfobox = ({ show, character }: Props) => {
           />
         </button>
       ) : null}
-      <section className="text-md">
+      <section className="text-md w-full">
         {Array.from(fieldsByCategory, ([category, fields]) => (
           <section key={category}>
             <h3 className="border-b border-gray-500 px-2 py-1 text-xl font-bold text-center text-[#d1c3e3] bg-black">
@@ -188,7 +188,7 @@ export const CharacterInfobox = ({ show, character }: Props) => {
               const renderDeceasedRow = () => (
                 <section>
                   <header>
-                    <h4 className="borsewder-b border-gray-500 px-2 py-1 text-lg font-bold text-center bg-black text-[#d1c3e3]">Deseased</h4>
+                    <h4 className="border-b border-gray-500 px-2 py-1 text-lg font-bold text-center bg-black text-[#d1c3e3]">Deseased</h4>
                   </header>
                 <section className="flex flex-row-reverse justify-center gap-2  border-b border-gray-400 pl-1">
                 
