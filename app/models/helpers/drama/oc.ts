@@ -294,6 +294,10 @@ export var OC_ID = generateId(OC_Title);
          export var ocS2Ep8_Title = "The Power of Love"
          export var ocS2Ep8_ID = generateId(OC_Title + ocS2Ep8_Title)
 
+      // Ep 10
+         export var ocS2Ep10_Title = "The Accomplice"
+         export var ocS2Ep10_ID = generateId(OC_Title + ocS2Ep10_Title)
+
 
       //  Ep 11
          export var ocS2Ep11_Title =  "The Second Chance"
@@ -305,50 +309,83 @@ export var OC_ID = generateId(OC_Title);
          export var ocS2Ep12_ID = generateId(OC_Title + ocS2Ep12_Title)
 
 
-        // Ep 14   
-          export var ocS2Ep14_Title = "The Rainy Day Women";
-          export var ocS2Ep14_ID = generateId(OC_Title + ocS2Ep14_Title)
+      // Ep 14   
+        export var ocS2Ep14_Title = "The Rainy Day Women";
+        export var ocS2Ep14_ID = generateId(OC_Title + ocS2Ep14_Title)
+
+      // Ep 15   
+        export var ocS2Ep15_Title =  "The Mallpisode";
+        export var ocS2Ep15_ID = generateId(OC_Title + ocS2Ep15_Title)
+
         
-        // Ep 16   
-          export var ocS2Ep16_Title = "The Blaze of Glory";
-          export var ocS2Ep16_ID = generateId(OC_Title + ocS2Ep16_Title)
+      // Ep 16   
+        export var ocS2Ep16_Title = "The Blaze of Glory";
+        export var ocS2Ep16_ID = generateId(OC_Title + ocS2Ep16_Title)
 
-        // Ep 18
-          export var ocS2Ep18_Title = "The Risky Business"
-          export var ocS2Ep18_ID = generateId(OC_Title + ocS2Ep18_Title)
+      // Ep 18
+        export var ocS2Ep18_Title = "The Risky Business"
+        export var ocS2Ep18_ID = generateId(OC_Title + ocS2Ep18_Title)
 
-        // Ep 20
-          export var ocS2Ep20_Title = "The O.C Confidential";
-          export var ocS2Ep20_ID = generateId(OC_Title + ocS2Ep20_Title);
+      // Ep 19
+        export var ocS2Ep19_Title = "The Rager"
+        export var ocS2Ep19_ID = generateId(OC_Title + ocS2Ep19_Title)
 
-        // Ep 23
-          export var ocS2Ep23_Title = "The O.Sea";
-          export var ocS2Ep23_ID = generateId(OC_Title + ocS2Ep23_Title);
+      // Ep 20
+        export var ocS2Ep20_Title = "The O.C Confidential";
+        export var ocS2Ep20_ID = generateId(OC_Title + ocS2Ep20_Title);
+
+      // Ep 22
+        export var ocS2Ep22_Title = "The Showdown";
+        export var ocS2Ep22_ID = generateId(OC_Title + ocS2Ep22_Title);
+
+      // Ep 23
+        export var ocS2Ep23_Title = "The O.Sea";
+        export var ocS2Ep23_ID = generateId(OC_Title + ocS2Ep23_Title);
 
 
     // season 3
        export var ocS3_ID = generateId(OC_Title + " Season 3");
 
        // Ep 1
-          export var ocS3ep1_Title = "The Aftermath";
-          export var ocS3ep1_ID = generateId(OC_Title + " " + ocS3ep1_Title)
+          export var ocS3Ep1_Title = "The Aftermath";
+          export var ocS3Ep1_ID = generateId(OC_Title + " " + ocS3Ep1_Title)
 
       // Ep 2
-          export var ocS3ep2_Title = "The Shape of Things to Come";
-          export var ocS3ep2_ID = generateId(OC_Title + " " + ocS3ep2_Title) 
+          export var ocS3Ep2_Title = "The Shape of Things to Come";
+          export var ocS3Ep2_ID = generateId(OC_Title + " " + ocS3Ep2_Title) 
        
+      // Ep 3
+          export var ocS3Ep3_Title = "The End of Innoncence";
+          export var ocS3Ep3_ID = generateId(OC_Title + " " + ocS3Ep3_Title) 
 
-       // Ep 3
-          export var ocS3ep3_Title = "The End of Innoncence";
-          export var ocS3ep3_ID = generateId(OC_Title + " " + ocS3ep3_Title) 
+      // Ep 4
+          export var ocS3Ep4_Title = "The Last Waltz";
+          export var ocS3Ep4_ID = generateId(OC_Title + " " + ocS3Ep4_Title) 
+
+      // Ep 6
+          export var ocS3Ep6_Title = "The Swells";
+          export var ocS3Ep6_ID = generateId(OC_Title + " " + ocS3Ep6_Title) 
+      
+      //Ep 7
+          export var ocS3Ep7_Title = "The Anger Management";
+          export var ocS3Ep7_ID = generateId(OC_Title + " " + ocS3Ep7_Title)
+
       
       //Ep 8
-          export var ocS3ep8_Title = "The Game Plan";
-          export var ocS3ep8_ID = generateId(OC_Title + " " + ocS3ep8_Title)
+          export var ocS3Ep8_Title = "The Game Plan";
+          export var ocS3Ep8_ID = generateId(OC_Title + " " + ocS3Ep8_Title)
 
       // Ep 10
-          export var ocS3ep10_Title = "The Chrismukkah Bar-Mitzvahkkah";
-          export var ocS3ep10_ID = generateId(OC_Title + " " + ocS3ep10_Title)
+          export var ocS3Ep10_Title = "The Chrismukkah Bar-Mitzvahkkah";
+          export var ocS3Ep10_ID = generateId(OC_Title + " " + ocS3Ep10_Title)
+
+      // Ep 14
+          export var ocS3Ep14_Title = "The Cliffhanger";
+          export var ocS3Ep14_ID = generateId(OC_Title + " " + ocS3Ep14_Title)
+      
+      // Ep 14
+          export var ocS3Ep15_Title = "The Heavy Lifting";
+          export var ocS3Ep15_ID = generateId(OC_Title + " " + ocS3Ep15_Title)
 
 
        // Ep 16
@@ -384,6 +421,13 @@ export var OC_ID = generateId(OC_Title);
       export var ocS4_ID = generateId(OC_Title + " Season 4");
       
       //Episodes
+       //Ep 3
+           export var ocS4Ep1_Title = "The Avengers";
+           export var ocS4Ep1_ID = generateId(OC_Title + " " + ocS4Ep1_Title);
+
+       //Ep 3
+           export var ocS4Ep3_Title = "The Cold Turkey";
+           export var ocS4Ep3_ID = generateId(OC_Title + " " + ocS4Ep3_Title);
 
         //Ep 5
            export var ocS4Ep5_Title = "The Sleeping Beauty";
@@ -397,9 +441,23 @@ export var OC_ID = generateId(OC_Title);
            export var ocS4Ep7_Title = "The Chrismukk-huh?"
            export var ocS4Ep7_ID = generateId(OC_Title + " " + ocS4Ep7_Title);
 
+        // Ep 8
+           export var ocS4Ep8_Title =  "The Earth Girls Are Easy"
+           export var ocS4Ep8_ID = generateId(OC_Title + " " + ocS4Ep8_Title);
+
         // Ep 10   
            export var ocS4Ep10_Title = "The French Connection"
            export var ocS4Ep10_ID = generateId(OC_Title + " " + ocS4Ep10_Title); 
+
+         // Ep 11   
+           export var ocS4Ep11_Title = "The Dream Lover"
+           export var ocS4Ep11_ID = generateId(OC_Title + " " + ocS4Ep11_Title); 
+
+
+        // Ep 12   
+           export var ocS4Ep12_Title = "The Groundhog Day"
+           export var ocS4Ep12_ID = generateId(OC_Title + " " + ocS4Ep12_Title); 
+
 
 
         // Ep 13

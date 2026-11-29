@@ -53,10 +53,11 @@ import {
   ocS1Ep8_Title, 
   ocS1Ep9_ID, 
   ocS1Ep9_Title, 
-  ocS2_ID, ocS2Ep11_ID, ocS2Ep12_ID, ocS2Ep12_Title, ocS2Ep14_ID, ocS2Ep14_Title, ocS2Ep16_ID, ocS2Ep16_Title, ocS2Ep18_ID, ocS2Ep18_Title, ocS2Ep1_ID, 
+  ocS2_ID, ocS2Ep10_Title, ocS2Ep11_ID, ocS2Ep12_ID, ocS2Ep12_Title, ocS2Ep14_ID, ocS2Ep14_Title, ocS2Ep15_Title, ocS2Ep16_ID, ocS2Ep16_Title, ocS2Ep18_ID, ocS2Ep18_Title, ocS2Ep19_Title, ocS2Ep1_ID, 
   ocS2Ep1_Title, 
   ocS2Ep20_ID, 
   ocS2Ep20_Title, 
+  ocS2Ep22_Title, 
   ocS2Ep23_Title, 
   ocS2Ep2_Title, 
   ocS2Ep3_Title, 
@@ -65,11 +66,11 @@ import {
   ocS2Ep7_Title, 
   ocS2Ep8_Title, 
   ocS3_ID, 
-  ocS3ep10_ID, ocS3ep10_Title, ocS3Ep16_ID, ocS3Ep16_Title, ocS3Ep17_ID, ocS3Ep18_ID, ocS3Ep18_Title, ocS3ep1_Title, ocS3Ep20_ID, ocS3Ep20_Title, ocS3Ep21_ID, ocS3Ep21_Title, ocS3Ep23_Title, ocS3ep2_ID, ocS3ep2_Title, ocS3ep3_Title, ocS3ep8_ID, 
-  ocS3ep8_Title, 
+  ocS3Ep10_ID, ocS3Ep10_Title, ocS3Ep14_Title, ocS3Ep15_Title, ocS3Ep16_ID, ocS3Ep16_Title, ocS3Ep17_ID, ocS3Ep18_ID, ocS3Ep18_Title, ocS3Ep1_Title, ocS3Ep20_ID, ocS3Ep20_Title, ocS3Ep21_ID, ocS3Ep21_Title, ocS3Ep23_Title, ocS3Ep2_ID, ocS3Ep2_Title, ocS3Ep3_Title, ocS3Ep4_Title, ocS3Ep6_Title, ocS3Ep7_Title, ocS3Ep8_ID, 
+  ocS3Ep8_Title, 
   ocS3Finale_ID, 
   ocS3Finale_Title, 
-  ocS4_ID, ocS4Ep10_ID, ocS4Ep14_Title, ocS4Ep15_ID, ocS4Ep15_Title, ocS4Ep5_ID, ocS4Ep6_Title, ocS4Ep7_Title, ocSeriesFinale_ID, 
+  ocS4_ID, ocS4Ep10_ID, ocS4Ep10_Title, ocS4Ep11_Title, ocS4Ep12_Title, ocS4Ep13_Title, ocS4Ep14_Title, ocS4Ep15_ID, ocS4Ep15_Title, ocS4Ep1_Title, ocS4Ep3_Title, ocS4Ep5_ID, ocS4Ep5_Title, ocS4Ep6_Title, ocS4Ep7_Title, ocS4Ep8_Title, ocSeriesFinale_ID, 
   ocSeriesFinale_Title, 
   OliverTrask_firstName, 
   OliverTrask_ID, 
@@ -9418,7 +9419,7 @@ tags: [
           alt: "Taylor is sitting in a booth at the diner, wearing a knitted light green sweater on top of a white button-up shirt.",
           pageId: [
             ocS3_ID,
-            ocS3ep8_ID
+            ocS3Ep8_ID
           ]
         },
         posterUrl:  {
@@ -9428,6 +9429,46 @@ tags: [
             ocS4_ID
           ]
         },
+        residence: [
+          {
+            place: "Paris, France",
+            started: "2011",
+            hasEnded: false
+          },
+          {
+            place: "Newport Beach, California",
+            wasBornHere: true, 
+            ended: "2011",
+            hasEnded: true
+          },
+        ],
+        occupation: [
+          {
+            place: "Université La Sorbonne Student",
+            started: "2011",
+            hasEnded: false
+          },
+          {
+            place: "Harbor High School",
+            started: "Before 2003",
+            ended: "2006",
+            hasEnded: true,
+          }
+        ],
+        personality: "Taylor Townsend joins The O.C. in season three as Summer Roberts's preppy, scheming rival. At first she's a neurotic, irritating overachiever who stalks Seth and tries to break up his relationship with Summer. Underneath that ambition is real neediness. Her perfectionist mother emotionally neglects her and she has grown up mostly without a father, so she craves affection and quickly fixates on any man who shows her kindness or help. Actress Autumn Reeser has said Taylor's \"desperate ambition\" comes from these troubles at home. By season four, Taylor often escapes her mother's constant put-downs by spending time in Summer's room or at the Cohens' house.",
+        characterArc: [
+          {
+            seasonNumber: 3,
+            summary: [
+              "After Marissa Cooper is expelled from Harbor High School, she can no longer serve as Student Social Chair, and Taylor quickly takes over the job without anyone officially giving it to her. Her move infuriates Marissa's best friend, Summer Roberts.",
+              "Taylor's grab for power pushes Summer, who had little interest in the role, to run for social chair herself. Her first big challenge is the annual school carnival, and she pulls it off, organizing the rides, food and events. But when she plans a school dance, Taylor steals the credit along with Jack Hess, Harbor's new dean of discipline. Taylor famously declares, \"This is... the end of Summer.\"",
+              "At first, Summer is the only one who sees what Taylor is up to. Marissa is only mildly curious about Taylor's life, and Summer's boyfriend, Seth Cohen, doesn't believe her at all. At the dance, Summer follows Taylor and catches her kissing Dean Hess in his office. She tries to tell Seth what she saw, but nobody believes her.",
+              "So Summer sets a trap to get proof she can show Seth. She tells Taylor that Dean Hess has been seen making out with another teacher under the bleachers. Then she and Seth lure Taylor to the Mermaid Inn, supposedly to meet the dean. When Taylor arrives, Seth and Summer open the door instead and start confronting her. It turns out Summer had taken pictures of Taylor and the dean kissing on her Sidekick and sent them to Sandy Cohen. Sandy later reveals that when he confronted Dean Hess, Taylor confessed everything about the affair.",
+              "Taylor organizes a mandatory senior lock-in and tries to address her classmates, but they mock her and throw things at her. Seth steps in to help, and without meaning to, he wins her over. Wanting him to herself, Taylor leaves Summer, who shows up late, stuck outside by pretending she can't hear her.",
+              "Later, when Seth and Summer want to get Marissa back into Harbor, they ask Taylor to help collect signatures for their petition. She refuses at first but soon agrees to help. Her mother threatens to take away her car and her college fund, which makes her back off for a while. But at the school board hearing, Taylor defies her mother and speaks up for Marissa. Her classmates, and especially Summer, gain new respect for her. At the end of Season 3, Seth welcomes Taylor into the \"inner circle,\" and she proudly names the group \"The Core Five.\"",
+            ]
+          }
+        ],
         minorRelationships: [
           // Family
              {
@@ -9493,10 +9534,27 @@ tags: [
               ],
             },
             {
+              id: generateId("Taylor and Dean Hess"),
               name: "Jack Hess",
               type: "Romantic",
               romantic: "Affair",
-              gender: "M"
+              gender: "M",
+              characters: [
+                {
+                  content: {
+                    id: TaylorTownsend_ID,
+                    label: TaylorTownsend_fullName,
+                    gender: "F",
+                  },
+                },
+                {
+                  content: {
+                    id: generateId("Jack Hess"),
+                    label: "Jack Hess",
+                    gender: "M"
+                  },
+                },
+              ],
             }, 
             {
               name: "Suong Ho",
@@ -9504,9 +9562,10 @@ tags: [
               romantic: "Ex-Boyfriend/Ex-Girlfriend",
               gender: "M"
             }, 
-
         ],
         promo: true,
+        firstEpisode: ocS3Ep2_Title,
+        lastEpisode: ocSeriesFinale_Title
       },
     ],
     recurring: [
@@ -10042,55 +10101,165 @@ tags: [
         id: generateId("Renee Wheeler"),
         firstName: "Renee",
         lastName: "Wheeler",
+        gender: "F",
+        residence: [
+          {
+            place: "Chicago, Illinois",
+            hasEnded: false,
+          },
+          {
+            place: "Newport Beach, California",
+            started: "2004",
+            ended: "2004",
+            hasEnded: true,
+          }
+        ],
+        occupation: [
+          {
+            title: "Building Permit Board",
+            hasEnded: false
+          }
+        ],
         actor: "Kathleen York",
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep3_Title,
+        lastEpisode: ocS2Ep14_Title,
+
       },
       {
         id: generateId("Rebecca Bloom"),
         firstName: "Rebecca",
         lastName:"Bloom",
+        gender: "F",
+        residence: [
+          {
+            place: "New York City, New York",
+            hasEnded: false
+          }
+        ],
+        occupation: [
+          {
+            title: "Political Activist",
+            hasEnded: true
+          },
+          {
+            title: "Fugitive",
+            hasEnded: false
+          }
+        ],
         actor: "Kim Delaney",
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep10_Title,
+        lastEpisode: ocS2Ep14_Title
       },
       {
         id: generateId("Carter Buckley"),
         firstName: "Carter",
         lastName: "Buckley",
         actor: "Billy Campbell",
+        gender: "M",
+        residence: [
+          {
+            place: "New York City, New York",
+            hasEnded: false
+          },
+          {
+            place: "Newport Beach, California",
+            started: "2004",
+            ended: "2004",
+            hasEnded: true,
+          }
+        ],
+        occupation: [
+          {
+            title: "Magazine Editor",
+            place: "Newport Living",
+            started: "2004",
+            ended: "2004",
+            hasEnded: true
+          }
+        ],
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep15_Title,
+        lastEpisode: ocS2Ep22_Title
       },
       {
         id: generateId("Lance Baldwin"),
         firstName: "Lance",
         lastName: "Baldwin",
         actor: "Johnny Messner",
+        gender: "M",
+        residence: [
+          {
+            place: "Riverside",
+            wasBornHere: true,
+            hasEnded: false
+          }
+        ],
+        occupation: [
+          {
+            title: "Adult Movie Producer",
+            hasEnded: false
+          }
+        ],
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep15_Title,
+        lastEpisode: ocS2Ep20_Title
       },
       {
         id: generateId("Reed Carlson"),
         firstName: "Reed",
         lastName: "Carlson",
+        gender: "F",
+        residence: [
+          {
+            place: "New York City, New York",
+            hasEnded: false
+          },
+        ],
+        occupation: [
+          {
+            title: "Vice President",
+            place: "Bad Science", 
+            hasEnded: false
+          }
+        ],
         actor: "Marguerite Moreau",
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep19_Title,
+        lastEpisode: ocS2Ep23_Title
       },
       {
         id: generateId("Jess Sathers"),
         firstName: "Jess",
         lastName: "Sathers",
         actor: "Nikki Griffin",
+        gender: "F",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            hasEnded: false,
+          },
+          {
+            place: "Las Vegas, Nevada",
+            hasEnded: false,
+          },
+        ],
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep19_Title,
+        lastEpisode: ocS3Ep18_Title
       },
 
     // Season 3 + 4
@@ -10098,30 +10267,63 @@ tags: [
         id: generateId(`Heather ${OC_Title}`),
         firstName: "Heather",
         actor: "Erin Foster",
+        gender: "F",
+        residence: [
+          {
+            place: "Orange County, California",
+            hasEnded: false,
+          },
+        ],
         seasons: [
             ocS3_ID,
             ocS4_ID
-        ]
+        ],
+        firstEpisode: ocS3Ep4_Title,
+        lastEpisode: ocS3Finale_Title
       },
       {
         id: generateId("Kevin Volchock"),
         firstName: "Kevin",
         lastName: "Volchock",
+        gender: "M",
+        residence: [
+          {
+            place: "California State Prison",
+            hasEnded: false
+          }
+        ],
         actor: "Cam Gigandet",
         seasons: [
             ocS3_ID,
             ocS4_ID
-        ]
+        ],
+        firstEpisode: ocS3Ep6_Title,
+        lastEpisode: ocS4Ep3_Title
       },
       {
         id: generateId("Veronica Townsend"),
         firstName: "Veronica",
         lastName: "Townsend",
         actor: "Paula Trickey",
+        gender: "M",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            hasEnded: false,
+          },
+        ],
+        occupation: [
+          {
+            title: "Sports Agent",
+            hasEnded: false
+          }
+        ],
         seasons: [
             ocS3_ID,
             ocS4_ID
-        ]
+        ],
+        firstEpisode: ocS3Ep6_Title,
+        lastEpisode: ocS4Ep15_Title
       },
     
     // Season 3
@@ -10129,45 +10331,157 @@ tags: [
         id: generateId("Charlotte Morgan"),
         firstName: "Charlotte",
         lastName: "Morgan",
+        gender: "F",
+        residence: [
+          {
+            place: "Unknown",
+            hasEnded: false
+          },
+          {
+            place: "Lake Arrowhead",
+            started: "2005",
+            ended: "2005",
+            hasEnded: true
+          },
+        ],
+        occupation: [
+          {
+            title: "Con Artist",
+            hasEnded: false
+          }
+        ],
         actor: "Jeri Ryan",
         seasons: [
             ocS3_ID,
-        ]
+        ],
+        firstEpisode: ocS3Ep1_Title,
+        lastEpisode: ocS3Ep7_Title
       },
       {
         id: generateId("Jack Hess"),
         firstName: "Jack",
         lastName: "Hess",
+        gender: "M",
+        status: "Deceased",
+        dateOfDeath: "2007",
+        causeOfDeath: "Earthquake",
+        residence: [
+          {
+            place: "Newport Beach",
+            started: "2005", 
+            ended: "2005",
+            hasEnded: true
+          }
+        ],
+        occupation: [
+          {
+            title: "Dean of Dicipline",
+            place: "Harbor High School",
+            started: "2005",
+            ended: "2005",
+            hasEnded: true 
+          }
+        ],
         actor: "Eric Mabius",
         seasons: [
-            ocS3_ID,
-        ]
+            ocS3_ID, 
+        ],
+        firstEpisode: ocS3Ep2_Title,
+        lastEpisode: ocS4Ep13_Title
       },
       {
         id: generateId("Johnny Harper"),
         firstName: "Johnny",
         lastName: "Harper",
+        gender: "M",
+        status: "Deceased",
+        causeOfDeath: "Fell from a cliff",
+        dateOfDeath: "February 2, 2006",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            started: "Approx. early 90s",
+            ended: "2006",
+            hasEnded: true
+          },
+          {
+            place: "Brea, California",
+            wasBornHere: true,
+            started: "Approx. early 90s",
+            hasEnded: true 
+          }
+        ],
+        education: [
+          {
+            place: "The Newport Union School",
+            started: "Approx. 2003",
+            ended: "2006",
+            hasEnded: true
+          }
+        ],
         actor: "Ryan Donowho",
         seasons: [
             ocS3_ID,
-        ]
+        ],
+        firstEpisode: ocS3Ep4_Title,
+        lastEpisode: ocS3Ep14_Title
       },
       {
         id: generateId("Dennis Childress"),
         firstName: "Dennis",
         lastName: "Childress",
+        gender: "M",
+        nickname: [
+          "Chilli"
+        ],
+        goesByNickname: true,
+        residence: [
+          {
+            place: "Newport Beach, California",
+            wasBornHere: true,
+            hasEnded: false
+          },
+        ],
+        education: [
+          {
+            place: "The Newport Union School",
+            started: "Approx. 2003",
+            ended: "2006",
+            hasEnded: true
+          }
+        ], 
         actor: "Johnny Lewis",
         seasons: [
             ocS3_ID,
-        ]
+        ],
+        firstEpisode: ocS3Ep4_Title,
+        lastEpisode: ocS3Ep15_Title
       },
       {
         id: generateId(`Casey ${OC_Title}`),
         firstName: "Casey",
+        gender: "F",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            wasBornHere: true,
+            hasEnded: false
+          },
+        ],
+        education: [
+          {
+            place: "The Newport Union School",
+            started: "Approx. 2003",
+            ended: "2006",
+            hasEnded: true
+          }
+        ],
         actor: "Kayla Ewell",
         seasons: [
             ocS3_ID,
-        ]
+        ],
+        firstEpisode: ocS3Ep4_Title,
+        lastEpisode: ocS3Ep6_Title
       },
       {
         id: generateId("Matt Ramsey"),
@@ -10176,72 +10490,215 @@ tags: [
         actor: "Jeff Hephner",
         seasons: [
             ocS3_ID,
-        ]
+        ],
+        gender: "M",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            wasBornHere: true,
+            hasEnded: false
+          },
+        ],
+        occupation: [
+          {
+            title: "Businessman",
+            hasEnded: false,
+          }
+        ],
+        firstEpisode: ocS3Ep6_Title,
+        lastEpisode: ocS3Ep21_Title
       },
       {
         id: generateId("Sadie Campbell"),
         firstName: "Sadie",
         lastName: "Campbell",
         actor: "Nikki Reed",
+        gender: "F",
+        residence: [
+          {
+            place: "Oregon",
+            wasBornHere: true,
+            hasEnded: false
+          }
+        ],
+        occupation: [
+          {
+            title: "Jeweller",
+            hasEnded: false
+          }
+        ],
         seasons: [
             ocS3_ID,
-        ]
+        ],
+        firstEpisode: ocS3Ep15_Title,
+        lastEpisode: ocS3Ep20_Title
       },
       {
         id: generateId("Henry Griffin"),
         firstName: "Henry",
         lastName: "Griffin",
         actor: "Shaun Duke",
+        gender: "M",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            hasEnded: false
+          }
+        ],
+        occupation: [
+          {
+            title: "Head of the Hospital Board",
+            hasEnded: false
+          }
+        ],
         seasons: [
             ocS3_ID,
-        ]
+            
+        ],
+        episodeCount: 4,
+        firstEpisode: ocS3Ep18_Title,
+        lastEpisode: ocS3Ep21_Title
       },
     // Season 4
       {
         id: generateId("Che Coo"),
-        firstName: "Che",
-        lastName: "Coo",
+        firstName: "Winchester",
+        lastName: "Cook",
+        nickname: [
+          "Ché"
+        ],
+        gender: "M",
+        residence: [
+          {
+            place: "Providence, Rhode Island",
+            hasEnded: false
+          }
+        ],
+        occupation: [
+          {
+            title: "Animal rights activist",
+            hasEnded: false
+          }
+        ],
+        education: [
+          {
+            place: "Brown University",
+            started: "Approx. 2007",
+            ended: "Approx. 2011",
+            hasEnded: true
+          }
+        ],
+        goesByNickname: true,
         actor: "Chris Pratt",
         seasons: [
             ocS4_ID,
-        ]
+        ],
+        firstEpisode: ocS4Ep1_Title,
+        lastEpisode: ocS4Ep12_Title
       },
       {
         id: "gordon-bullit",
         firstName: "Gordon",
         lastName: "Bullit",
         actor: "Gary Grubbs",
+        gender: "M",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            hasEnded: false
+          },
+          {
+            place: "Texas",
+            wasBornHere: true,
+            hasEnded: true
+          }
+        ],
+        occupation: [
+          {
+            title: "Oil merchant",
+            hasEnded: false
+          },
+        ],
         seasons: [
             ocS4_ID,
-        ]
+        ],
+        firstEpisode: ocS4Ep5_Title,
+        lastEpisode: ocSeriesFinale_Title
       },
       {
         id: "spencer-bullit",
         firstName: "Spencer",
         lastName: "Bullit",
+        gender: "M",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            hasEnded: false
+          }
+        ],
+        occupation: [
+          {
+            title: "Tennis Coach",
+            hasEnded: false
+          }
+        ],
         actor: "Brandon Quinn",
         seasons: [
             ocS4_ID,
-        ]
+        ],
+        firstEpisode: ocS4Ep5_Title,
+        lastEpisode: ocSeriesFinale_Title
       },
       {
         id: "frank-Atwood	",
         firstName: "Frank",
         lastName: "Atwood	",
         actor: "Kevin Sorbo",
+        gender: "M",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            hasEnded: false,
+          },
+          {
+            place: "Chino, California",
+            hasEnded: true
+          }
+        ],
         seasons: [
             ocS4_ID,
-        ]
+        ],
+        firstEpisode: ocS4Ep8_Title,
+        lastEpisode: ocSeriesFinale_Title
       },
       {
         id: generateId("Henri-Michel de Momourant"),
         firstName: "Henri-Michel",
         lastName: "de Momourant",
+        gender: "M",
+        status: "Deceased",
+        causeOfDeath: "Presumed overdose",
+        dateOfDeath: "Approx. 2007",
+        occupation: [
+          {
+            title: "Author",
+            hasEnded: false
+          }
+        ],
+        residence: [
+          {
+            place: "France",
+            wasBornHere: true,
+            ended: "Approx. 2007",
+            hasEnded: true
+          }
+        ],
         actor: "Henri Lubatti",
         seasons: [
           ocS4_ID
-        ]
-
+        ],
+        firstEpisode: ocS4Ep10_Title,
+        lastEpisode: ocS4Ep11_Title
       }
     ],
 
@@ -12044,17 +12501,17 @@ tags: [
                       pageId: [
                         JimmyCooper_ID,
                         JulieCooper_ID,
-                        ocS3ep2_ID
+                        ocS3Ep2_ID
                       ],
                     },
                     shortDesc: "Julie and Jimmy met sometime after Jimmy broke up with his first girlfriend, Kirsten. The two fell in love, got married and had two daughters. However, Julie was always jealous of Jimmy's relationahip with Kirsten, causing problems in their relationship. When Jimmy gets charged with fraud, Julie divorces Jimmy. The two briefly reconcile in Season 3, but it's only brief since Jimmy has to leave Newport because of yet another fraud situation, leaving Julie heartbroken. ",
                     started: [
                       "Before Season 1",
-                      ocS3ep1_Title
+                      ocS3Ep1_Title
                     ],
                     ended: [
                       "Season 1",
-                      ocS3ep3_Title    
+                      ocS3Ep3_Title    
                     ],
                     characters: [
                       {
@@ -12079,11 +12536,11 @@ tags: [
                     type: "Romantic",
                     romantic: "Ex-Fiancé",
                     started: [
-                      ocS3ep10_Title
+                      ocS3Ep10_Title
                     ],
                     ended: [
                       "Season 1",
-                      ocS3ep3_Title    
+                      ocS3Ep3_Title    
                     ],
                     characters: [
                       {
@@ -12977,10 +13434,10 @@ tags: [
           releaseDate: "January 20, 2005",
         },
         {
-            id: generateId(OC_Title + " " + "The Accomplice"),
+            id: generateId(OC_Title + " " + ocS2Ep10_Title),
             seasonNumber: 2,
             episodeNumber: 10,
-            episodeTitle: "The Accomplice",
+            episodeTitle: ocS2Ep10_Title,
             plot: "Ryan tries to convince Lindsay to build a relationship with Caleb. Seth and Zach team up to create a comic book. Sandy decides to help his old law school professor find his daughter. Marissa finds new ways to rebel while Julie is out of town.",
             director: "Ian Toynton",
             writtenBy: "Allan Heinberg",
@@ -13029,10 +13486,10 @@ tags: [
             releaseDate: "February 24, 2005",
         },
         {
-          id: generateId(OC_Title + " " + "The Mallpisode"),
+          id: generateId(OC_Title + " " + ocS2Ep15_Title),
           seasonNumber: 2,
           episodeNumber: 15,
-          episodeTitle: "The Mallpisode",
+          episodeTitle: ocS2Ep15_Title,
           plot: "A postcard from Zach comes in between Seth and Summer's rekindling. The \"fantastic four\" spend their day/night at the mall doing some charity work, providing Ryan and Marissa with apt distraction from the issues of their love lives. Marissa begins hiding things from Alex when she spends a night with Ryan. Kirsten begins to get to know the new editor of \"Newport Living\", while Julie finds her past right at her doorstep.",
           director: "Ian Toynton",
           writtenBy: "Stephanie Savage",
@@ -13071,10 +13528,10 @@ tags: [
           releaseDate: "April 7, 2005",
         },
         {
-          id: generateId(OC_Title + " " + "The Rager"),
+          id: generateId(OC_Title + " " + ocS2Ep19_Title),
           seasonNumber: 2,
           episodeNumber: 19,
-          episodeTitle: "The Rager",
+          episodeTitle: ocS2Ep19_Title,
           plot: "Marissa convinces Ryan to help throw Trey a birthday party, which rapidly gets out of control. Summer finally meets Reed, much to Seth's displeasure. Sandy and Carter's friendship begins to grow. Meanwhile, Julie returns to Newport and decides to confront Lance.",
           director: "Tony Wharmby",
           writtenBy: "John Stephens",
@@ -13101,10 +13558,10 @@ tags: [
           releaseDate: "April 28, 2005*",
         },
         {
-          id: generateId(OC_Title + " " + "The Showdown"),
+          id: generateId(OC_Title + " " + ocS2Ep22_Title),
           seasonNumber: 2,
           episodeNumber: 22,
-          episodeTitle: "The Showdown",
+          episodeTitle: ocS2Ep22_Title,
           plot: "Carter's departure takes a heavy toll on Kirsten. With Marrisa and Trey acting nervous, Ryan begins to act suspicious. Summer confronts Reed about Seth's and Zach's behavior. Meanwhile, Caleb confronts Julie about her lies.",
           director: "Michael Fresco",
           writtenBy: "John Stephens",
@@ -13158,10 +13615,10 @@ tags: [
         episodeCount: 25,
         episodeBreakdown: [
           {
-            id: generateId(OC_Title + " " + ocS3ep1_Title),
+            id: generateId(OC_Title + " " + ocS3Ep1_Title),
             seasonNumber: 3,
             episodeNumber: 1,
-            episodeTitle: ocS3ep1_Title,
+            episodeTitle: ocS3Ep1_Title,
             plot: "Three months after the shooting, the aftermath is still being felt. Ryan and his friends feel like on thin ice as the investigation is still ongoing. Julie takes desperate measures to protect Marissa's future. Jimmy finds himself back into an familiar situation. Sandy takes over Kirsten's job, while Kirsten meets a new friend while in rehab.",
             director: "Ian Toynton",
             writtenBy: [
@@ -13171,10 +13628,10 @@ tags: [
             releaseDate: "September 8, 2005",
           },
           {
-            id: generateId(OC_Title + " " + ocS3ep2_Title),
+            id: generateId(OC_Title + " " + ocS3Ep2_Title),
             seasonNumber: 3,
             episodeNumber: 2,
-            episodeTitle: ocS3ep2_Title,
+            episodeTitle: ocS3Ep2_Title,
             plot: "Sandy tries to encourage Kirsten to come home, but her friendship with Charlotte keeps her at rehab. The new Dean of Discipline determines Ryan and Marissa's fates at Harbor. Meanwhile, Summer is not pleased with Taylor Townsend arranging the school's kick-off carnival. Jimmy has an unexpected proposal for Julie.",
             director: "Tony Wharmby",
             writtenBy: "J. J. Philbin",
@@ -13191,10 +13648,10 @@ tags: [
             releaseDate: "September 22, 2005",
           },
           {
-            id: generateId(OC_Title + " " + "The Last Waltz"),
+            id: generateId(OC_Title + " " + ocS3Ep4_Title),
             seasonNumber: 3,
             episodeNumber: 4,
-            episodeTitle: "The Last Waltz",
+            episodeTitle: ocS3Ep4_Title,
             plot: "Marissa adapts to Newport Union, but Ryan is worried the separation will affect their relationship. Taylor schemes with Seth and Dean Hess' feud, but Summer finds a way to retaliate. Meanwhile, Charlotte arrives in Newport with big plans for Kirsten. Sandy takes over the future of the Newport Group. Also, Julie may no longer be considered a Newport Beach socialite.",
             director: "Ian Toynton",
             writtenBy: "John Stephens",
@@ -13211,27 +13668,27 @@ tags: [
             releaseDate: "November 3, 2005",
           },
           {
-            id: generateId(OC_Title + " " + "The Swells"),
+            id: generateId(OC_Title + " " + ocS3Ep6_Title),
             seasonNumber: 3,
             episodeNumber: 6,
-            episodeTitle: "The Swells",
+            episodeTitle: ocS3Ep6_Title,
             plot: "Taylor throws a Harbor event and plans to separate Seth and Summer. Ryan becomes concerned about Marissa's new life at Newport Union. Meanwhile, Sandy works on a plan for the Newport Group and forms a new partnership. Charlotte convinces Julie to involve Kirsten in her scheme.",
             director: "Michael Fresco",
             writtenBy: "J. J. Philbin",
             releaseDate: "November 10, 2005",
           },
           {
-            id: generateId(OC_Title + " " + "The Anger Management"),
+            id: generateId(OC_Title + " " + ocS3Ep7_Title),
             seasonNumber: 3,
             episodeNumber: 7,
-            episodeTitle: "The Anger Management",
+            episodeTitle: ocS3Ep7_Title,
             plot: "Marissa is determined to get Volchok to stay away from Ryan. Taylor begins to cause major rifts in Seth and Summer's relationship. Meanwhile, Sandy's new business partner goes above and beyond the call of duty. Charlotte is forced to leave town after Julie makes a bold move in their scheme.",
             director: "Michael Fresco",
             writtenBy: "John Stephens",
             releaseDate: "November 17, 2005",
           },
           {
-            id: ocS3ep8_ID,
+            id: ocS3Ep8_ID,
             seasonNumber: 3,
             episodeNumber: 8,
             episodeTitle: "The Game Plan",
@@ -13251,10 +13708,10 @@ tags: [
             releaseDate: "December 8, 2005",
           },
           {
-            id: ocS3ep10_ID,
+            id: ocS3Ep10_ID,
             seasonNumber: 3,
             episodeNumber: 10,
-            episodeTitle: ocS3ep10_Title,
+            episodeTitle: ocS3Ep10_Title,
             plot: "Johnny's sudden misfortune forces him to take matters into his own hands, but Marissa and Ryan are determined to help. Kirsten reaches out to Julie about her living situation. Meanwhile, the holidays lead Summer to question Neil about her mother.",
             director: "Ian Toynton",
             writtenBy: "Josh Schwartz",
@@ -13291,20 +13748,20 @@ tags: [
             releaseDate: "January 26, 2006",
           },
           {
-            id: generateId(OC_Title + " " + "The Cliffhanger"),
+            id: generateId(OC_Title + " " + ocS3Ep14_Title),
             seasonNumber: 3,
             episodeNumber: 14,
-            episodeTitle: "The Cliffhanger",
+            episodeTitle: ocS3Ep14_Title,
             plot: "Tensions between Ryan, Julie, Marissa and Johnny lead to a shocking turn of events. Seth confronts Summer about his Brown interview. Meanwhile, Kirsten and Julie take their dating service a little too far.",
             director: "Michael Lange",
             writtenBy: "J. J. Philbin",
             releaseDate: "February 2, 2006",
           },
           {
-            id: generateId(OC_Title + " " + "The Heavy Lifting"),
+            id: generateId(OC_Title + " " + ocS3Ep15_Title),
             seasonNumber: 3,
             episodeNumber: 15,
-            episodeTitle: "The Heavy Lifting",
+            episodeTitle: ocS3Ep15_Title,
             plot: "Johnny's death brings a relative to Newport, who makes Ryan question his feelings for Marissa. Summer confronts Seth about the marijuana and his lies. Kaitlin returns to boarding school. Meanwhile, Kirsten and Julie throw a Valentine's Day party to promote NewMatch.",
             director: "Ian Toynton",
             writtenBy: "Stephanie Savage",
@@ -13428,7 +13885,7 @@ tags: [
         seasonNumber: 4,
         premiereDate:  "2006-11-02" ,
         finaleDate:  "2007-02-22" ,
-        premiereEpisode: "The Avengers",
+        premiereEpisode: ocS4Ep1_Title,
         finaleEpisode: "The End's Not Near, It's Here",
         title: "The O.C, Season 4",
         posterUrl:{
@@ -13441,10 +13898,10 @@ tags: [
         episodeCount: 16,
         episodeBreakdown: [
                   {
-                    id: generateId(OC_Title + " " + "The Avengers"),
+                    id: generateId(OC_Title + " " + ocS4Ep1_Title),
                     seasonNumber: 4,
                     episodeNumber: 1,
-                    episodeTitle: "The Avengers",
+                    episodeTitle: ocS4Ep1_Title,
                     plot: "Nearly six months have passed. Marissa's friends and family have trouble moving on. Meanwhile, Taylor has convinced everyone she's in France.",
                     director: "Ian Toynton",
                     writtenBy: "Josh Schwartz & Stephanie Savage",
@@ -13459,10 +13916,10 @@ tags: [
                     writtenBy: "John Stephens",
                     releaseDate: "November 7, 2006†",
                   },  {
-                    id: generateId(OC_Title + " " + "The Cold Turkey"),
+                    id: generateId(OC_Title + " " + ocS4Ep3_Title),
                     seasonNumber: 4,
                     episodeNumber: 3,
-                    episodeTitle: "The Cold Turkey",
+                    episodeTitle: ocS4Ep3_Title,
                     plot: "Volchok turns to Sandy for advice without Ryan's knowledge. Summer prepares to face life in Newport as she returns from Brown. Meanwhile, Julie finds herself alone on Thanksgiving when she is not welcome in the Cohens' house.",
                     director: "Michael Lange",
                     writtenBy: "J. J. Philbin",
@@ -13504,10 +13961,10 @@ tags: [
                     writtenBy: "J. J. Philbin & John Stephens",
                     releaseDate: "December 14, 2006",
                   },  {
-                    id: generateId(OC_Title + " " + "The Earth Girls Are Easy"),
+                    id: generateId(OC_Title + " " + ocS4Ep8_Title),
                     seasonNumber: 4,
                     episodeNumber: 8,
-                    episodeTitle: "The Earth Girls Are Easy",
+                    episodeTitle: ocS4Ep8_Title,
                     plot: "Ryan plans a surprise trip for Taylor, but Seth comes along and brings Summer, whose future is at stake. Meanwhile, Bullit gets an old friend to take care of Julie's accounting, much to her displeasure and Sandy's suspicion.",
                     director: "Norman Buckley",
                     writtenBy: "Mark Fish",
@@ -13540,10 +13997,10 @@ tags: [
                     writtenBy: "Leila Gerstein",
                     releaseDate: "January 18, 2007",
                   },  {
-                    id: generateId(OC_Title + " " + "The Groundhog Day"),
+                    id: generateId(OC_Title + " " + ocS4Ep12_Title),
                     seasonNumber: 4,
                     episodeNumber: 12,
-                    episodeTitle: "The Groundhog Day",
+                    episodeTitle: ocS4Ep12_Title,
                     plot: "Ryan tries to act like he doesn't miss Taylor, who is seeing a therapist. Kirsten's turning 40 but has her mind focused on other things. Julie is having an affair that Kaitlin does all she can to stop. Che makes a discovery about Seth.",
                     director: "Ian Toynton",
                     writtenBy: "Mark Fish",
@@ -14967,7 +15424,7 @@ tags: [
                      ]
                    },
                    {
-                    episodeTitle: "The Accomplice",
+                    episodeTitle: ocS2Ep10_Title,
                     song: [
                       {
                         id: generateId("Hands Up! Walking Concert"),
@@ -15246,7 +15703,7 @@ tags: [
                     ],
                    },
                    {
-                    episodeTitle: "The Mallpisode",
+                    episodeTitle: ocS2Ep15_Title,
                     song: [
                       {
                         id: generateId("Girl Beck"),
@@ -15431,7 +15888,7 @@ tags: [
                     ]
                    },
                    {
-                    episodeTitle: "The Rager",
+                    episodeTitle: ocS2Ep19_Title,
                     song: [ 
                       {
                          id: generateId("Every Rose Has Its Thorn Poison"),
@@ -15671,7 +16128,7 @@ tags: [
                     ]
                   },
                   {
-                    episodeTitle: "The Showdown",
+                    episodeTitle: ocS2Ep22_Title,
                     song:  [
                              {
                                id: generateId("But Then Again No Shout Out Louds"),
@@ -15815,7 +16272,7 @@ tags: [
         noImage: false,
         songs: [
           {
-            episodeTitle: ocS3ep1_Title,
+            episodeTitle: ocS3Ep1_Title,
             song: [
                {
                  id: generateId("Beretta Manishevitz"),
@@ -15850,7 +16307,7 @@ tags: [
             ]
           },
           {
-            episodeTitle: ocS3ep2_Title,
+            episodeTitle: ocS3Ep2_Title,
             song: [
                 {
                   id: generateId("In Dreams Crash My Model Car"),
@@ -15930,7 +16387,7 @@ tags: [
             ],
           },
           {
-            episodeTitle: "The Last Waltz",
+            episodeTitle: ocS3Ep4_Title,
             song: [
               {
                 id: generateId("Circles Bob Mould"),
@@ -15995,7 +16452,7 @@ tags: [
             ],
           },
           {
-            episodeTitle: "The Swells",
+            episodeTitle: ocS3Ep6_Title,
             song: [
               {
                 id: generateId("Publish My Love Rogue Wave"),
@@ -16025,7 +16482,7 @@ tags: [
             ],
           },
           {
-            episodeTitle: "The Anger Management",
+            episodeTitle:ocS3Ep7_Title,
             song: [
                    {
                      id: generateId("Interruptions Rogue Wave"),
@@ -16055,7 +16512,7 @@ tags: [
             ],
           },
           {
-            episodeTitle: ocS3ep8_Title,
+            episodeTitle: ocS3Ep8_Title,
             song: [
               {
                 id: generateId("Unsatisfied Nine Black Alps"),
@@ -16291,7 +16748,7 @@ tags: [
             ],
           },
           {
-            episodeTitle: "The Cliffhanger",
+            episodeTitle: ocS3Ep14_Title,
             song: [
                   {
                     id: generateId("Love Knows How To Fight M. Craft"),
@@ -16321,7 +16778,7 @@ tags: [
             ],
           },
           {
-            episodeTitle: "The Heavy Lifting",
+            episodeTitle: ocS3Ep15_Title,
             song: [
                     {
                       id: generateId("For The Widows In Paradise, For The Fatherless In Ypsilanti Sufjan Stevens"),
