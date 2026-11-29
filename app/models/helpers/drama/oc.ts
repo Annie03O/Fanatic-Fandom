@@ -215,13 +215,25 @@ export var OC_ID = generateId(OC_Title);
            export var ocS1Ep7_ID = generateId(OC_Title + ocS1Ep7_Title)
 
         // Ep 9
+          export var ocS1Ep8_Title = "The Rescue";
+          export var ocS1Ep8_ID = generateId(OC_Title + ocS1Ep8_Title);
+
+
+        // Ep 9
            export var ocS1Ep9_Title = "The Heights";
            export var ocS1Ep9_ID = generateId(OC_Title + ocS1Ep9_Title);
+
+        // Ep 11
+           export var ocS1Ep11_Title = "The Homecoming";
+           export var ocS1Ep11_ID =  generateId(OC_Title + ocS1Ep11_Title);
 
         // Ep 12
            export var ocS1Ep12_Title = "The Secret";
            export var ocS1Ep12_ID =  generateId(OC_Title + ocS1Ep12_Title);
 
+        // Ep 13
+           export var ocS1Ep13_Title =  "The Best Chrismukkah Ever";
+           export var ocS1Ep13_ID =  generateId(OC_Title + ocS1Ep13_Title);
 
          // Ep 15
            export var ocS1Ep15_Title = "The Third Wheel";
@@ -261,6 +273,15 @@ export var OC_ID = generateId(OC_Title);
           export var ocS2Ep1_Title = "The Distance";
           export var ocS2Ep1_ID = generateId(OC_Title + ocS2Ep1_Title)
 
+       // Ep 2
+          export var ocS2Ep2_Title = "The Way We Were";
+          export var ocS2Ep2_ID = generateId(OC_Title + ocS2Ep1_Title)
+
+       // Ep 3
+          export var ocS2Ep3_Title = "The New Kids on the Block";
+          export var ocS2Ep3_ID = generateId(OC_Title + ocS2Ep3_Title)
+     
+
        // Ep 4
          export var ocS2Ep4_Title = "The New Era"
          export var ocS2Ep4_ID = generateId(OC_Title + ocS2Ep4_Title)
@@ -268,6 +289,11 @@ export var OC_ID = generateId(OC_Title);
       //  Ep 7
          export var ocS2Ep7_Title = "The Family Ties"
          export var ocS2Ep7_ID = generateId(OC_Title + ocS2Ep7_Title)
+
+      //  Ep 8
+         export var ocS2Ep8_Title = "The Power of Love"
+         export var ocS2Ep8_ID = generateId(OC_Title + ocS2Ep8_Title)
+
 
       //  Ep 11
          export var ocS2Ep11_Title =  "The Second Chance"
@@ -345,11 +371,14 @@ export var OC_ID = generateId(OC_Title);
           export var ocS3Ep21_Title = "The Dawn Patrol";
           export var ocS3Ep21_ID = generateId(OC_Title + ocS3Ep21_Title);
 
+         // Ep 23
+          export var ocS3Ep23_Title = "The Party Favor";
+          export var ocS3Ep23_ID = generateId(OC_Title + ocS3Ep23_Title);
 
 
-       //Ep 25
-          export var ocS3Finale_Title = "The Graduates";
-          export var ocS3Finale_ID = generateId(OC_Title + " " + ocS3Finale_Title)
+         //Ep 25
+            export var ocS3Finale_Title = "The Graduates";
+            export var ocS3Finale_ID = generateId(OC_Title + " " + ocS3Finale_Title)
 
     // "season" 4
       export var ocS4_ID = generateId(OC_Title + " Season 4");
@@ -367,6 +396,21 @@ export var OC_ID = generateId(OC_Title);
         // Ep 7
            export var ocS4Ep7_Title = "The Chrismukk-huh?"
            export var ocS4Ep7_ID = generateId(OC_Title + " " + ocS4Ep7_Title);
+
+        // Ep 10   
+           export var ocS4Ep10_Title = "The French Connection"
+           export var ocS4Ep10_ID = generateId(OC_Title + " " + ocS4Ep10_Title); 
+
+
+        // Ep 13
+           export var ocS4Ep13_Title = "The Case of the Franks"
+           export var ocS4Ep13_ID = generateId(OC_Title + " " + ocS4Ep13_Title); 
+
+           
+        // Ep 14
+          export var ocS4Ep14_Title = "The Shake Up"
+          export var ocS4Ep14_ID = generateId(OC_Title + " " + ocS4Ep14_Title); 
+
 
         //Ep 15   
            export var ocS4Ep15_Title = "The Night Moves";

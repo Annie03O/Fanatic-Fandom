@@ -2,7 +2,7 @@
 import { Fragment, useEffect, useState } from "react";
 import { convertToCharacterInfobox } from "../../functions/Convert/convertToCharacterInfobox";
 import type { Character } from "@/app/models/types/characters/Character";
-import type { Occupation } from "@/app/models/types/characters/Occupation";
+import type { Place } from "@/app/models/types/characters/Place";
 import { ModalComponent } from "@/app/models/objects/ModalComponent";
 import type { Show } from "@/app/models/types/structure/Show";
 import { createImages, relationshipImages } from "@/app/models/objects/images";
@@ -17,17 +17,17 @@ type Props = {
   character: Character;
 };
 
-// More specific guard: Occupation has "title"
-const isOccupation = (v: unknown): v is Occupation =>
+// More specific guard: Place has "title"
+const isPlace = (v: unknown): v is Place =>
   !!v && typeof v === "object" && "title" in v && "started" in v;
 
 // Education typically has "place" (and not "title").
-// Guard against occupation records that also include a place field.
-const isEducation = (v: unknown): v is Occupation & { place: string; hasEnded?: boolean; ended?: string | number } =>
+// Guard against Place records that also include a place field.
+const isEducation = (v: unknown): v is Place & { place: string; hasEnded?: boolean; ended?: string | number } =>
   !!v &&
   typeof v === "object" &&
   "place" in v &&
-  "started" in v &&
+  ("started" in v || (v as Place).wasBornHere === true) &&
   !("title" in v);
 
 
@@ -219,17 +219,22 @@ export const CharacterInfobox = ({ show, character }: Props) => {
                           {Array.isArray(item!.info) ? (
                             <ul className="flex flex-col gap-2">
                               {item!.info.map((line: unknown, i: number) => {
-                                if (isOccupation(line)) {
+                                if (isPlace(line)) {
                                   return (
                                     <li
                                       key={`${item!.label}-${line.title}-${line.started}-${i}`}
                                       className="leading-snug"
                                     >
                                       <div className="text-sm opacity-80">
+
                                         {Number(line.started) === Number(line.ended)
                                           ? line.started
                                           : line.ended
-                                            ? `${line.started} – ${line.ended}`
+                                            ? `${
+                                              line.wasBornHere === true ? "At Birth"
+                                              : line.started
+                                              
+                                            } – ${line.ended}`
                                             : `${line.started} - TBA`}
                                       </div>
                                       <div className="font-medium">
@@ -248,7 +253,7 @@ export const CharacterInfobox = ({ show, character }: Props) => {
                                     >
                                       <div className="font-medium">{line.place}</div>
                                       <div className="text-sm opacity-80">
-                                        {line.started} –{" "}
+                                        {line.wasBornHere ? "At Birth" : line.started} –{" "}
                                         {line.hasEnded ? line.ended ?? "" : "Present"}
                                       </div>
                                     </li>

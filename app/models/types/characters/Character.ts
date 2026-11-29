@@ -1,8 +1,8 @@
 import { CharacterArc } from "./CharacterArc";
 import { EpisodeBreakdown } from "../seasons/episode/EpisodeBreakdown";
-import { Occupation } from "./Occupation";
 import { Relationship } from "../structure/Relationship";
 import { Image } from "./Image";
+import { Place } from "./Place";
 
 export type Character = {
     id: string;
@@ -11,7 +11,7 @@ export type Character = {
     label?: string;
     lastName?: string;
     posterUrl?: Image;
-    imageUrl: Image;
+    imageUrl?: Image;
     nickname?: string[]
     actor?: string | string[];
     birthday?: string; 
@@ -23,9 +23,9 @@ export type Character = {
     gender: "M" | "F" | "Non-Binary";
     married?: boolean;
     single?: boolean;
-    residence: Pick<Occupation, "place" | "started" | "hasEnded" | "ended">[];
-    occupation?: Occupation[];
-    education?: Occupation[]; 
+    residence: Pick<Place, "place" | "started" | "hasEnded" | "ended" | "wasBornHere">[];
+    occupation?: Place[];
+    education?: Place[]; 
     nationality?: string;
     goesByNickname?: boolean;
     personality?: string;

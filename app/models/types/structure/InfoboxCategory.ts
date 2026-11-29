@@ -1,4 +1,4 @@
-import { Occupation } from "../characters/Occupation";
+import { Occupation } from "../characters/Place";
 
 export type InfoboxCategory =
   | "Biography"

@@ -51,7 +51,6 @@ export const RelationshipsSection = ({ relationships, show }: Props) => {
     // { key: "Other", title: "Other" }, // slå på om du vill se allt som inte matchar
   ];
 
-  const ship = relationships.find((i) => i.id)
 
   return (
     <section className="flex w-[90%] flex-col gap-6">
@@ -65,7 +64,9 @@ export const RelationshipsSection = ({ relationships, show }: Props) => {
 
         const isExpanded = expandedSections[key] ?? false;
 
-        console.log(items);
+        console.log("RelationshipSection: ", items);
+
+        
         
 
         return (

@@ -28,8 +28,10 @@ import {
   OC_ID, OC_Title, ocPilot_ID, 
   ocPilot_Title, 
   ocS1_ID, 
+  ocS1Ep11_Title, 
   ocS1Ep12_ID, 
   ocS1Ep12_Title, 
+  ocS1Ep13_Title, 
   ocS1Ep15_Title, 
   ocS1Ep17_ID, 
   ocS1Ep17_Title, 
@@ -45,8 +47,10 @@ import {
   ocS1Ep2_Title, 
   ocS1Ep3_ID, 
   ocS1Ep3_Title, 
+  ocS1Ep4_Title, 
   ocS1Ep6_Title, 
   ocS1Ep7_Title, 
+  ocS1Ep8_Title, 
   ocS1Ep9_ID, 
   ocS1Ep9_Title, 
   ocS2_ID, ocS2Ep11_ID, ocS2Ep12_ID, ocS2Ep12_Title, ocS2Ep14_ID, ocS2Ep14_Title, ocS2Ep16_ID, ocS2Ep16_Title, ocS2Ep18_ID, ocS2Ep18_Title, ocS2Ep1_ID, 
@@ -54,15 +58,18 @@ import {
   ocS2Ep20_ID, 
   ocS2Ep20_Title, 
   ocS2Ep23_Title, 
+  ocS2Ep2_Title, 
+  ocS2Ep3_Title, 
   ocS2Ep4_Title, 
   ocS2Ep7_ID, 
   ocS2Ep7_Title, 
+  ocS2Ep8_Title, 
   ocS3_ID, 
-  ocS3ep10_ID, ocS3ep10_Title, ocS3Ep16_ID, ocS3Ep16_Title, ocS3Ep17_ID, ocS3Ep18_ID, ocS3Ep18_Title, ocS3ep1_Title, ocS3Ep20_ID, ocS3Ep20_Title, ocS3Ep21_ID, ocS3Ep21_Title, ocS3ep2_ID, ocS3ep2_Title, ocS3ep3_Title, ocS3ep8_ID, 
+  ocS3ep10_ID, ocS3ep10_Title, ocS3Ep16_ID, ocS3Ep16_Title, ocS3Ep17_ID, ocS3Ep18_ID, ocS3Ep18_Title, ocS3ep1_Title, ocS3Ep20_ID, ocS3Ep20_Title, ocS3Ep21_ID, ocS3Ep21_Title, ocS3Ep23_Title, ocS3ep2_ID, ocS3ep2_Title, ocS3ep3_Title, ocS3ep8_ID, 
   ocS3ep8_Title, 
   ocS3Finale_ID, 
   ocS3Finale_Title, 
-  ocS4_ID, ocS4Ep15_ID, ocS4Ep15_Title, ocS4Ep5_ID, ocS4Ep6_Title, ocS4Ep7_Title, ocSeriesFinale_ID, 
+  ocS4_ID, ocS4Ep10_ID, ocS4Ep14_Title, ocS4Ep15_ID, ocS4Ep15_Title, ocS4Ep5_ID, ocS4Ep6_Title, ocS4Ep7_Title, ocSeriesFinale_ID, 
   ocSeriesFinale_Title, 
   OliverTrask_firstName, 
   OliverTrask_ID, 
@@ -8735,7 +8742,7 @@ tags: [
           },
           {
             place: "Berkley, California",
-            started: "At birth",
+            wasBornHere: true,
             hasEnded: true,
             ended: "Approx. 1996"
           },
@@ -8852,7 +8859,7 @@ tags: [
           },
           {
             place: "Newport Beach, California",
-            started: "At birth",
+            wasBornHere: true,
             hasEnded: true,
             ended: "2007"
           },
@@ -9396,6 +9403,11 @@ tags: [
       },
       {
         id: generateId(TaylorTownsend_fullName),
+        nickname: [
+          "Tator Tot",
+          "Fast talking Eve Harrington (By Seth)",
+          "Peaches (By Henri-Michel)",
+        ],
         actor: "Autumn Reeser",
         seasons: [ocS3_ID, ocS4_ID],
         firstName: Taylor_Name,
@@ -9416,6 +9428,84 @@ tags: [
             ocS4_ID
           ]
         },
+        minorRelationships: [
+          // Family
+             {
+               name: "Veronica Townsend",
+               type: "Family",
+               typeOfFamily: "Biological",
+               family: "Parent/Child",
+               older: true,
+               gender: "F"
+             },
+             {
+               name: "Unnamed",
+               type: "Family",
+               typeOfFamily: "Biological",
+               family: "Parent/Child",
+               older: true,
+               gender: "M"
+             },
+             {
+               name: "Unnamed",
+               type: "Family",
+               typeOfFamily: "Step",
+               family: "Parent/Child",
+               older: true,
+               gender: "F"
+             },
+
+          // Romances
+            {
+              id: generateId("Taylor and Henri-Micheal"),
+              name: "Henri-Michel de Momourant",
+              type: "Romantic",
+              romantic: "Ex-Wife/Ex-Husband",
+              gender: "M",
+              imgUrl: {
+                src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnOmIvyhUxM543LNk0cU9SPuX4tSv5BfjtnHMESgDU4QYz0N95mTnJwF99&s=10",
+                alt: "Image of Henry-Micheal and Taylor.",
+                pageId: [
+                  OC_ID,
+                  TaylorTownsend_ID,
+                  ocS4_ID,
+                  ocS4Ep10_ID
+                ],
+
+              },
+              shortDesc: "While in France, Taylor Townsend impulsively marries Frenchman Henri-Michel de Maumarot, but she soon regrets it and flees back to Newport, where she hides from her unsympathetic mother. To get a divorce, she asks Ryan for help, and his kiss with her serves as proof of infidelity, which finalizes the split. Henri-Michel later turns up in Newport unannounced, having written an erotic novel about their time together. Taylor worries the book will change how Ryan sees her, but Ryan is more troubled by how much she and Henri-Michel have in common, including a shared love of French literature and philosophy. Taylor briefly seems drawn back to Henri-Michel, but she ultimately chooses Ryan, and Henri-Michel leaves town. That ends his time on The O.C., and he is said to have later died of a presumed overdose in Paris.",
+              card: true,
+              characters: [
+                {
+                  content: {
+                    id: TaylorTownsend_ID,
+                    label: TaylorTownsend_fullName,
+                    gender: "F",
+                  },
+                },
+                {
+                  content: {
+                    id: generateId("Henri-Michel de Momourant"),
+                    label: "Henri-Michel de Momourant",
+                    gender: "M"
+                  }
+                }
+              ],
+            },
+            {
+              name: "Jack Hess",
+              type: "Romantic",
+              romantic: "Affair",
+              gender: "M"
+            }, 
+            {
+              name: "Suong Ho",
+              type: "Romantic",
+              romantic: "Ex-Boyfriend/Ex-Girlfriend",
+              gender: "M"
+            }, 
+
+        ],
         promo: true,
       },
     ],
@@ -9425,32 +9515,73 @@ tags: [
           id: generateId("Taryn Baker"),
           firstName: "Taryn",
           lastName:"Baker",
+          gender: "F",
+          residence: [
+            {
+              place: "Newport Beach, California",
+              hasEnded: false
+            }
+          ],
           actor: "Kim Oja",
           seasons: [
             ocS1_ID,
             ocS2_ID,
             ocS3_ID,
             ocS4_ID
-          ]
+          ],
         },
         {
           id: generateId("Neil Roberts"),
           label: "Dr. Neil Roberts",
+          gender: "M",
           firstName: "Neil",
           lastName: SummerRoberts_lastName,
           actor: "Michael Nouri",
+          occupation: [
+            {
+              title: "Plastic Surgeon",
+              hasEnded: false
+            }
+          ],
+          residence: [
+            {
+              place: "Seattle",
+              hasEnded: false,
+              started: "2007"
+            },
+            {
+              place: "Newport Beach, California",
+              wasBornHere: true,
+              ended: "2007",
+              hasEnded: true
+            },
+          ],
           seasons: [
             ocS1_ID,
             ocS2_ID,
             ocS3_ID,
             ocS4_ID
-          ]
+          ],
         },
       // Season 1 + 2 + 3
         {
           id:        DawnAtwood_ID,
           firstName: DawnAtwood_firstName,
           lastName: Atwood_Name,
+          gender: "F",
+          occupation: [
+            {
+              title: "Waitress",
+              hasEnded: false
+            }
+          ],
+          residence: [
+            {
+              place: "Chino, California",
+              wasBornHere: true,
+              hasEnded: false,
+            },
+          ],
           actor:    "Daphne Ashbrook",	
           seasons: [
             ocS1_ID,
@@ -9462,6 +9593,34 @@ tags: [
           id: TreyAtwood_ID,
           firstName: TreyAtwood_firstName,
           lastName: Atwood_Name,
+          gender: "M",
+          residence: [
+            {
+              place: "Las Vegas",
+              started: "2005",
+              hasEnded: false
+            },
+            {
+              place: "Newport Beach, California",
+              started: "2005",
+              ended: "2005",
+              hasEnded: true,
+            },
+            {
+              place: "Chino, California",
+              wasBornHere: true,
+              ended: "2003",
+              hasEnded: true,
+            },
+          ],
+
+          occupation: [
+            {
+              title: "Black Jack Dealer",
+              started: "2005",
+              hasEnded: false
+            }
+          ],
           actor: [
             "Bradley Stryker",
             "Logan Marshall-Green"
@@ -9476,6 +9635,20 @@ tags: [
           id: generateId("Theresa Diaz"),
           firstName: "Theresa",
           lastName: "Diaz",
+          gender: "F",
+          residence: [
+            {
+              place: "Chino, California",
+              wasBornHere: true,
+              hasEnded: false,
+            },
+          ],
+          occupation: [
+            {
+              title: "Hotel Manager",
+              hasEnded: false
+            }
+          ],
           actor:    "Navi Rawat",
           seasons: [
             ocS1_ID,
@@ -9488,6 +9661,20 @@ tags: [
           id: generateId(`Hailey ${CalebNichols_lastName}`),
           firstName: "Hailey",
           lastName: CalebNichols_lastName,
+          gender: "F",
+          residence: [
+            {
+              place: "Newport Beach California",
+              wasBornHere: true,
+              ended: "2004",
+              hasEnded: true
+            },
+            {
+              place: "Tokyo, Japan",
+              started: "2004", 
+              hasEnded: false,
+            }
+          ],
           actor:  "Amanda Righetti",
           seasons: [
             ocS1_ID,
@@ -9501,20 +9688,66 @@ tags: [
           id: AnnaStern_ID,      
           firstName: Anna_Name, 
           lastName:AnnaStern_lastName,
+          gender: "F",
+          residence: [
+            {
+              place: "Pittsburgh, Pensylvania",
+              wasBornHere: true,
+              hasEnded: false,
+            },
+            {
+              place: "Newport Beach California",
+              started: "2003",
+              ended: "2004",
+              hasEnded: true
+            },          
+          ],
+          education: [
+            {
+              place: "Unnamed School in Pittsburgh",
+              started: "2003",
+              ended: "2006",
+              hasEnded: true
+            },
+            {
+              place: "Harbor High School",
+              started: "2003",
+              ended: "2003",
+              hasEnded: true
+            }
+          ],
           actor: "Samaire Armstrong",	
           seasons: [
             ocS1_ID,
             ocS3_ID,
-          ]
+          ],
+          firstEpisode: ocS1Ep4_Title,
+          lastEpisode: ocS3Ep23_Title
         },
         {
           id: generateId("Dr. Kim"),
           label: "Dr. Kim",
           actor: "Rosalind Chao",
+          gender: "F",
+          occupation: [
+            {
+              title: "Dean",
+              place: "Harbor High School",
+              hasEnded: false
+            }
+          ],
+          residence: [
+            {
+              place: "Newport Beacch, California",
+              hasEnded: false
+            }
+          ],
           seasons: [
             ocS1_ID,
             ocS3_ID,
-          ]
+          ],
+          firstEpisode: ocS1Ep8_Title,
+          lastEpisode: ocS3Ep23_Title
         },
        
 
@@ -9523,89 +9756,287 @@ tags: [
           id: generateId("Holly Fisher"),
           firstName: "Holly",
           lastName: "Fischer",
+          gender: "F",
+          residence: [
+            {
+              place: "Newport Beach, California",
+              wasBornHere: true,
+              ended: "2007",
+              hasEnded: true
+            }
+          ],
+          education: [
+            {
+              place: "Harbor High School",
+              started: "2003",
+              ended: "2006",
+              hasEnded: true
+            }
+          ],
+          occupation: [
+            {
+              title: "Heiress",
+              hasEnded: true
+            }
+          ],
+          status: "Deceased",
+          dateOfDeath: "2007",
+          causeOfDeath: "Eartquake",
           actor: "Ashley Hartman",
           seasons: [
             ocS1_ID,
             ocS4_ID,
-          ]
+          ],
+          firstEpisode: ocPilot_Title,
+          lastEpisode: ocS4Ep14_Title
         },
-                {
+        {
           id: generateId("Brad Ward"),
           firstName: "Brad",
           lastName: "Ward",
           actor:    "Wayne Dalglish",
+          gender: "M",
+          residence: [
+            {
+              place: "Newport Beach, California",
+              hasEnded: false,
+              wasBornHere: true
+            }
+          ],
+          occupation: [
+            {
+              title: "Student",
+              hasEnded: false
+            }
+          ],
           seasons: [
             ocS1_ID,
             ocS4_ID,
-          ]
+          ],
+          firstEpisode: ocS1Ep12_Title,
+          lastEpisode: ocS4Ep14_Title
         },
+        
         {
-          id:         generateId("Eric Ward"),
+          id: generateId("Eric Ward"),
           firstName: "Eric",
           lastName: "Ward",
           actor:    "Corey Price",
+          gender: "M",
+          residence: [
+            {
+              place: "Newport Beach, California",
+              hasEnded: false,
+              wasBornHere: true
+            }
+          ],
+          occupation: [
+            {
+              title: "Student",
+              hasEnded: false
+            }
+          ],
           seasons: [
             ocS1_ID,
             ocS4_ID,
-          ]
+          ],
+          firstEpisode: ocS1Ep12_Title,
+          lastEpisode: ocS4Ep14_Title
         },
-
       
       // Season 1
         {
           id:  generateId("Rachel Hoffman"),
           firstName: "Rachel ",
           lastName: "Hoffman",
+          gender: "F",
+          residence: [
+            {
+              place: "Newport Beach, California",
+              hasEnded: false,
+              wasBornHere: true
+            }
+          ],
+          education: [
+            {
+              title: "University of California, Berkley",
+              started: "Approx. late 80s",
+              hasEnded: true,
+              ended: "Approx. mid 90s"
+          }
+          ],
+          occupation: [
+            {
+              title: "Lawyer",
+              place: "Private Practice, Partridge",
+              started: "2003",
+              ended: "2003",
+              hasEnded: true,
+            }
+          ],
           actor: "Bonnie Somerville",
           seasons: [
             ocS1_ID,
-          ]
+          ],
+          firstEpisode: ocS1Ep7_Title,
+          lastEpisode: ocS1Ep11_Title
         },
         {
           id: OliverTrask_ID,  
           firstName: OliverTrask_firstName,
           lastName: OliverTrask_lastName,
+          gender: "M",
+          residence: [
+            {
+              place: "Newport Beach, California",
+              hasEnded: false,
+              wasBornHere: true
+            }
+          ],
+          education: [
+            {
+              place: "Harbor High School",
+              started: "2003",
+              ended: "2003",
+              hasEnded: true
+            },
+            {
+              place: "Pacific High School",
+              started: "2003",
+              ended: "2003",
+              hasEnded: true
+            }
+          ],
           actor: "Taylor Handley",
           seasons: [
             ocS1_ID,
-          ]
+          ],
+          firstEpisode: ocS1Ep13_Title,
+          lastEpisode: ocS1Ep18_Title
         },
         
       // Season 2
       {
         id: generateId(OC_Title + "D.J"),
         firstName: "D.J.",
+        gender: "F",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            hasEnded: false,
+          }
+        ],
+        occupation: [
+          {
+            title: "Gardener",
+            hasEnded: false
+          }
+        ],
         actor: "Nicholas Gonzalez",
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep1_Title,
+        lastEpisode: ocS2Ep8_Title
       },
       {
         id:       generateId("Zach Stevens"),
         firstName:"Zach",
         lastName: "Stevens",
         actor:    "Michael Cassidy",
+        gender: "M",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            started: "Unknown",
+            ended: "2004",
+            hasEnded: true,
+          }
+        ],
+        education: [
+          {
+            place: "Harbor High School",
+            started: "Unknown",
+            ended: "2004",
+            hasEnded: true
+          }
+        ],
+        occupation: [
+          {
+            title: "Comic Artist",
+            hasEnded: false
+          }
+        ],
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep2_Title,
+        lastEpisode: ocS2Ep23_Title
       },
       {
         id: generateId(`${Alex_Name} Kelly`),
         firstName: Alex_Name,
         lastName:  "Kelly",
-        actor:     "Olivia Wilde	",
+        gender: "F",
+        residence: [
+          {
+            place: "Newport Beach, California",
+            wasBornHere: true,
+            ended: "2004",
+            hasEnded: true,
+          }
+        ],
+        occupation: [
+          {
+            title: "Maneger",
+            place: "the Bait Shop",
+            hasEnded: true
+          }
+        ],
+        actor:     "Olivia Wilde",
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep3_Title,
+        lastEpisode: ocS2Ep16_Title
       },
       {
         id: LindseyGardner_ID,      
         firstName: LindseyGardner_firstName,
         lastName: LindseyGardner_lastName,
         actor: "Shannon Lucio",	
+        gender: "F",
+        residence: [
+          {
+            place: "Chicago, Illinois",
+            hasEnded: false,
+          },
+          {
+            place: "Newport Beach, California",
+            started: "2004",
+            ended: "2004",
+            hasEnded: true,
+          }
+        ],
+        education: [
+          {
+            place: "Unnamed High School, Chicago",
+            started: "2004",
+            ended: "2007",
+            hasEnded: true
+          },
+          {
+            place: "Harbor High School",
+            started: "2004",
+            ended: "2004",
+            hasEnded: true
+          },
+        ],
         seasons: [
             ocS2_ID,
-        ]
+        ],
+        firstEpisode: ocS2Ep3_Title,
+        lastEpisode: ocS2Ep14_Title,
       },
       {
         id: generateId("Renee Wheeler"),
@@ -9802,7 +10233,18 @@ tags: [
             ocS4_ID,
         ]
       },
+      {
+        id: generateId("Henri-Michel de Momourant"),
+        firstName: "Henri-Michel",
+        lastName: "de Momourant",
+        actor: "Henri Lubatti",
+        seasons: [
+          ocS4_ID
+        ]
+
+      }
     ],
+
     relationships: [
                 // Ryan
                     {
@@ -10150,7 +10592,6 @@ tags: [
                       //Girlfriends
                         { 
                           id: RyanTaylor_ID,
-                          name: TaylorTownsend_fullName,
                           type: "Romantic",
                           romantic: "Girlfriend/Boyfriend",
                           imgUrl: {
@@ -11082,7 +11523,7 @@ tags: [
                   id: generateId("Zach and Summer"),
                   type: "Romantic",
                   romantic: "Ex-Boyfriend/Ex-Girlfriend",
-                  started: ["The Way We Were"],
+                  started: [ocS2Ep2_Title],
                   ended: [ocS2Ep23_Title],
                   characters: [
                     {
@@ -11867,7 +12308,8 @@ tags: [
                           },
                         ]
                       }
-                      
+                   
+                    
 
     ],
     seasons: [
@@ -12020,7 +12462,7 @@ tags: [
             id: generateId(`${OC_Title} The Rescue`),
             seasonNumber: 1,
             episodeNumber: 8,
-            episodeTitle: "The Rescue",
+            episodeTitle: ocS1Ep8_Title,
             imageUrl: {
               src: "https://substackcdn.com/image/fetch/$s_!KvLk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8280d365-8159-443f-bffa-c0dd21e0bf49_3024x1682.png",
               alt: "Marissa is sitting in her hospital bed.",
@@ -12079,7 +12521,7 @@ tags: [
             id: generateId(`${OC_Title} The Homecoming`),
             seasonNumber: 1,
             episodeNumber: 11,
-            episodeTitle: "The Homecoming",
+            episodeTitle: ocS1Ep11_Title,
             imageUrl: {
               src: "https://static.wikia.nocookie.net/ocwikia/images/1/1b/OC-S1E11.jpg/revision/latest?cb=20220722165834",
               alt: "Ryan is visiting his brother, Trey in prison.",
@@ -12453,20 +12895,20 @@ tags: [
             releaseDate: "November 4, 2004",
         },
         {
-          id: generateId(OC_Title + " " + "The Way We Were"),
+          id: generateId(OC_Title + " " + ocS2Ep2_Title),
           seasonNumber: 2,
           episodeNumber: 2,
-          episodeTitle: "The Way We Were",
+          episodeTitle: ocS2Ep2_Title,
           plot: "Back in Newport, Ryan and Seth try to rebuild their relationships with Marissa and Summer. Hailey tells Jimmy about her plans to move for a fashion career, but he does whatever he can to make her stay. Meanwhile, Sandy informs Julie that the District Attorney is paying close attention to Caleb.",
           director: "Michael Lange",
           writtenBy: "Allan Heinberg",
           releaseDate: "November 11, 2004",
         },
         {
-          id: generateId(OC_Title + " " + "The New Kids on the Block"),
+          id: generateId(OC_Title + " " + ocS2Ep3_Title),
           seasonNumber: 2,
           episodeNumber: 3,
-          episodeTitle: "The New Kids on the Block",
+          episodeTitle: ocS2Ep3_Title,
           plot: "Seth gets a job at the Bait Shop and turns to his boss for advice on how to rebuild his relationship with Summer. Ryan has a series of mishaps with a new classmate. Meanwhile, Caleb's legal issues threaten to leave Sandy and Kirsten unemployed.",
           director: "Lev L. Spiro",
           writtenBy: "Stephanie Savage",
@@ -12514,10 +12956,10 @@ tags: [
 
         },
         {
-          id: generateId(OC_Title + " " + "The Power of Love"),
+          id: generateId(OC_Title + " " + ocS2Ep8_Title),
           seasonNumber: 2,
           episodeNumber: 8,
-          episodeTitle: "The Power of Love",
+          episodeTitle: ocS2Ep8_Title,
           plot: "Sandy confronts Alex about her relationship with Seth. Ryan and Lindsay try to determine the fate of their relationship. Meanwhile, Summer meets Zach's family. Julie confronts D.J. about his relationship with Marissa, leading him to leave town.",
           director: "Michael Lange",
           writtenBy: "John Stephens",
@@ -12939,10 +13381,10 @@ tags: [
             releaseDate: "April 20, 2006",
           },
           {
-            id: generateId(OC_Title + " " + "The Party Favor"),
+            id: generateId(OC_Title + " " + ocS3Ep23_Title),
             seasonNumber: 3,
             episodeNumber: 23,
-            episodeTitle: "The Party Favor",
+            episodeTitle: ocS3Ep23_Title,
             plot: "Ryan invites Theresa to prom, while Marissa bring Volchok, who only causes trouble. Anna helps Seth rebuild his relationship with Summer. Meanwhile, Kirsten turns to Julie for support. Sandy finds trouble in the hospital development.",
             director: "Michael Lange",
             writtenBy: "John Stephens",
@@ -13107,19 +13549,19 @@ tags: [
                     writtenBy: "Mark Fish",
                     releaseDate: "January 25, 2007",
                   },  {
-                    id: generateId(OC_Title + " " + "The Case of the Franks"),
+                    id: generateId(OC_Title + " " + ocS4Ep14_Title),
                     seasonNumber: 4,
                     episodeNumber: 13,
-                    episodeTitle: "The Case of the Franks",
+                    episodeTitle: ocS4Ep14_Title,
                     plot: "Ryan and Taylor devise a plan to bring Julie and Frank closer, but Kaitlin tries to keep Bullit in Julie's personal life. Summer begins to have doubts in her relationship with Seth. Kirsten opens up about her past with Jimmy to Sandy as they prepare for their new baby.",
                     director: "Norman Buckley",
                     writtenBy: "J. J. Philbin",
                     releaseDate: "February 1, 2007",
                   },  {
-                    id: generateId(OC_Title + " " + "The Shake Up"),
+                    id: generateId(OC_Title + " " + ocS4Ep14_Title),
                     seasonNumber: 4,
                     episodeNumber: 14,
-                    episodeTitle: "The Shake Up",
+                    episodeTitle: ocS4Ep14_Title,
                     plot: "Kaitlin does all she can to sabotage Julie and Frank's relationship. Ryan and Taylor tell each other how they feel. Summer encourages Seth to find something he's passionate about. Kirsten realizes what Newport's society is all about. As the night comes to a close, an earthquake hits Newport Beach.",
                     director: "Ian Toynton",
                     writtenBy: "John Stephens",
@@ -13439,7 +13881,7 @@ tags: [
             ]
           },
           {
-            episodeTitle: "The Rescue",
+            episodeTitle: ocS1Ep8_Title,
             song: [
               {
                 id: generateId("Keep it Together Guster"),
@@ -13519,7 +13961,7 @@ tags: [
             ]
           },
           {
-            episodeTitle: "The Homecoming",
+            episodeTitle: ocS1Ep11_Title,
             song:  [
               {
                 id: generateId("Orange Sky Alexi Murdoch"),
@@ -14190,7 +14632,7 @@ tags: [
             ],
           },
           {
-            episodeTitle: "The Way We Were",
+            episodeTitle: ocS2Ep2_Title,
             song: [
               {
                 id: generateId("To Be Alone With You Sufjan Stevens"),
@@ -14225,7 +14667,7 @@ tags: [
             ]
           },
           {
-            episodeTitle: "The New Kids on the Block",
+            episodeTitle: ocS2Ep3_Title,
             song: [
               {
                 id: generateId("On the Table A.C. Newman"),
@@ -14445,7 +14887,7 @@ tags: [
             ],
           },
           {
-            episodeTitle: "The Power of Love",
+            episodeTitle: ocS2Ep8_Title,
             song: [
                     {
                       id: generateId("Don't Give Up On Me Solomon Burke"),
@@ -16149,7 +16591,7 @@ tags: [
             ]
           },
           {
-            episodeTitle: "The Party Favor",
+            episodeTitle: ocS3Ep23_Title,
             song: [
                   {
                     id: generateId("Getting Hit on at the Bank The Briefs"),
@@ -20061,7 +20503,7 @@ tags: ["Teen drama", "Drama"],
         premiereDate:  "September 17, 2003" ,
         finaleDate:  "2002-03-02" ,
         premiereEpisode: "Father Figure",
-        finaleEpisode: "The Power of Love",
+        finaleEpisode: ocS2Ep8_Title,
         title: "Degrassi The Next Generation, Season 3",
         posterUrl:
           toImage("https://media.themoviedb.org/t/p/w440_and_h660_face/g3ANIB8BNA3T4eidrjEuZmTTU3F.jpg", "Poster image"),

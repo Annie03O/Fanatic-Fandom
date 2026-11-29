@@ -19,12 +19,18 @@ type Props = {
 export const ShipCard = ({ item, show }: Props) => {
   const {id} = useParams();
   
+  console.log("ShipCard:", item);
+  
+
   const character = show.mainCharacters.find((i) => i.id === id);
 
   if (character === undefined) return console.error("Character not found.");
   
 
   const showCharacters = [...show.mainCharacters, ...(show.recurring ?? [])];
+
+  console.log("characterList: ", item.characters);
+  
 
   if (item.characters === undefined) return console.error("Characterlist not found.");
   
