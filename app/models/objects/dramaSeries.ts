@@ -106,10 +106,10 @@ import {
   TreyAtwood_ID
 } from "../helpers/drama/oc";
 import { generateId } from "@/app/functions/generateID";
-import { Alex_Name, Anna_Name, DanielAttias_Name, JoshSchwartz_Name, Julie_Name, Luke_Name, REMArtist, Seth_Name, Taylor_Name } from "../helpers/commonPeople";
+import { Alex_Name, Anna_Name, Chase_Name, DanielAttias_Name, Graham_Name, JoshSchwartz_Name, Julie_Name, Luke_Name, REMArtist, Seth_Name, Sharon_Name, Taylor_Name, Wood_Name } from "../helpers/commonPeople";
 import { generatePrime } from "crypto";
 import { generateLabel } from "@/app/functions/generateLabel";
-import { mscl_Title } from "../helpers/drama/my-so-called-life";
+import { AngelaChase_FullName, AngelaChase_ID, BrianKrakow_FullName, BrianKrakow_ID, BrianKrakow_LastName, ChuckWood_FullName, ChuckWood_ID, DanielleChase_FirstName, DanielleChase_FullName, DanielleChase_ID, GrahamChase_FullName, GrahamChase_ID, JordanCatalano_FirstName, JordanCatalano_FullName, JordanCatalano_ID, JordanCatalano_LastName, mscl_Title, PattyChase_FullName, PattyChase_ID, RayanneGraff_FirstName, RayanneGraff_ID, RayanneGraff_LastName, RickieVasquez_ID, SharonCherski_ID, SharonCherski_LastName, VivianWood_FullName, VivianWood_ID } from "../helpers/drama/my-so-called-life";
 import { bhReboot_Title } from "../helpers/drama/90210/bh-reboot";
 
 const toImage = (src: string, alt: string): Image => ({
@@ -7556,7 +7556,7 @@ tags: ["Teen drama", "Drama"],
       },
       {
         id: "brian-austin-green",
-        firstName: "Brian",
+        firstName: Brian_Name,
         middleName: "Austin",
         lastName: "Green",
         imageUrl: toImage("https://cdn.aarp.net/content/dam/aarpe/en/home/entertainment/television/brian-austin-green-on-the-new-90210/_jcr_content/root/container_main/container_body_main/container_body1/container_body_cf/container_image/articlecontentfragment/cfimage.coreimg.50.932.jpeg/content/dam/aarp/entertainment/television/2019/08/1140-brian-austin-green.jpg", "Character image"),
@@ -9403,7 +9403,7 @@ tags: [
         
       },
       {
-        id: generateId(TaylorTownsend_fullName),
+        id: generateId(TaylorTownsend_fullName!),
         nickname: [
           "Tator Tot",
           "Fast talking Eve Harrington (By Seth)",
@@ -21612,7 +21612,7 @@ tags: ["Supernatural", "Teen drama", "Horror", "Comedy-drama"],
       {
         id: "cordelia-chase",
         firstName: "Cordelia",
-        lastName: "Chase",
+        lastName: Chase_Name,
         actor: "Charisma Carpenter",
         imageUrl: toImage("https://static0.srcdn.com/wordpress/wp-content/uploads/2025/06/charisma-carpenter-as-cordelia-chase-smiling-widely-in-buffy-the-vampire-slayer.jpg?w=1600&h=900&fit=crop", "Character image"),
         posterUrl:  toImage("https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRicE25m61JCW8sweAUIYkbEyXTL_sUzZtbkFMGquMqlQ9Rz67k", "Poster image"),
@@ -22594,7 +22594,7 @@ tags: ["Drama", "Sports", "Teen drama"],
       },
       {
         id: "brian-williams",
-        firstName: "Brian",
+        firstName: Brian_Name,
         lastName: "Williams",
         actor: "Gaius Charles",
         imageUrl: toImage("https://openpsychometrics.org/tests/characters/test-resources/pics/FNL/3.jpg", "Character image"),
@@ -22788,9 +22788,9 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
     numberOfEpisodes: 19,
     mainCharacters: [
       {
-        id: "patricia-chase",
+        id: PattyChase_ID,
         firstName: "Patricia",
-        lastName: "Chase",
+        lastName: Chase_Name,
         actor: "Bess Armstrong",
         imageUrl:
           toImage("https://i.pinimg.com/736x/7d/b1/12/7db11229619cfe06db5e002d4dd4536a.jpg", "Character image"),
@@ -22798,7 +22798,7 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         nickname: ["Patty"],
       },
       {
-        id: "enrique-'rickie'-vquez",
+        id: RickieVasquez_ID,
         firstName: "Enrique",
         lastName: "Vasquez",
         actor: "Wilson Cruz",
@@ -22808,63 +22808,78 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         nickname: ["Rickie"],
       },
       {
-        id: "angela-chase",
+        id: AngelaChase_ID,
         firstName: "Angela",
-        lastName: "Chase",
+        lastName: Chase_Name,
         actor: "Claire Danes",
+        minorRelationships: [
+          {
+            name: "Corey Helfrick",
+            type: "Romantic",
+            romantic: "Fling",
+          }
+        ],
         imageUrl:
           toImage("https://img4.hulu.com/user/v3/artwork/0cf3b099-4f65-4a45-9040-99867705ed58?base_image_bucket_name=image_manager&base_image=c0f64851-306e-4f02-8441-ff036ddb6090&size=458x687&format=webp", "Character image"),
         promo: true,
       },
       {
-        id: "brian-krakow",
-        firstName: "Brian",
-        lastName: "Krakow",
+        id: BrianKrakow_ID,
+        firstName: Brian_Name,
+        lastName: BrianKrakow_LastName,
         actor: "Devon Gummersall",
+        minorRelationships: [
+          {
+            id: AngelaChase_ID,
+            name: AngelaChase_FullName,
+            type: "Romantic",
+            romantic: "Crush"
+          }
+        ],
         imageUrl:
           toImage("https://preview.redd.it/brian-krakow-grew-up-to-be-skipper-from-satc-v0-hdjlu8sy2bxf1.jpg?width=947&format=pjpg&auto=webp&s=0e50c4ddb93bc415f5526cbdbb5ba5197209d502", "Character image"),
         promo: true,
       },
       {
-        id: "rayanne-graff",
-        firstName: "Rayanne",
-        lastName: "Graff",
+        id: RayanneGraff_ID,
+        firstName: RayanneGraff_FirstName,
+        lastName: RayanneGraff_LastName,
         actor: "A. J. Langer",
         imageUrl:
           toImage("https://s1.r29static.com/bin/entry/0b0/x,80/1892791/image.jpg", "Character image"),
         promo: true,
       },
       {
-        id: "jordan-catalano",
-        firstName: "Jordan",
-        lastName: "Catalano",
+        id: JordanCatalano_ID,
+        firstName: JordanCatalano_FirstName,
+        lastName: JordanCatalano_LastName,
         actor: "Jared Leto",
         imageUrl:
           toImage("https://assets.vogue.com/photos/64f7636359e9e5bdfbb447e3/master/pass/TCDMYSO_EC015.jpg", "Character image"),
         promo: true,
       },
       {
-        id: "sharon-cherski",
-        firstName: "Sharon",
-        lastName: "Cherski",
+        id: SharonCherski_ID,
+        firstName: Sharon_Name,
+        lastName: SharonCherski_LastName,
         actor: "Devon Odessa",
         imageUrl:
           toImage("https://media1.popsugar-assets.com/files/thumbor/iG3DIZ7Y9UuFMLyViPm9R3vhXts=/fit-in/1584x1968/filters:format_auto():upscale()/2019/10/31/898/n/44498184/a6759525d8f6dca6_TCDMYSO_EC016.jpg", "Character image"),
         promo: true,
       },
       {
-        id: "danielle-chase",
-        firstName: "Danielle",
-        lastName: "Chase",
+        id: DanielleChase_ID,
+        firstName: DanielleChase_FirstName,
+        lastName: Chase_Name,
         actor: "Lisa Wilhoit",
         imageUrl:
           toImage("https://www.the-sun.com/wp-content/uploads/sites/6/2024/08/GettyImages-93681747jpg-JS926841897.jpg?resize=824,1024&quality=90&strip=all", "Character image"),
         promo: true,
       },
       {
-        id: "graham-chase",
-        firstName: "Graham",
-        lastName: "Chase",
+        id: GrahamChase_ID,
+        firstName: Graham_Name,
+        lastName: Chase_Name,
         actor: "Tom Irwin",
         imageUrl:
           toImage("https://media1.popsugar-assets.com/files/thumbor/d0ekazMaO-_MN7gltER-aMxk37w=/fit-in/1584x1980/filters:format_auto():upscale()/2019/10/31/898/n/44498184/6e442ca3204ee25a_TCDMYSO_EC013.jpg", "Character image"),
@@ -23149,8 +23164,373 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
                 artist: "W.G. Snuffy Walden (Guitars)"
               },
              ]
-          }
-          ],
+        }
+      ],
+    relationships: [
+      // Patty
+        //  Family
+           {
+            id: generateId("Patty and Angela"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: PattyChase_ID,
+                  label: PattyChase_FullName,
+                  gender: "F"
+                },
+                older: true,
+              },
+              {
+                content: {
+                  id: AngelaChase_ID,
+                  label: AngelaChase_FullName,
+                  gender: "F"
+                },
+                older: false,
+              },
+            ],
+           },
+           {
+            id: generateId("Patty and Danielle"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: PattyChase_ID,
+                  label: PattyChase_FullName,
+                  gender: "F"
+                },
+                older: true,
+              },
+              {
+                content: {
+                  id: DanielleChase_ID,
+                  label: DanielleChase_FullName,
+                  gender: "F"
+                },
+                older: false,
+              },
+            ],
+           },
+           {
+            id: generateId("Graham and Patty"),
+            type: "Romantic",
+            family: "Spouse",
+            romantic: "Wife/Husband",
+            characters: [
+              {
+                content: {
+                  id: PattyChase_ID,
+                  label: PattyChase_FullName,
+                  gender: "F"
+                },
+              },
+              {
+                content: {
+                  id: GrahamChase_ID,
+                  label: GrahamChase_FullName,
+                  gender: "M"
+                },              
+              },
+            ],
+           },
+           {
+            id: generateId("Graham and Patty"),
+            type: "Romantic",
+            family: "Spouse",
+            romantic: "Wife/Husband",
+            characters: [
+              {
+                content: {
+                  id: PattyChase_ID,
+                  label: PattyChase_FullName,
+                  gender: "F"
+                },
+              },
+              {
+                content: {
+                  id: GrahamChase_ID,
+                  label: GrahamChase_FullName,
+                  gender: "M"
+                },              
+              },
+            ],
+           },
+           {
+            id: generateId("Patty and Vivian"),
+            type: "Family",
+            typeOfFamily: "Adoptive",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: PattyChase_ID,
+                  label: PattyChase_FullName,
+                  gender: "F"
+                },
+                older: false,
+              },
+              {
+                content: {
+                  id: VivianWood_ID,
+                  label: VivianWood_FullName,
+                  gender: "F"
+                },
+                older: true,
+              },
+            ],
+           },
+           {
+            id: generateId("Patty and Chuck"),
+            type: "Family",
+            typeOfFamily: "Adoptive",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: PattyChase_ID,
+                  label: PattyChase_FullName,
+                  gender: "F"
+                },
+                older: false,
+              },
+              {
+                content: {
+                  id: ChuckWood_ID,
+                  label: ChuckWood_FullName,
+                  gender: "M"
+                },
+                older: true,
+              },
+            ],
+           },
+
+      // Angela
+        //  Family
+          {
+            id: generateId("Graham and Angela"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: GrahamChase_ID,
+                  label: GrahamChase_FullName,
+                  gender: "M"
+                },
+                older: true,
+              },
+              {
+                content: {
+                  id: AngelaChase_ID,
+                  label: AngelaChase_FullName,
+                  gender: "F"
+                },
+                older: false,
+              },
+            ],
+           },
+           {
+            id: generateId("Danielle and Angela"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Sibling",
+            characters: [
+              {
+                content: {
+                  id: DanielleChase_ID,
+                  label: DanielleChase_FullName,
+                  gender: "F"
+                },
+                older: false,
+              },
+              {
+                content: {
+                  id: AngelaChase_ID,
+                  label: AngelaChase_FullName,
+                  gender: "F"
+                },
+                older: true,
+              },
+            ],
+           },
+           {
+            id: generateId("Vivian and Angela"),
+            type: "Family",
+            typeOfFamily: "Adoptive",
+            family: "Grandparent/Grandchild",
+            ifExtended: "Maternal",
+            characters: [
+              {
+                content: {
+                  id: VivianWood_ID,
+                  label: VivianWood_FullName,
+                  gender: "F"
+                },
+                older: true,
+              },
+              {
+                content: {
+                  id: AngelaChase_ID,
+                  label: AngelaChase_FullName,
+                  gender: "F"
+                },
+                older: false,
+              },
+            ],
+           },
+           {
+            id: generateId("Chuck and Angela"),
+            type: "Family",
+            typeOfFamily: "Adoptive",
+            family: "Grandparent/Grandchild",
+            ifExtended: "Maternal",
+            characters: [
+              {
+                content: {
+                  id: ChuckWood_ID,
+                  label: ChuckWood_FullName,
+                  gender: "M"
+                },
+                older: true,
+              },
+              {
+                content: {
+                  id: AngelaChase_ID,
+                  label: AngelaChase_FullName,
+                  gender: "F"
+                },
+                older: false,
+              },
+            ],
+           },
+           
+          //  Romances
+             {
+               id: generateId("Jordan and Angela"),
+               type: "Romantic",
+               romantic: "Girlfriend/Boyfriend",
+               description: [
+                "Jordan is Angela's main love interest across all 19 episodes. He knows how she feels about him, but they're only officially a couple for a single episode.", 
+                "Angela first meets Jordan at a house party in the Pilot. She sits down next to him on a couch in a dark room where he's watching TV, and they make small talk. The following night he sees her again outside a club, just as she and Rayanne Marie Graff are being put into a police car.", 
+                "In \"Dancing in the Dark,\" Rayanne tries to set them up. She tells Jordan inflated stories about Angela and asks him to get Angela a fake ID. Jordan brings the ID to Brian Krakow's house and tries to kiss Angela twice, but she pulls away both times. After a short talk, he tells her to get out of his car and drives off. He comes back a little later to apologize, but when he finds Brian sitting outside instead of Angela, he says he's looking for Tino and leaves again.", 
+                "In \"Guns and Gossip,\" Angela becomes the center of school gossip after Brian tells Sharon Cherski that she and Jordan had sex outside his house. Jordan suggests they might as well sleep together since everyone already thinks they did, but Angela says no. Feeling bad for assuming she was that kind of girl, he tells her he'll let people know he's not interested in her so the rumors will die down.", 
+                "Angela and Jordan share their first real kiss in \"Why Jordan Can't Read,\" and by \"Self-Esteem\" they're secretly making out in the boiler room. Angela starts to feel hurt when she realizes Jordan ignores her everywhere else. When she confronts him about it, they argue and he tells her to leave. Later, while Mr. Katimski reads Shakespeare's Sonnet 130 to the class, Jordan realizes he's in love with Angela, and he officially asks her to be his girlfriend.", 
+                "Their relationship lasts just one episode, \"Pressure.\" Throughout it, Jordan keeps pushing Angela to sleep with him and keeps failing. First he lets her drive his car, and then he sneaks into her house in the middle of the night while her parents are asleep. He meets her father and Hallie Lowenthal, her father's future business partner, before taking Angela to a house party where he plans for them to have sex. Angela gets nervous and invents an excuse to leave. The next day she tries to explain, but Jordan is hurt that she lied and kept turning him down. He tells her there's something wrong with her for not wanting to sleep with him, and they break up.", 
+                "Even after the breakup, the two stay close, and it looks like they might manage a real friendship until \"Betrayal.\" Angela insists she's over Jordan and starts making him jealous by joining the school play and spending more time with Corey Helfrick. Jordan asks Rayanne whether Angela likes Corey more than him and admits Angela confuses him. Then, drunk, he has sex with Rayanne in his car. Brian accidentally catches it on video and tells Sharon, and the news spreads fast. When Angela learns it really happened, she cuts off both Jordan and Rayanne.", 
+                "In the series finale, \"In Dreams Begin Responsibilities,\" Jordan turns to his tutor for help winning Angela back. After his attempts to talk to her and apologize go nowhere, he gets Brian to write her a love letter. Angela reads it and forgives Jordan, and soon afterward he finally meets her mother, Patty Chase. Once Patty hears Jordan's side of what happened with Rayanne, she gives her blessing for them to date again. The finale suggests that Angela chooses Jordan over Brian, even though she knows Brian really wrote the letter and that he's in love with her too.", 
+               ],
+               shortDesc: "Jordan is Angela's main love interest throughout the series, though they're officially together for just one episode. After meeting at a party in the Pilot, they go through a lot of back-and-forth. He makes failed attempts to kiss her, rumors spread that they slept together, and they secretly make out in the boiler room while he ignores her in public. Hearing Shakespeare's Sonnet 130 in class makes him realize he loves her, and he asks her to be his girlfriend. The relationship falls apart in "Pressure" because he keeps pushing her to have sex, and they break up when he tells her something's wrong with her for saying no. They stay friends until "Betrayal," when Jordan, confused by Angela's interest in Corey, drunkenly sleeps with Rayanne, and Angela ends both friendships. In the finale, Jordan wins her back with a love letter that Brian actually wrote, and Angela's mother gives the couple her blessing. The show suggests Angela picks Jordan even though she knows Brian wrote the letter and loves her too.",
+               characters: [
+                 {
+                   content: {
+                     id: JordanCatalano_ID,
+                     label: JordanCatalano_FullName,
+                     gender: "M"
+                   },
+                 },
+                 {
+                   content: {
+                     id: AngelaChase_ID,
+                     label: AngelaChase_FullName,
+                     gender: "F"
+                   },
+                 },
+               ],
+              },
+          
+          // Friendships
+             {
+               id: generateId("Brian and Angela"),
+               type: "Friendship",
+               kindOfFriendship: "Normal",
+               characters: [
+                 {
+                   content: {
+                     id: BrianKrakow_ID,
+                     label: BrianKrakow_FullName,
+                     gender: "M"
+                   },
+                 },
+                 {
+                   content: {
+                     id: AngelaChase_ID,
+                     label: AngelaChase_FullName,
+                     gender: "F"
+                   },
+                 },
+               ],
+              },
+           
+    ],
+    recurring: [
+      {
+        id: generateId("Camille Cherski"),
+        actor: "Mary Kay Place",
+        firstName: "Camille", 
+        lastName: SharonCherski_LastName,
+      },
+      {
+        id: generateId("Kyle Vinnovich"),
+        actor: "Johnny Green",
+        firstName: "Kyle",
+        lastName: "Vinnovich"
+      },
+      {
+        id: generateId("Hallie Lowenthal"),
+        actor: "Lisa Waltz",
+        firstName: "Hallie",
+        lastName: "Lowenthal"
+      },
+      {
+        id: generateId("Mr. Katimski"),
+        actor: "Jeff Perry",
+        firstName: "Mr.",
+        lastName: "Katimski"
+      },
+      {
+        id: generateId("Amber Vallone"),
+        actor: "Patti D'Arbanville",
+        firstName: "Amber",
+        lastName: "Vallone"
+      },
+      {
+        id: generateId("Neil Chase"),
+        actor: "Danton Stone",
+        firstName: "Neil",
+        lastName: "Chase"
+      },
+      {
+        id: generateId("Delia Fisher"),
+        actor: "Senta Moses",
+        firstName: "Delia",
+        lastName: "Fisher"
+      },
+      {
+        id: generateId("Ms. Krzyzanowski"),
+        actor: "Winnie Holzman",
+        firstName: "Ms.",
+        lastName: "Krzyzanowski"
+      },
+      {
+        id: generateId("Vivian Wood"),
+        actor: "Barbara Bain",
+        firstName: "Vivian",
+        lastName: Wood_Name,
+      },
+      {
+        id: generateId("Chuck Wood"),
+        actor: "Paul Dooley",
+        firstName: "Chuck",
+        lastName: Wood_Name
+      }
+    ],
     narrator: ["Claire Danes"],
     themeSong: ["'My So-Called Life Theme' by W. G. Snuffy Walden"],
     creator: ["Winnie Holzman"],

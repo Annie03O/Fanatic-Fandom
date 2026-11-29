@@ -2382,7 +2382,7 @@ tags: [
       {
         id: "cordelia-chase",
         firstName: "Cordelia",
-        lastName: "Chase",
+        lastName: Chase_Name,
         actor: "Charisma Carpenter",
         imageUrl: "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/06/charisma-carpenter-as-cordelia-chase-smiling-widely-in-buffy-the-vampire-slayer.jpg?w=1600&h=900&fit=crop",
         posterUrl:  "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRicE25m61JCW8sweAUIYkbEyXTL_sUzZtbkFMGquMqlQ9Rz67k",

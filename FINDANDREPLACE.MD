@@ -73,3 +73,19 @@ Replace:
   writtenBy: "$5",
   releaseDate: "$6",
 },
+
+<!-- Recurring -->
+
+Find:
+^([A-Z][A-Za-z'. -]*?) as ([A-Z][A-Za-z.]*) ([A-Z][A-Za-z'-]*),?\s*$
+
+Replace:
+      {\n        id: generateId("$2 $3"),\n        actor: "$1",\n        firstName: "$2",\n        lastName: "$3"\n      },
+
+<!-- Variabler -->
+
+Find:
+^(?:\* )?(?:\[([^\]]+)\]\(.*?\)|([A-Z][A-Za-z'. -]*?)) as ([A-Z][A-Za-z]*)(\.?) ([A-Z][A-Za-z'-]*),.*$
+
+Replace:
+    // $3$4\n        export var $3$5_FirstName = "$3$4";\n        export var $3$5_LastName = "$5";\n        export var $3$5_FullName = generateLabel($3$5_FirstName, $3$5_LastName);\n        export var $3$5_ID = generateId($3$5_FullName!);\n
