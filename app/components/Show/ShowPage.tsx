@@ -90,7 +90,8 @@ const ShowPage = ({genre}: ShowPageProps) => {
                            lg:row-span-5  
                            border
                            border-gray-800
-                           ${seasons.length > 0 || (hasOwnEpisodes && hasRelated) ?"lg:col-span-6 " : "col-start-2 w-full col-span-10 "}   
+                           ${seasons.length > 1 || (hasOwnEpisodes && hasRelated) ?
+                            "lg:col-span-6 " : "col-start-2 w-full col-span-10 "}   
                            flex 
                            flex-col 
                            justify-center 
@@ -101,7 +102,13 @@ const ShowPage = ({genre}: ShowPageProps) => {
                           <CharacterPortals genre={genre} show={series} page={false}/>
                            {seasons.length > 1 && series.related ? <SoundtrackPortals genre={genre} page={false} type="soundtrack" show={series} /> : ""}
                        </section>
-                              <section className="col-span-10 col-start-1 lg:col-start-7 lg:row-start-3 lg:row-span-5  lg:col-span-6 w-full">
+                              <section className={
+                                `
+                                  col-span-10 col-start-1 
+                                  lg:col-start-7 lg:row-start-3 lg:row-span-5  
+                                  lg:col-span-6 w-full
+                                  ${seasons.length === 1 && !series.related ? "hidden" : "" }
+                                `}>
                                   {seasons.length === 1 ? series.related ? (
                                       <>
                                           <RelatedPortal title={relatedShow?.title ?? relatedShow?.id ?? ""} show={series} page={true} />
