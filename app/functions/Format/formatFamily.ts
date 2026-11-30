@@ -56,6 +56,7 @@ function formatFamilyRelation(ship: Relationship, gender: "F"  | "M" | "Non-Bina
         
       if (tof === "Step") return `${ship.name} (Step ${item})`;
       if (tof === "Adoptive") return `${ship.name} (Adoptive ${item})`;
+      if (tof === "Foster") return `${ship.name} (Foster ${item})`;
       if (tof === "God") return `${ship.name} (God ${item})`;
       if (tof === "In-Law") return `${ship.name} (${item} In Law)`;
         

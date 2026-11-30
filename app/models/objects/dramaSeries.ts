@@ -106,10 +106,10 @@ import {
   TreyAtwood_ID
 } from "../helpers/drama/oc";
 import { generateId } from "@/app/functions/generateID";
-import { Alex_Name, Anna_Name, Chase_Name, DanielAttias_Name, Graham_Name, JoshSchwartz_Name, Julie_Name, Luke_Name, REMArtist, Seth_Name, Sharon_Name, Taylor_Name, Wood_Name } from "../helpers/commonPeople";
+import { Alex_Name, Anna_Name, Brian_Name, Chase_Name, DanielAttias_Name, Graham_Name, JoshSchwartz_Name, Julie_Name, Luke_Name, REMArtist, Seth_Name, Sharon_Name, Taylor_Name, Wood_Name } from "../helpers/commonPeople";
 import { generatePrime } from "crypto";
 import { generateLabel } from "@/app/functions/generateLabel";
-import { AngelaChase_FullName, AngelaChase_ID, BrianKrakow_FullName, BrianKrakow_ID, BrianKrakow_LastName, ChuckWood_FullName, ChuckWood_ID, DanielleChase_FirstName, DanielleChase_FullName, DanielleChase_ID, GrahamChase_FullName, GrahamChase_ID, JordanCatalano_FirstName, JordanCatalano_FullName, JordanCatalano_ID, JordanCatalano_LastName, mscl_Title, PattyChase_FullName, PattyChase_ID, RayanneGraff_FirstName, RayanneGraff_ID, RayanneGraff_LastName, RickieVasquez_ID, SharonCherski_ID, SharonCherski_LastName, VivianWood_FullName, VivianWood_ID } from "../helpers/drama/my-so-called-life";
+import { AmberVallone_FullName, AmberVallone_ID, AngelaChase_FullName, AngelaChase_ID, BrianKrakow_FullName, BrianKrakow_ID, BrianKrakow_LastName, CamilleCherski_FullName, CamilleCherski_ID, ChuckWood_FullName, ChuckWood_ID, DanielleChase_FirstName, DanielleChase_FullName, DanielleChase_ID, GrahamChase_FullName, GrahamChase_ID, JordanCatalano_FirstName, JordanCatalano_FullName, JordanCatalano_ID, JordanCatalano_LastName, KyleVinnovich_FullName, KyleVinnovich_ID, MrKatimski_FullName, MrKatimski_ID, mscl_Title, NeilChase_FullName, NeilChase_ID, PattyChase_FullName, PattyChase_ID, RayanneGraff_FirstName, RayanneGraff_FullName, RayanneGraff_ID, RayanneGraff_LastName, RickieVasquez_FullName, RickieVasquez_ID, SharonCherski_FullName, SharonCherski_ID, SharonCherski_LastName, VivianWood_FullName, VivianWood_ID } from "../helpers/drama/my-so-called-life";
 import { bhReboot_Title } from "../helpers/drama/90210/bh-reboot";
 
 const toImage = (src: string, alt: string): Image => ({
@@ -22776,7 +22776,7 @@ tags: ["Drama", "Sports", "Teen drama"],
     title: "My So-Called Life",
     plot: "A teenage girl navigates identity, friendship, and family   she grows closer to an enigmatic older boy, trying to figure out who she is and where she belongs.",
     genre: "drama",
-tags: ["Teen drama", "Drama", "Coming-of-age"],
+    tags: ["Teen drama", "Drama", "Coming-of-age"],
     firstAirDate: "August 19, 1994",
     lastAirDate: "January 26, 1995",
     status: "Cancelled",
@@ -22791,7 +22791,16 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: PattyChase_ID,
         firstName: "Patricia",
         lastName: Chase_Name,
+        birthday: "December 11, 1953",
         actor: "Bess Armstrong",
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              
+            ]
+          }
+        ],
         imageUrl:
           toImage("https://i.pinimg.com/736x/7d/b1/12/7db11229619cfe06db5e002d4dd4536a.jpg", "Character image"),
         promo: true,
@@ -22801,17 +22810,38 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: RickieVasquez_ID,
         firstName: "Enrique",
         lastName: "Vasquez",
+        birthday: "December 27, 1978",
         actor: "Wilson Cruz",
+        minorRelationships: [
+          {
+            name: "Unnamed",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Pibling/Nibling",
+            gender: "M",
+            older: true,
+          },
+          {
+            name: "Unnamed",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Pibling/Nibling",
+            gender: "F",
+            older: true,
+          },
+        ],
         imageUrl:
           toImage("https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_auto,q_auto:best/newscms/2021_19/1714920/wilson-cruz-nc-square-051021.jpg", "Character image"),
         promo: true,
         nickname: ["Rickie"],
+        goesByNickname: true
       },
       {
         id: AngelaChase_ID,
         firstName: "Angela",
         lastName: Chase_Name,
         actor: "Claire Danes",
+        birthday: "April 12, 1979",
         minorRelationships: [
           {
             name: "Corey Helfrick",
@@ -22827,14 +22857,43 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: BrianKrakow_ID,
         firstName: Brian_Name,
         lastName: BrianKrakow_LastName,
+        birthday: "October 15, 1978",
         actor: "Devon Gummersall",
         minorRelationships: [
-          {
-            id: AngelaChase_ID,
-            name: AngelaChase_FullName,
-            type: "Romantic",
-            romantic: "Crush"
-          }
+          // Family
+             {
+              id: generateId("Bob Krakow"),
+              name: "Bob Krakow",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: true,
+              gender: "M"
+             },
+             {
+              id: generateId("Bernice Krakow"),
+              name: "Bernice Krakow",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: true,
+              gender: "F"
+             },
+             {
+              name: "Unnamed",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Sibling",
+              older: true,
+              gender: "F"
+             },
+          // Romances
+             {
+               id: AngelaChase_ID,
+               name: AngelaChase_FullName,
+               type: "Romantic",
+               romantic: "Crush"
+             }
         ],
         imageUrl:
           toImage("https://preview.redd.it/brian-krakow-grew-up-to-be-skipper-from-satc-v0-hdjlu8sy2bxf1.jpg?width=947&format=pjpg&auto=webp&s=0e50c4ddb93bc415f5526cbdbb5ba5197209d502", "Character image"),
@@ -22844,6 +22903,7 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: RayanneGraff_ID,
         firstName: RayanneGraff_FirstName,
         lastName: RayanneGraff_LastName,
+        birthday: "November 5, 1979",
         actor: "A. J. Langer",
         imageUrl:
           toImage("https://s1.r29static.com/bin/entry/0b0/x,80/1892791/image.jpg", "Character image"),
@@ -22853,6 +22913,38 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: JordanCatalano_ID,
         firstName: JordanCatalano_FirstName,
         lastName: JordanCatalano_LastName,
+        birthday: "December 26, 1977",
+        minorRelationships: [
+          // Family
+             {
+               name: "Unnamed",
+               type: "Family",
+               typeOfFamily: "Biological",
+               family: "Parent/Child",
+               older: true,
+               gender: "M"
+             },
+             {
+               name: "Unnamed",
+               type: "Family",
+               typeOfFamily: "Biological",
+               family: "Parent/Child",
+               older: true,
+               gender: "F"
+             },
+
+          // Friends
+             {
+              name: "Tino",
+              type: "Friendship",
+              kindOfFriendship: "Normal",
+             }, 
+             {
+              name: "Shane",
+              type: "Friendship",
+              kindOfFriendship: "Normal",
+             }, 
+        ],
         actor: "Jared Leto",
         imageUrl:
           toImage("https://assets.vogue.com/photos/64f7636359e9e5bdfbb447e3/master/pass/TCDMYSO_EC015.jpg", "Character image"),
@@ -22862,6 +22954,17 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: SharonCherski_ID,
         firstName: Sharon_Name,
         lastName: SharonCherski_LastName,
+        birthday: "January 18, 1979",
+        minorRelationships: [
+          {
+            name: "Unnamed",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            older: true,
+            gender: "M"
+          }
+        ],
         actor: "Devon Odessa",
         imageUrl:
           toImage("https://media1.popsugar-assets.com/files/thumbor/iG3DIZ7Y9UuFMLyViPm9R3vhXts=/fit-in/1584x1968/filters:format_auto():upscale()/2019/10/31/898/n/44498184/a6759525d8f6dca6_TCDMYSO_EC016.jpg", "Character image"),
@@ -22871,6 +22974,15 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: DanielleChase_ID,
         firstName: DanielleChase_FirstName,
         lastName: Chase_Name,
+        birthday: "Early 1984",
+        minorRelationships: [
+          {
+            id: BrianKrakow_ID,
+            name: BrianKrakow_FullName,
+            type: "Romantic",
+            romantic: "Crush"
+          }
+        ],
         actor: "Lisa Wilhoit",
         imageUrl:
           toImage("https://www.the-sun.com/wp-content/uploads/sites/6/2024/08/GettyImages-93681747jpg-JS926841897.jpg?resize=824,1024&quality=90&strip=all", "Character image"),
@@ -22880,6 +22992,7 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: GrahamChase_ID,
         firstName: Graham_Name,
         lastName: Chase_Name,
+        birthday: "June 1, 1954",
         actor: "Tom Irwin",
         imageUrl:
           toImage("https://media1.popsugar-assets.com/files/thumbor/d0ekazMaO-_MN7gltER-aMxk37w=/fit-in/1584x1980/filters:format_auto():upscale()/2019/10/31/898/n/44498184/6e442ca3204ee25a_TCDMYSO_EC013.jpg", "Character image"),
@@ -22900,7 +23013,7 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
           toImage("https://m.media-amazon.com/images/I/61QvkI-155L._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 22,
         episodeBreakdown: [
-            {
+          {
             id: generateId(mscl_Title + " " + "Pilot"),
             seasonNumber: 1,
             episodeNumber: 1,
@@ -23240,28 +23353,6 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
             ],
            },
            {
-            id: generateId("Graham and Patty"),
-            type: "Romantic",
-            family: "Spouse",
-            romantic: "Wife/Husband",
-            characters: [
-              {
-                content: {
-                  id: PattyChase_ID,
-                  label: PattyChase_FullName,
-                  gender: "F"
-                },
-              },
-              {
-                content: {
-                  id: GrahamChase_ID,
-                  label: GrahamChase_FullName,
-                  gender: "M"
-                },              
-              },
-            ],
-           },
-           {
             id: generateId("Patty and Vivian"),
             type: "Family",
             typeOfFamily: "Adoptive",
@@ -23310,6 +23401,94 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
             ],
            },
 
+      // Friendships 
+        // Rayanne
+           {
+            id: generateId("Patty and Rayanne"),
+            type: "Friendship",
+            kindOfFriendship: "Close",
+            description: [
+              "Rayanne and Angela's mother, Patty, have an unusual connection. When Angela and Rickie call Patty for help, she rushes over, and together they save Rayanne's life. Afterward, Rayanne feels guilty about what happened and never believes Patty truly approves of her friendship with Angela.",
+              "When Patty hears rumors that Rayanne has started drinking again, she assumes Rayanne has relapsed. After Rayanne freezes during her only show with The Frozen Embryos, Rickie comes to Patty in a panic, afraid that Rayanne is missing or even dead. Patty goes to see Rayanne's mother, Amber, and finds out what really happened that night. She then offers to drive Rayanne to school, and Rayanne thanks her for saving her life the month before.",
+              "In \"Betrayal,\" after Angela cuts her off for sleeping with Jordan Catalano, Rayanne goes to Patty for advice. Patty hears her out and tells her that she doesn't hate her, but she understands why Angela might. Rayanne begs Patty not to tell Angela she stopped by, and that's essentially the last real interaction between Rayanne and the Chase family.",
+            ],
+            shortDesc: "Rayanne and Patty share a special bond that starts when Patty helps Angela and Rickie save Rayanne's life after her overdose. Rayanne feels guilty afterward and never believes Patty approves of her friendship with Angela. When rumors suggest Rayanne is drinking again and she goes missing after her Frozen Embryos performance, Patty confronts Rayanne's mother, Amber, learns the truth, and offers to drive Rayanne to school. Rayanne thanks her for saving her life. In \"Betrayal,\" after Angela cuts her off for sleeping with Jordan, Rayanne turns to Patty, who says she doesn't hate her but understands why Angela might. Rayanne asks her to keep the visit from Angela, and that's essentially the end of Rayanne's ties to the Chase family.",
+            characters: [
+              {
+                content: {
+                  id: PattyChase_ID,
+                  label: PattyChase_FullName,
+                  gender: "F",
+                },
+              },
+              {
+                content: {
+                  id: RayanneGraff_ID,
+                  label: RayanneGraff_FullName,
+                  gender: "F",
+                },
+              }
+            ],
+            started: [
+              "Other People's Mothers"
+            ]
+           }, 
+
+      // Rickie
+        // Family
+          {
+            id: generateId("Rickie and Mr. Katimski"),
+            type: "Family",
+            typeOfFamily: "Foster",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: RickieVasquez_ID,
+                  label: RickieVasquez_FullName,
+                  gender: "M",
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: MrKatimski_ID,
+                  label: MrKatimski_FullName,
+                  gender: "M",
+                },
+                older: true
+              },
+            ],
+          },
+        // Friends 
+              {
+                id: generateId("Rayanne and Rickie"),
+                type: "Friendship",
+                kindOfFriendship: "Best Friend",
+                description: [
+                  "Rayanne and Rickie were already friends before Angela joined them. Rickie is very protective of Rayanne and will do almost anything to cover for her drinking and drug use, or even take the blame for it. At one point, he lies to Angela's parents about how Rayanne has been behaving.",
+                  "The two have a short falling-out after Rayanne freezes during her one and only show with The Frozen Embryos. Rickie assumes she went off on a drinking or drug binge afterward. Even when she comes back to school perfectly fine, he refuses to talk to her. Once Rayanne explains what really happened to Angela, she and Rickie make up.",
+                  "Throughout the series, Rickie keeps trying to hold Angela and Rayanne's friendship together, though it doesn't always work. After Rayanne sleeps with Jordan Catalano in \"Betrayal\" and Angela cuts her off, Rickie stays friends with Rayanne, but he sides more with Angela and has little sympathy for what Rayanne did.",
+                ],
+                shortDesc: "Rayanne and Rickie were friends before Angela came along, and Rickie is fiercely protective of Rayanne, often covering for her substance abuse and even lying to Angela's parents for her. They briefly fall out when Rayanne freezes during her only performance with The Frozen Embryos. Rickie assumes she went on a binge afterward and stops talking to her, even though she comes back to school fine. They make up once she explains herself to Angela. Rickie tries throughout the series to keep Angela and Rayanne's friendship intact, with mixed results. After Rayanne sleeps with Jordan in \"Betrayal,\" Rickie stays her friend but sides with Angela and shows little sympathy for Rayanne.",
+                characters: [
+                 {
+                   content: {
+                     id: RickieVasquez_ID,
+                     label: RickieVasquez_FullName,
+                     gender: "M"
+                   },
+                 },
+                 {
+                   content: {
+                     id: RayanneGraff_ID,
+                     label: RayanneGraff_FullName,
+                     gender: "F"
+                   },
+                 },
+               ],
+               card: true,
+              },
       // Angela
         //  Family
           {
@@ -23426,7 +23605,7 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
                 "Even after the breakup, the two stay close, and it looks like they might manage a real friendship until \"Betrayal.\" Angela insists she's over Jordan and starts making him jealous by joining the school play and spending more time with Corey Helfrick. Jordan asks Rayanne whether Angela likes Corey more than him and admits Angela confuses him. Then, drunk, he has sex with Rayanne in his car. Brian accidentally catches it on video and tells Sharon, and the news spreads fast. When Angela learns it really happened, she cuts off both Jordan and Rayanne.", 
                 "In the series finale, \"In Dreams Begin Responsibilities,\" Jordan turns to his tutor for help winning Angela back. After his attempts to talk to her and apologize go nowhere, he gets Brian to write her a love letter. Angela reads it and forgives Jordan, and soon afterward he finally meets her mother, Patty Chase. Once Patty hears Jordan's side of what happened with Rayanne, she gives her blessing for them to date again. The finale suggests that Angela chooses Jordan over Brian, even though she knows Brian really wrote the letter and that he's in love with her too.", 
                ],
-               shortDesc: "Jordan is Angela's main love interest throughout the series, though they're officially together for just one episode. After meeting at a party in the Pilot, they go through a lot of back-and-forth. He makes failed attempts to kiss her, rumors spread that they slept together, and they secretly make out in the boiler room while he ignores her in public. Hearing Shakespeare's Sonnet 130 in class makes him realize he loves her, and he asks her to be his girlfriend. The relationship falls apart in "Pressure" because he keeps pushing her to have sex, and they break up when he tells her something's wrong with her for saying no. They stay friends until "Betrayal," when Jordan, confused by Angela's interest in Corey, drunkenly sleeps with Rayanne, and Angela ends both friendships. In the finale, Jordan wins her back with a love letter that Brian actually wrote, and Angela's mother gives the couple her blessing. The show suggests Angela picks Jordan even though she knows Brian wrote the letter and loves her too.",
+               shortDesc: "Jordan is Angela's main love interest throughout the series, though they're officially together for just one episode. After meeting at a party in the Pilot, they go through a lot of back-and-forth. He makes failed attempts to kiss her, rumors spread that they slept together, and they secretly make out in the boiler room while he ignores her in public. Hearing Shakespeare's Sonnet 130 in class makes him realize he loves her, and he asks her to be his girlfriend. The relationship falls apart in \"Pressure\" because he keeps pushing her to have sex, and they break up when he tells her something's wrong with her for saying no. They stay friends until \"Betrayal,\" when Jordan, confused by Angela's interest in Corey, drunkenly sleeps with Rayanne, and Angela ends both friendships. In the finale, Jordan wins her back with a love letter that Brian actually wrote, and Angela's mother gives the couple her blessing. The show suggests Angela picks Jordan even though she knows Brian wrote the letter and loves her too.",
                characters: [
                  {
                    content: {
@@ -23450,6 +23629,12 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
                id: generateId("Brian and Angela"),
                type: "Friendship",
                kindOfFriendship: "Normal",
+               description: [
+                "Angela and Brian have lived next door to each other since they were five. They've never been a couple, and Angela is often irritated by him, but Brian has loved her for as long as he can remember. He grabs any excuse he can find to start a conversation with her, just to have a reason to talk.",
+                "In \"Life of Brian,\" Angela goes to the World Happiness Dance with Brian. Each of them had hoped to go with someone else, but they still manage to end the night on good terms.",
+                "Brian is fiercely jealous of Jordan Catalano, Angela's main crush, and sees him as a rival. Still, he manages to get along with Jordan once they're assigned as tutoring partners in \"Resolutions.\" After Jordan sleeps with Rayanne Marie Graff, Angela's best friend, Brian agrees to help him write Angela a love letter. He pours his own feelings for Angela into it. In the series finale, \"In Dreams Begin Responsibilities,\" Brian admits to Enrique \"Rickie\" Vasquez that he wrote the letter. Rickie tells Angela, and she confronts Brian that night. Brian lies and says he didn't write it so that Angela can be happy with Jordan, but she knows the truth. Even so, she leaves Brian sitting in front of his house and goes for a drive with Jordan.",
+               ],
+               shortDesc: "Angela and Brian have been next-door neighbors since they were five. Brian has always been in love with her, even though she's often annoyed by him and they've never dated. They go to the World Happiness Dance together in \"Life of Brian,\" and although each wished they were with someone else, the night ends well. Brian is jealous of Jordan Catalano but gets along with him once they become tutoring partners. After Jordan sleeps with Rayanne, Brian helps him win Angela back by writing a love letter that's really full of his own feelings. In the finale, Rickie tells Angela that Brian wrote it. When she confronts him, Brian denies it so she can be happy with Jordan. Angela knows the truth but still drives off with Jordan, leaving Brian sitting outside his house.",
                characters: [
                  {
                    content: {
@@ -23467,7 +23652,443 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
                  },
                ],
               },
+              {
+                id: generateId("Angela and Rayanne"),
+                type: "Friendship",
+                kindOfFriendship: "Normal",
+                description: [
+                  "Angela and Rayanne meet during their sophomore year, and they become close friends almost right away. Angela's mother, Patty, is uneasy about Rayanne and doesn't approve of her at first. Angela stands by her friend anyway, even after Rayanne overdoses and gets alcohol poisoning at a house party in \"Other People's Mothers.\" Angela and Rickie save Rayanne's life by calling Angela's mother for help.",
+                  "Throughout the series, Rayanne often says she wishes she were more like Angela, and she worries about letting Angela down. She also stands up to Jordan Catalano again and again about how he treats Angela, hoping he'll treat her better. Two of their biggest confrontations happen in \"Guns and Gossip\" and \"Self-Esteem.\"",
+                  "In \"On the Wagon,\" Angela helps Rayanne get a spot in Jordan's band, The Frozen Embryos. Rayanne only lasts a few days in the band, but Angela is the one who convinces Jordan to give her a chance.",
+                  "Their friendship ends suddenly when Angela finds out that Rayanne slept with Jordan in his car. Angela eventually makes up with Jordan, but even though Rayanne keeps trying to win her back, the two girls never reconcile before the series ends.",
+                ],
+                shortDesc: "Angela and Rayanne become close friends during their sophomore year, even though Angela's mother disapproves of Rayanne at first. Angela stays loyal to her, and when Rayanne overdoses and gets alcohol poisoning at a party in \"Other People's Mothers,\" Angela and Rickie save her life by calling Angela's mom. Rayanne looks up to Angela, worries about disappointing her, and repeatedly confronts Jordan Catalano about how he treats her. In \"On the Wagon,\" Angela gets Jordan to let Rayanne join his band, The Frozen Embryos, although she only lasts a few days. The friendship falls apart when Angela finds out Rayanne slept with Jordan. Angela forgives Jordan, but despite Rayanne's many attempts to make things right, the two never reconcile before the series ends.",
+                characters: [
+                 {
+                   content: {
+                     id: RayanneGraff_ID,
+                     label: RayanneGraff_FullName,
+                     gender: "F"
+                   },
+                 },
+                 {
+                   content: {
+                     id: AngelaChase_ID,
+                     label: AngelaChase_FullName,
+                     gender: "F"
+                   },
+                 },
+               ],
+              },
+              {
+                id: generateId("Angela and Sharon"),
+                type: "Friendship",
+                kindOfFriendship: "Normal",
+                description: [
+                  "Angela and Sharon have been friends for most of their lives. They were Girl Scouts together, and their mothers, Patty and Camille, have been friends since high school.",
+                  "During sophomore year, Angela starts hanging out with Rayanne and drops Sharon. In the Pilot, Sharon confronts Angela in the girls' bathroom and asks what she did wrong. She points out how much Angela has changed, from dyeing her hair red, which Sharon hates, to suddenly quitting her yearbook elective. Sharon's jealousy keeps growing as the series goes on.",
+                  "The tension between them lasts until \"Strangers in the House,\" when Sharon's father has a sudden heart attack. Angela's parents, Graham and Patty, let Sharon stay with them while Camille is at the hospital. During that time, Angela and Sharon talk through their problems and find a way to accept their differences.",
+                  "In \"Pressure,\" Angela goes to Sharon for advice about sex and relationships. She had assumed Sharon and Kyle broke up because Sharon wanted to stay a virgin, but she learns that Sharon had been sleeping with Kyle all along. Sharon lends Angela a VHS tape about sex and shares some thoughts on bringing sex into a relationship. After their talk, Angela decides to stay a virgin, no matter how hard Jordan Catalano pushes her.",
+                  "When Angela learns the truth about Rayanne and Jordan in \"Betrayal,\" Sharon becomes one of her main sources of support.",
+                ],
+                shortDesc: "Angela and Sharon have been friends almost all their lives. They were Girl Scouts together, and their mothers have been close since high school. Things get strained during sophomore year when Angela drops Sharon for Rayanne, and Sharon confronts her in the Pilot about how much she's changed. The two reconnect in \"Strangers in the House,\" when Sharon stays with the Chases after her father's heart attack and they work through their differences. In \"Pressure,\" Angela asks Sharon for advice about sex and is surprised to learn that Sharon had been sleeping with Kyle all along. After their talk, Angela decides to stay a virgin despite Jordan's pressure. When Angela finds out about Rayanne and Jordan in \"Betrayal,\" Sharon becomes one of her biggest sources of support.",
+                characters: [
+                 {
+                   content: {
+                     id: SharonCherski_ID,
+                     label: SharonCherski_ID,
+                     gender: "F"
+                   },
+                 },
+                 {
+                   content: {
+                     id: AngelaChase_ID,
+                     label: AngelaChase_FullName,
+                     gender: "F"
+                   },
+                 },
+               ],
+              },
+              {
+                id: generateId("Angela and Rickie"),
+                type: "Friendship",
+                kindOfFriendship: "Normal",
+                description: [
+                  "Angela and Rickie became friends at about the same time she started spending time with Rayanne. The two of them always seem to see the world the same way and understand what it means to be a loyal friend, and over time Angela grows closer to Rickie than to Rayanne. When Rayanne overdoses at a house party in \"Other People's Mothers,\" Rickie and Angela team up and call Angela's mom, Patty, for help. At the hospital, Rickie bonds with Patty, and she comes to accept him as Angela's friend.",
+                  "In \"So-Called Angels,\" Rickie ends up homeless after his aunt and uncle beat him and kick him out. Angela puts her own safety on the line searching for him to make sure he's okay, and her family takes him in for a while.",
+                  "Rickie isn't great at keeping secrets, but he's usually honest with Angela, even when the truth hurts. In \"Betrayal,\" he confirms that the rumors about Jordan and Rayanne are true, and he sticks by Angela and defends her to Rayanne. At the end of \"In Dreams Begin Responsibilities,\" Rickie tells Angela that Brian was the one who really wrote the love letter Jordan gave her. The news catches her off guard, but she pretends to Rickie that she'd already figured it out.",
+                ],
+                shortDesc: "Angela and Rickie become friends around the same time she meets Rayanne. They share a similar outlook and a strong sense of loyalty, and in time Angela grows closer to Rickie than to Rayanne. When Rayanne overdoses in \"Other People's Mothers,\" Rickie and Angela call Patty for help, and Rickie wins Patty's acceptance at the hospital. In \"So-Called Angels,\" his aunt and uncle beat him and throw him out, and Angela risks her own safety to find him before her family takes him in for a while. Rickie can't always keep a secret, but he's honest with Angela. He confirms the rumors about Jordan and Rayanne in \"Betrayal\" and takes Angela's side. In the finale, he tells her that Brian really wrote Jordan's love letter, and although she's surprised, she acts as if she already knew.",
+                characters: [
+                 {
+                   content: {
+                     id: RickieVasquez_ID,
+                     label: RickieVasquez_FullName,
+                     gender: "M"
+                   },
+                 },
+                 {
+                   content: {
+                     id: AngelaChase_ID,
+                     label: AngelaChase_FullName,
+                     gender: "F"
+                   },
+                 },
+               ],
+              },
+
+          // Rayanne
+              {
+                id: generateId("Rayanne and Amber"),
+                type: "Family",
+                typeOfFamily: "Biological",
+                family: "Parent/Child",
+                description: [
+                  "Rayanne and Amber live together in an apartment. Their relationship feels more like that of roommates than mother and daughter, and it's chaotic enough to boil over from time to time. Amber is free-spirited, outspoken and relaxed about rules, and her loose approach to discipline has made it easier for Rayanne to drink. She's the opposite of Patty Chase as a parent. Amber avoids hard conversations with her daughter, especially about Rayanne's absent father, and she brushes the subject aside when Rayanne asks whether she should keep the birthday money he sent.",
+                  "That dynamic comes to a head in \"Other People's Mothers.\" Amber agrees at first to let Rayanne throw a party, but when she gets home she's angry and scolds Rayanne for being drunk. She doesn't realize Rayanne has actually overdosed, and she leaves her with Angela and Rickie. Once she arrives at the hospital, though, her worry is obvious, and she stays at Rayanne's bedside. For all her flaws, Amber clearly loves her daughter. As Angela's tarot reading at the end of the episode suggests, she's both a good and a harmful influence on Rayanne.",
+                ],
+                shortDesc: "Amber and Rayanne share an apartment and have a chaotic relationship that feels more like roommates than mother and daughter. Amber is free-spirited and lenient, the opposite of Patty Chase as a parent, and her loose discipline has made it easier for Rayanne to drink. She also avoids hard conversations, like the ones about Rayanne's absent father. In \"Other People's Mothers,\" she agrees to let Rayanne throw a party, then scolds her for being drunk without realizing she has overdosed. At the hospital, though, Amber shows how much she cares and stays at Rayanne's bedside. That leaves her as both a loving and a harmful influence on her daughter.",
+                characters: [
+                  {
+                    content: {
+                      id: RayanneGraff_ID,
+                      label: RayanneGraff_FullName,
+                      gender: "F",
+                    },
+                    older: false
+                  },
+                  {
+                    content: {
+                      id: AmberVallone_ID,
+                      label: AmberVallone_FullName,
+                      gender: "F",
+                    },
+                    older: true
+                  },
+                ],                
+              },
+          
+          // Romances
+             {
+              id: generateId("Rayanne and Jordan"),
+              type: "Romantic",
+              romantic: "Hook-Up",
+              kindOfFriendship: "Normal",
+              characters: [
+                {
+                  content: {
+                    id: RayanneGraff_ID,
+                    label: RayanneGraff_FullName,
+                    gender: "F"
+                  },
+                },
+                {
+                  content: {
+                    id: JordanCatalano_ID,
+                    label: JordanCatalano_FullName,
+                    gender: "M"
+                  },
+                },
+              ],
+             },
+            
+        // Jordan 
+          // Frienships
+            {
+              id: generateId("Jordan and Rickie"),
+              type: "Friendship",
+              kindOfFriendship: "Normal",
+              characters: [
+                {
+                  content: {
+                    id: JordanCatalano_ID,
+                    label: JordanCatalano_FullName,
+                    gender: "M"
+                  },
+                },
+                {
+                  content: {
+                    id: RickieVasquez_ID,
+                    label: RickieVasquez_FullName,
+                    gender: "M"
+                  },
+                },
+              ]
+            },
+            {
+              id: generateId("Brian and Rickie"),
+              type: "Friendship",
+              kindOfFriendship: "Normal",
+              characters: [
+                {
+                  content: {
+                    id: JordanCatalano_ID,
+                    label: JordanCatalano_FullName,
+                    gender: "M"
+                  },
+                },
+                {
+                  content: {
+                    id: BrianKrakow_ID,
+                    label: BrianKrakow_FullName,
+                    gender: "M"
+                  },
+                },
+              ]
+            },
+          
+        // Sharon
+          //  Family
+             {
+              id: generateId("Sharon and Camille"),
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              characters: [
+                {
+                  content: {
+                    id: SharonCherski_ID,
+                    label: SharonCherski_FullName,
+                    gender: "F"
+                  },
+                  older: false
+                },
+                {
+                  content: {
+                    id: CamilleCherski_ID,
+                    label: CamilleCherski_FullName,
+                    gender: "F"
+                  },
+                  older: true
+                },
+              ],
+             },
+
+          // Frienships 
+             {
+              id: generateId("Sharon and Rayanne"),
+              type: "Friendship",
+              kindOfFriendship: "Normal",
+              characters: [
+                {
+                  content: {
+                    id: SharonCherski_ID,
+                    label: SharonCherski_FullName,
+                    gender: "F",
+                  },
+                },
+                {
+                  content: {
+                    id: RayanneGraff_ID,
+                    label: RayanneGraff_FullName,
+                    gender: "F",
+                  },
+                },
+              ]
+             },
+
+          // Romances
+            {
+              id: generateId("Sharon and Kyle"),
+              type: "Romantic",
+              romantic: "Ex-Boyfriend/Ex-Girlfriend",
+              characters: [
+                {
+                  content: {
+                    id: SharonCherski_ID,
+                    label: SharonCherski_FullName,
+                    gender: "F",
+                  },
+                },
+                {
+                  content: {
+                    id: KyleVinnovich_ID,
+                    label: KyleVinnovich_FullName,
+                    gender: "M",
+                  },
+                },
+              ]
+             },
+        
+        // Danielle
+          // Family
+             {
+              id: generateId("Danielle and Graham"),
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              characters: [
+                {
+                  content: {
+                    id: DanielleChase_ID,
+                    label: DanielleChase_FullName,
+                    gender: "F"
+                  },
+                  older: false
+                },
+                {
+                  content: {
+                    id: GrahamChase_ID,
+                    label: GrahamChase_FullName,
+                    gender: "M"
+                  },
+                  older: true
+                },
+              ],
+             },
+             {
+               id: generateId("Vivian and Danielle"),
+               type: "Family",
+               typeOfFamily: "Adoptive",
+               family: "Grandparent/Grandchild",
+               ifExtended: "Maternal",
+               characters: [
+                 {
+                   content: {
+                     id: VivianWood_ID,
+                     label: VivianWood_FullName,
+                     gender: "F"
+                   },
+                   older: true,
+                 },
+                 {
+                   content: {
+                     id: DanielleChase_ID,
+                     label: DanielleChase_FullName,
+                     gender: "F"
+                   },
+                   older: false,
+                 },
+               ],
+           },
+           {
+            id: generateId("Chuck and Danielle"),
+            type: "Family",
+            typeOfFamily: "Adoptive",
+            family: "Grandparent/Grandchild",
+            ifExtended: "Maternal",
+            characters: [
+              {
+                content: {
+                  id: ChuckWood_ID,
+                  label: ChuckWood_FullName,
+                  gender: "M"
+                },
+                older: true,
+              },
+              {
+                content: {
+                  id: DanielleChase_ID,
+                  label: DanielleChase_FullName,
+                  gender: "F"
+                },
+                older: false,
+              },
+            ],
+           },
            
+      // Graham
+        // Family
+            {
+               id: generateId("Neil and Graham"),
+               type: "Family",
+               typeOfFamily: "Biological",
+               family: "Sibling",
+               characters: [
+                 {
+                   content: {
+                     id: NeilChase_ID,
+                     label: NeilChase_FullName,
+                     gender: "M"
+                   },
+                   older: false,
+                 },
+                 {
+                   content: {
+                     id: GrahamChase_ID,
+                     label: GrahamChase_FullName,
+                     gender: "M"
+                   },
+                   older: true,
+                 },
+               ],
+           },
+             {
+               id: generateId("Vivian and Graham"),
+               type: "Family",
+               typeOfFamily: "In-Law",
+               family: "Parent/Child",
+               characters: [
+                 {
+                   content: {
+                     id: VivianWood_ID,
+                     label: VivianWood_FullName,
+                     gender: "F"
+                   },
+                   older: true,
+                 },
+                 {
+                   content: {
+                     id: GrahamChase_ID,
+                     label: GrahamChase_FullName,
+                     gender: "M"
+                   },
+                   older: false,
+                 },
+               ],
+           },
+           {
+            id: generateId("Chuck and Graham"),
+            type: "Family",
+            typeOfFamily: "In-Law",
+            family: "Parent/Child",
+            ifExtended: "Maternal",
+            characters: [
+              {
+                content: {
+                  id: ChuckWood_ID,
+                  label: ChuckWood_FullName,
+                  gender: "M"
+                },
+                older: true,
+              },
+              {
+                content: {
+                  id: GrahamChase_ID,
+                  label: GrahamChase_FullName,
+                  gender: "M"
+                },
+                older: false,
+              },
+            ],
+           },
+
+        // Vivian 
+           {
+            id: generateId("Chuck and Vivian"),
+            type: "Romantic",
+            family: "Spouse",
+            started: [
+             "Before November 1948" 
+            ],
+            weddingDate: "November 5, 1948",
+            characters: [
+              {
+                content: {
+                  id: ChuckWood_ID,
+                  label: ChuckWood_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: VivianWood_ID,
+                  label: VivianWood_FullName,
+                  gender: "F"
+                },
+              },
+            ],
+           },
     ],
     recurring: [
       {
@@ -23480,7 +24101,8 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: generateId("Kyle Vinnovich"),
         actor: "Johnny Green",
         firstName: "Kyle",
-        lastName: "Vinnovich"
+        lastName: "Vinnovich",
+        birthday: "January 25, 1979",
       },
       {
         id: generateId("Hallie Lowenthal"),
@@ -23489,16 +24111,18 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         lastName: "Lowenthal"
       },
       {
-        id: generateId("Mr. Katimski"),
+        id: generateId("Richard Katimski"),
         actor: "Jeff Perry",
-        firstName: "Mr.",
-        lastName: "Katimski"
+        firstName: "Richard",
+        lastName: "Katimski",
+        label: "Mr. Katimski"
       },
       {
         id: generateId("Amber Vallone"),
-        actor: "Patti D'Arbanville",
         firstName: "Amber",
-        lastName: "Vallone"
+        lastName: "Vallone",
+        birthday: "May 25, 1954",
+        actor: "Patti D'Arbanville",
       },
       {
         id: generateId("Neil Chase"),
@@ -23510,7 +24134,8 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
         id: generateId("Delia Fisher"),
         actor: "Senta Moses",
         firstName: "Delia",
-        lastName: "Fisher"
+        lastName: "Fisher",
+        birthday: "August 8, 1979",
       },
       {
         id: generateId("Ms. Krzyzanowski"),
@@ -23520,15 +24145,19 @@ tags: ["Teen drama", "Drama", "Coming-of-age"],
       },
       {
         id: generateId("Vivian Wood"),
-        actor: "Barbara Bain",
         firstName: "Vivian",
         lastName: Wood_Name,
+        gender: "F",
+        birthday: "September 13, 1931",
+        actor: "Barbara Bain",
       },
       {
         id: generateId("Chuck Wood"),
-        actor: "Paul Dooley",
         firstName: "Chuck",
-        lastName: Wood_Name
+        lastName: Wood_Name,
+        gender: "M",
+        birthday: "Februry 22, 1928",
+        actor: "Paul Dooley",
       }
     ],
     narrator: ["Claire Danes"],

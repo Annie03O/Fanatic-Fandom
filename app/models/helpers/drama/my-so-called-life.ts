@@ -74,8 +74,8 @@ export var mscl_ID = generateId(mscl_Title);
         export var HallieLowenthal_FullName = generateLabel(HallieLowenthal_FirstName, HallieLowenthal_LastName);
         export var HallieLowenthal_ID = generateId(HallieLowenthal_FullName!);
 
-    // Mr.
-        export var MrKatimski_FirstName = "Mr.";
+    // Mr. Katimski
+        export var MrKatimski_FirstName = "Richard";
         export var MrKatimski_LastName = "Katimski";
         export var MrKatimski_FullName = generateLabel(MrKatimski_FirstName, MrKatimski_LastName);
         export var MrKatimski_ID = generateId(MrKatimski_FullName!);
@@ -105,9 +105,11 @@ export var mscl_ID = generateId(mscl_Title);
         export var MsKrzyzanowski_ID = generateId(MsKrzyzanowski_FullName!);
 
     // Vivian 
-       export var VivianWood_FullName = generateLabel("Vivian", Wood_Name),
+       export var VivianWood_FullName = generateLabel("Vivian", Wood_Name);
        export var VivianWood_ID = generateId(VivianWood_FullName!); 
 
     // Chuck 
-       export var ChuckWood_FullName = generateLabel(Chuck_Name, Wood_Name),
+       export var ChuckWood_FullName = generateLabel(Chuck_Name, Wood_Name);
        export var ChuckWood_ID = generateId(ChuckWood_FullName!); 
+    
+// Episodes

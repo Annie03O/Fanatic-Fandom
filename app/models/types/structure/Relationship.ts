@@ -17,7 +17,7 @@ export type Relationship = {
     dead?: boolean;
     twin?: boolean;
     half?: "Maternal" | "Paternal"; 
-    typeOfFamily?: "Biological" | "Adoptive" | "Step" | "In-Law" | "God" | "Half";
+    typeOfFamily?: "Biological" | "Adoptive" | "Foster" | "Step" | "In-Law" | "God" | "Half";
     adopted?: boolean;
     extended?: boolean;
     ifExtended?: "Maternal" | "Paternal",
@@ -29,5 +29,6 @@ export type Relationship = {
     shortDesc?: string;
     imgUrl?: Image;
     card?: boolean; 
-    gender?: "F" | "M" | "Non-Binary"
+    gender?: "F" | "M" | "Non-Binary",
+    weddingDate?: string
 }

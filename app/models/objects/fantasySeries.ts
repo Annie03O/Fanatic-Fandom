@@ -1,6 +1,7 @@
 import { got_ID, got_Title, gotS1_ID, gotS1Ep3_ID } from "../helpers/fantasy/got";
 import { Show } from "../types/structure/Show";
 import { pilotLabel } from "./dramaSeries";
+import { Chase_Name } from "../helpers/commonPeople";
 
 
 export const fantasySeries: Show[] = [
