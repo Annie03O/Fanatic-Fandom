@@ -106,11 +106,12 @@ import {
   TreyAtwood_ID
 } from "../helpers/drama/oc";
 import { generateId } from "@/app/functions/generateID";
-import { Alex_Name, Anna_Name, Brian_Name, Chase_Name, DanielAttias_Name, Graham_Name, JoshSchwartz_Name, Julie_Name, Luke_Name, REMArtist, Seth_Name, Sharon_Name, Taylor_Name, Wood_Name } from "../helpers/commonPeople";
+import { Alex_Name, Anna_Name, Brian_Name, Chase_Name, Cindy_Name, Cook_Name, DanielAttias_Name, Eli_Name, Graham_Name, Jackie_Name, JoshSchwartz_Name, Julie_Name, Keith_Name, Lee_Name, Logan_Name, Luke_Name, Parker_Name, REMArtist, Seth_Name, Sharon_Name, Taylor_Name, Veronica_Name, Wood_Name } from "../helpers/commonPeople";
 import { generatePrime } from "crypto";
 import { generateLabel } from "@/app/functions/generateLabel";
 import { AmberVallone_FullName, AmberVallone_ID, AngelaChase_FullName, AngelaChase_ID, BrianKrakow_FullName, BrianKrakow_ID, BrianKrakow_LastName, CamilleCherski_FullName, CamilleCherski_ID, ChuckWood_FullName, ChuckWood_ID, DanielleChase_FirstName, DanielleChase_FullName, DanielleChase_ID, GrahamChase_FullName, GrahamChase_ID, JordanCatalano_FirstName, JordanCatalano_FullName, JordanCatalano_ID, JordanCatalano_LastName, KyleVinnovich_FullName, KyleVinnovich_ID, MrKatimski_FullName, MrKatimski_ID, mscl_Title, NeilChase_FullName, NeilChase_ID, PattyChase_FullName, PattyChase_ID, RayanneGraff_FirstName, RayanneGraff_FullName, RayanneGraff_ID, RayanneGraff_LastName, RickieVasquez_FullName, RickieVasquez_ID, SharonCherski_FullName, SharonCherski_ID, SharonCherski_LastName, VivianWood_FullName, VivianWood_ID } from "../helpers/drama/my-so-called-life";
 import { bhReboot_Title } from "../helpers/drama/90210/bh-reboot";
+import { BeaverCasablancas_ID, Casablancas_Name, DickCasablancas_FirstName, DickCasablancas_ID, DonLamb_FirstName, DonLamb_ID, DonLamb_LastName, EliNavarro_ID, EliNavarro_LastName, GiaGoodman_FirstName, GiaGoodman_ID, GiaGoodman_LastName, JackieCook_ID, KeithMars_ID, LoganEcholls_ID, LoganEcholls_LastName, MacMackenzie_ID, MacMackenzie_LastName, ParkerLee_ID, Piz_FirstName, Piz_ID, Piz_LastName } from "../helpers/drama/veronicamars";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -7528,8 +7529,16 @@ tags: ["Teen drama", "Drama"],
         id: "gabrielle-carteris-bh-90210",
         firstName: "Gabrielle",
         lastName: "Carteris",
+        personality: "Gabrielle is kind of like the 'mother figure' of the group who keeps everyone in line.",
         imageUrl: toImage("https://media24.fireside.fm/file/fireside-images-2024/podcasts/images/9/94b8fa24-8ca2-421f-80d6-42b006baf22d/guests/b/b7efcb45-00c0-4b49-aa3d-eee778e348fd/avatar_small.jpg?v=0", "Character image"),
         posterUrl: toImage("https://static.wikia.nocookie.net/90210/images/6/60/1gc.jpg/revision/latest?cb=20200718160454", "Poster image"),
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+            ],
+          },
+        ],
         actor: "Gabrielle Carteris",
         gender: "F",
         promo: true,
@@ -7721,139 +7730,139 @@ tags: ["Teen drama", "Drama"],
           }
         ],
       
-    // seasons: [
-    //   {
-    //     id: generateId(bhReboot_Title + " Season 1"),
-    //     seasonNumber: 1,
-    //     episodeCount: 6,
-    //     episodeBreakdown: [
-    //       {
-    //         id: "bh-90210-the-reunion",
-    //         seasonNumber: 1,
-    //         episodeNumber: 1,	
-    //         episodeTitle: "The Reunion",	
-    //         imageUrl: {
-    //           src: "https://soaps.sheknows.com/wp-content/uploads/2019/08/bh90210-cast-meeting-sh.jpg?resize=681%2C397", 
-    //           alt: "Character image",
-    //           pageId: [
-    //             generateId(bhReboot_Title + " Season 1")
-    //           ]
-    //         },
-    //         director: "Elizabeth Allen Rosenbaum",	
-    //         writtenBy: [
-    //           "Teleplay by : Mike Chessler & Chris Alberghini and Paul Sciarrotta",
-    //           "Story by : Tori Spelling & Jennie Garth & Mike Chessler & Chris Alberghini",
-    //         ],	
-    //         releaseDate: "August 7, 2019",	
-    //         usViewers: 3.86,
-    //         plot: "Having gone their separate ways since the series `Beverly Hills, 90210' ended 19 years ago, the cast members reunite at a 30th anniversary fan convention in Las Vegas, causing old flames, feuds and feelings to reignite."
-    //       },
-    //       {
-    //         id: "bh-90210-the-pitch",
-    //         seasonNumber: 1,
-    //         episodeNumber: 2,
-    //         imageUrl: {
-    //           src: "https://m.media-amazon.com/images/M/MV5BNDUzYzhlMjMtOTg4Ny00MjI0LTg1OTctZjgxZjYwYTBmYzYwXkEyXkFqcGc@._V1_.jpg", 
-    //           alt: "Character image",
-    //           pageId: [
-    //             generateId(bhReboot_Title + " Season 1")
-    //           ]
-    //         },
-    //         episodeTitle: "The Pitch",	
-    //         director: "Howard Deutch",
-    //         writtenBy:"Katie Wech",
-    //         releaseDate: "August 14, 2019",	
-    //         usViewers: 2.52,
-    //         plot: "When FOX greenlights a reboot, Tori and Jennie confront each of their former castmates and are met with more resistance than they had anticipated; the gang deals with the repercussions of their actions in Las Vegas."
-    //       },  
-    //       {
-    //         id: "bh-90210-the-photo-shoot",
-    //         seasonNumber: 1,
-    //         episodeNumber: 3,	
-    //         imageUrl: {
-    //           src: "https://m.media-amazon.com/images/M/MV5BMzYzMDIwNGMtMTJmNC00ZGMxLTk4OTQtMTE5MjY5MGZkYTcxXkEyXkFqcGc@._V1_.jpg", 
-    //           alt: "Character image",
-    //           pageId: [
-    //             generateId(bhReboot_Title + " Season 1")
-    //           ]
-    //         },
-    //         episodeTitle: "The Photo Shoot",
-    //         director:	"Jason Priestley",	
-    //         writtenBy: [
-    //           "Teleplay by : Jason Coffey & Merigan Mulhern and Mike Chessler & Chris Alberghini",
-    //           "Story by : Jason Coffey & Merigan Mulhern"
-    //         ],	
-    //         releaseDate: "August 21, 2019",	
-    //         usViewers: 2.19,
-    //         plot: "Tori starts to feel the pressure of balancing the requirements of the cast; Jason and Ian both struggle with their marriage issues; Jennie meets her new bodyguard; Brian hires a new assistant; Gabby asks Christine for advice.",
-    //       },
-    //       {
-    //         id: "bh-90210-the-table-read",
-    //         seasonNumber: 1,
-    //         episodeNumber: 4,
-    //         imageUrl: {
-    //           src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuI6foR7mMWjOeDOvK01VH0SaCiPLgPO2m8ITIGSe-Yo2pVdCH2vJ2Dsjl&s=10",
-    //           alt: "Character image",
-    //           pageId: [
-    //             generateId(bhReboot_Title + " Season 1")
-    //           ]
-    //         },
-    //         episodeTitle:	"The Table Read",
-    //         director:	"Melanie Mayron",
-    //         writtenBy:	[
-    //           "Teleplay by : Mike Chessler & Chris Alberghini",
-    //           "Story by : Michelle Furtney-Goodman & Conner Good",
-    //         ],	
-    //         releaseDate: "August 28, 2019",	
-    //         usViewers: 1.94,
-    //         plot: "When the table read serves up major disappointment, the cast band together to try and rewrite the script, but can't come to an agreement on storylines. Meanwhile, Shannen questions her decision to join the reboot.",
-    //       },  
-    //       {  
-    //         id: "bh-90210-picture's-up",
-    //         seasonNumber: 1,
-    //         episodeNumber: 5,
-    //         episodeTitle:	"Picture's Up",
-    //         imageUrl: {
-    //           src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFdPI98_7IqH2Gce1GVPinOE2381jOqTxiMPlJs4fGk9dnTEhZtGYk6nQ&s=10", 
-    //           alt: "Character image",
-    //           pageId: [
-    //             generateId(bhReboot_Title + " Season 1")
-    //           ]
-    //         },
-    //         director:	"Kabir Akhtar",
-    //         writtenBy:	[
-    //           "Teleplay by : Mike Chessler & Chris Alberghini",
-    //           "Story by : Mike Deas & Ben O'Hara",
-    //         ],
-    //         releaseDate:	"September 4, 2019",
-    //         usViewers: 1.89,
-    //         plot: "The first day of filming is halted due to a threat, and the cast sets their eyes on a former co-star who may be holding a vendetta against them. Jason's insensitivity while directing causes frustration, and Tori stresses over an upcoming sex scene.",
-    //       },  
-    //       {  
-    //         id: "bh-90210-the-long-wait",
-    //         seasonNumber: 1,
-    //         episodeNumber: 6,	
-    //         imageUrl: {
-    //           src: "https://m.media-amazon.com/images/M/MV5BZDFlZDg1NGUtMzJhMC00NGJiLWJiMjctMTdjOGQ4NWUxYTc2XkEyXkFqcGc@._V1_.jpg", 
-    //           alt: "Character image",
-    //           pageId: [
-    //             generateId(bhReboot_Title + " Season 1")
-    //           ]
-    //         },
-    //         episodeTitle: "The Long Wait",
-    //         director:	"Gina Lamar",	
-    //         writtenBy: [
-    //           "Teleplay by : Aaron Fullerton and Mike Chessler & Chris Alberghini",
-    //           "Story by : Paul Sciarrotta",
-    //         ],
-    //         releaseDate:	"September 11, 2019",
-    //         usViewers: 1.90,
-    //         plot: "As the cast members celebrate the wrap of the pilot, they await news from the network. Ian realises his relationship with Anna might be a little too casual, and Jennie thinks Wyatt might be in too deep. Later, Tori gets frustrated with Nate.",
-    //       }
-    //     ],
-      
-    //   },
-    // ],
+     seasons: [
+       {
+         id: generateId(bhReboot_Title + " Season 1"),
+         seasonNumber: 1,
+         episodeCount: 6,
+         episodeBreakdown: [
+           {
+             id: "bh-90210-the-reunion",
+             seasonNumber: 1,
+             episodeNumber: 1,	
+             episodeTitle: "The Reunion",	
+             imageUrl: {
+               src: "https://soaps.sheknows.com/wp-content/uploads/2019/08/bh90210-cast-meeting-sh.jpg?resize=681%2C397", 
+               alt: "Character image",
+               pageId: [
+                 generateId(bhReboot_Title + " Season 1")
+               ]
+             },
+             director: "Elizabeth Allen Rosenbaum",	
+             writtenBy: [
+               "Teleplay by : Mike Chessler & Chris Alberghini and Paul Sciarrotta",
+               "Story by : Tori Spelling & Jennie Garth & Mike Chessler & Chris Alberghini",
+             ],	
+             releaseDate: "August 7, 2019",	
+             usViewers: 3.86,
+             plot: "Having gone their separate ways since the series `Beverly Hills, 90210' ended 19 years ago, the cast members reunite at a 30th anniversary fan convention in Las Vegas, causing old flames, feuds and feelings to reignite."
+           },
+           {
+             id: "bh-90210-the-pitch",
+             seasonNumber: 1,
+             episodeNumber: 2,
+             imageUrl: {
+               src: "https://m.media-amazon.com/images/M/MV5BNDUzYzhlMjMtOTg4Ny00MjI0LTg1OTctZjgxZjYwYTBmYzYwXkEyXkFqcGc@._V1_.jpg", 
+               alt: "Character image",
+               pageId: [
+                 generateId(bhReboot_Title + " Season 1")
+               ]
+             },
+             episodeTitle: "The Pitch",	
+             director: "Howard Deutch",
+             writtenBy:"Katie Wech",
+             releaseDate: "August 14, 2019",	
+             usViewers: 2.52,
+             plot: "When FOX greenlights a reboot, Tori and Jennie confront each of their former castmates and are met with more resistance than they had anticipated; the gang deals with the repercussions of their actions in Las Vegas."
+           },  
+           {
+             id: "bh-90210-the-photo-shoot",
+             seasonNumber: 1,
+             episodeNumber: 3,	
+             imageUrl: {
+               src: "https://m.media-amazon.com/images/M/MV5BMzYzMDIwNGMtMTJmNC00ZGMxLTk4OTQtMTE5MjY5MGZkYTcxXkEyXkFqcGc@._V1_.jpg", 
+               alt: "Character image",
+               pageId: [
+                 generateId(bhReboot_Title + " Season 1")
+               ]
+             },
+             episodeTitle: "The Photo Shoot",
+             director:	"Jason Priestley",	
+             writtenBy: [
+               "Teleplay by : Jason Coffey & Merigan Mulhern and Mike Chessler & Chris Alberghini",
+               "Story by : Jason Coffey & Merigan Mulhern"
+             ],	
+             releaseDate: "August 21, 2019",	
+             usViewers: 2.19,
+             plot: "Tori starts to feel the pressure of balancing the requirements of the cast; Jason and Ian both struggle with their marriage issues; Jennie meets her new bodyguard; Brian hires a new assistant; Gabby asks Christine for advice.",
+           },
+           {
+             id: "bh-90210-the-table-read",
+             seasonNumber: 1,
+             episodeNumber: 4,
+             imageUrl: {
+               src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuI6foR7mMWjOeDOvK01VH0SaCiPLgPO2m8ITIGSe-Yo2pVdCH2vJ2Dsjl&s=10",
+               alt: "Character image",
+               pageId: [
+                 generateId(bhReboot_Title + " Season 1")
+               ]
+             },
+             episodeTitle:	"The Table Read",
+             director:	"Melanie Mayron",
+             writtenBy:	[
+               "Teleplay by : Mike Chessler & Chris Alberghini",
+               "Story by : Michelle Furtney-Goodman & Conner Good",
+             ],	
+             releaseDate: "August 28, 2019",	
+             usViewers: 1.94,
+             plot: "When the table read serves up major disappointment, the cast band together to try and rewrite the script, but can't come to an agreement on storylines. Meanwhile, Shannen questions her decision to join the reboot.",
+           },  
+           {  
+             id: "bh-90210-picture's-up",
+             seasonNumber: 1,
+             episodeNumber: 5,
+             episodeTitle:	"Picture's Up",
+             imageUrl: {
+               src: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFdPI98_7IqH2Gce1GVPinOE2381jOqTxiMPlJs4fGk9dnTEhZtGYk6nQ&s=10", 
+               alt: "Character image",
+               pageId: [
+                 generateId(bhReboot_Title + " Season 1")
+               ]
+             },
+             director:	"Kabir Akhtar",
+             writtenBy:	[
+               "Teleplay by : Mike Chessler & Chris Alberghini",
+               "Story by : Mike Deas & Ben O'Hara",
+             ],
+             releaseDate:	"September 4, 2019",
+             usViewers: 1.89,
+             plot: "The first day of filming is halted due to a threat, and the cast sets their eyes on a former co-star who may be holding a vendetta against them. Jason's insensitivity while directing causes frustration, and Tori stresses over an upcoming sex scene.",
+           },  
+           {  
+             id: "bh-90210-the-long-wait",
+             seasonNumber: 1,
+             episodeNumber: 6,	
+             imageUrl: {
+               src: "https://m.media-amazon.com/images/M/MV5BZDFlZDg1NGUtMzJhMC00NGJiLWJiMjctMTdjOGQ4NWUxYTc2XkEyXkFqcGc@._V1_.jpg", 
+               alt: "Character image",
+               pageId: [
+                 generateId(bhReboot_Title + " Season 1")
+               ]
+             },
+             episodeTitle: "The Long Wait",
+             director:	"Gina Lamar",	
+             writtenBy: [
+               "Teleplay by : Aaron Fullerton and Mike Chessler & Chris Alberghini",
+               "Story by : Paul Sciarrotta",
+             ],
+             releaseDate:	"September 11, 2019",
+             usViewers: 1.90,
+             plot: "As the cast members celebrate the wrap of the pilot, they await news from the network. Ian realises his relationship with Anna might be a little too casual, and Jennie thinks Wyatt might be in too deep. Later, Tori gets frustrated with Nate.",
+           }
+         ],
+    
+       },
+     ],
     plot: "The series focuses on the original cast members of Beverly Hills, 90210—Jason Priestley, Jennie Garth, Ian Ziering, Gabrielle Carteris, Brian Austin Green, Tori Spelling, and Shannen Doherty—playing heightened, fictionalized versions of themselves. Having parted ways 19 years after the original series ended, they reunite to get a reboot up and running, and must reconcile their new lives with the complications of their histories together.",
     genre: "drama",
 tags: [
@@ -7876,7 +7885,7 @@ tags: [
         songs: [
           {
             episodeTitle: "The Reunion",
-            song: [  
+            song: [
               {
                 title: "Sweet Spot",
                 artist: "Kim Petras",
@@ -8944,7 +8953,7 @@ tags: [
               gender: "F"
             },
             {
-              name: "Cindy",
+              name: Cindy_Name,
               type: "Family",
               typeOfFamily: "Biological",
               family: "Sibling",
@@ -10302,7 +10311,7 @@ tags: [
       },
       {
         id: generateId("Veronica Townsend"),
-        firstName: "Veronica",
+        firstName: Veronica_Name,
         lastName: "Townsend",
         actor: "Paula Trickey",
         gender: "M",
@@ -10563,7 +10572,7 @@ tags: [
       {
         id: generateId("Che Coo"),
         firstName: "Winchester",
-        lastName: "Cook",
+        lastName: Cook_Name,
         nickname: [
           "Ché"
         ],
@@ -11629,7 +11638,7 @@ tags: [
                       {
                         content: {
                           id: "cindy-oc",
-                          label: "Cindy",
+                          label: Cindy_Name,
                           gender: "F",
                         }, 
                         older: true
@@ -18432,7 +18441,7 @@ tags: ["Teen drama", "Mystery", "Crime"],
       },
       {
         id: "veronica-lodge",
-        firstName: "Veronica",
+        firstName: Veronica_Name,
         lastName: "Lodge",
         actor: "Camila Mendes",
         imageUrl:
@@ -19734,11 +19743,11 @@ tags: ["Teen drama", "Drama"],
       {
         id: "james-cook",
         firstName: "James",
-        lastName: "Cook",
+        lastName: Cook_Name,
         actor: "Jack O'Connell",
         imageUrl:
           toImage("https://i.pinimg.com/736x/f9/fe/dd/f9fedd3b105023f86717e550ad6c47b7.jpg", "Character image"),
-        nickname: ["Cook"],
+        nickname: [Cook_Name],
         promo: true,
         generation: 2,
         goesByNickname: true,
@@ -20604,7 +20613,7 @@ tags: ["Teen drama", "Drama"],
       },
       {
         id: "eli-goldsworthy",
-        firstName: "Eli",
+        firstName: Eli_Name,
         lastName: "Goldsworthy",
         actor: "Munro Chambers",
         imageUrl: toImage("https://i.pinimg.com/736x/01/d7/62/01d7624a0b432084678338c0ab5e5935.jpg", "Character image"),
@@ -22797,7 +22806,7 @@ tags: ["Drama", "Sports", "Teen drama"],
           {
             seasonNumber: 1,
             summary: [
-              
+
             ]
           }
         ],
@@ -24572,11 +24581,11 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
     ],
   },
   {
-    id: "veronica-March ",
-    title: "Veronica March ",
+    id: "veronica-mars",
+    title: "Veronica Mars",
     plot: "A sharp, resilient teen works as a private investigator in a wealthy coastal town, juggling school with cases that uncover corruption, secrets, and the truth behind her own past.",
     genre: "drama",
-tags: ["Mystery", "Crime", "Teen drama", "Drama"],
+    tags: ["Mystery", "Crime", "Teen drama", "Drama"],
     firstAirDate: "September 22, 2004",
     lastAirDate: "July 19, 2019",
     status: "Ended",
@@ -24588,11 +24597,80 @@ tags: ["Mystery", "Crime", "Teen drama", "Drama"],
     numberOfEpisodes: 72,
     mainCharacters: [
       {
-        id: "veronica-March ",
-        firstName: "Veronica",
-        lastName: "March ",
+        id: "veronica-Mars ",
+        firstName: Veronica_Name,
+        lastName: "Mars",
+        gender: "F",
+        residence: [
+          {
+            place: "Neptune, California",
+            hasEnded: true,
+            wasBornHere: true,
+            ended: "2019"
+          },
+          {
+            place: "New York",
+            hasEnded: true,
+            started: "Approx. 2010",
+            ended: "2013"
+          },
+        ],
+        education: [
+          {
+            place: "Columbia Law School",
+            started: "Approx. 2011",
+            hasEnded: true,
+            ended: "Approx. 2015",
+          },
+          {
+            place: "Stanford University",
+            started: "2007",
+            hasEnded: true,
+            ended: "Approx. 2011",
+          },
+          {
+            place: "Hearst College",
+            hasEnded: true,
+            started: "2006",
+            ended: "2007"
+          },
+          {
+            place: "Neptune High",
+            started: "Approx. 2002",
+            ended: "2006",
+            hasEnded: true,
+          }
+        ],
+        occupation: [
+          {
+            title: "Private Investigator",
+            started: "Childhood",
+            hasEnded: false
+          },
+          {
+            title: "Journalist",
+            place: "the Hearst Free Press",
+            hasEnded: true,
+            started: "2006",
+            ended: "2007",
+          },
+          {
+            title: "Volonteer",
+            place: "Hearst Library",
+            hasEnded: true,
+            started: "2006",
+            ended: "2007",
+          },
+          {
+            title: "Intern",
+            place: "FBI",
+            started: "2007",
+            ended: "2007",
+            hasEnded: true
+          }
+        ],
         actor: "Kristen Bell",
-        imageUrl: toImage("https://media.wired.com/photos/59326d8d2a990b06268aa74e/3:2/w_2560%2Cc_limit/Veronica-March .png", "Character image"),
+        imageUrl: toImage("https://media.wired.com/photos/59326d8d2a990b06268aa74e/3:2/w_2560%2Cc_limit/veronica-mars .png", "Character image"),
         posterUrl:  toImage("https://ew.com/thmb/fYiDkVePUpPW0JwilCBcdZI2nYI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/203551__veronica_l-1-3ac93ec3a8164744927bca295124d138.jpg", "Poster image"),
         promo: true,
       },
@@ -24600,6 +24678,48 @@ tags: ["Mystery", "Crime", "Teen drama", "Drama"],
         id: "wallace-fennel",
         firstName: "Wallace",
         lastName: "Fennel",
+        gender: "M",
+        residence: [
+          {
+            place: "Neptune, California",
+            hasEnded: false,
+            started: "Approx. 2004", 
+          },
+          {
+            place: "Cleveland, Ohio",
+            hasEnded: true,
+            started: "After 1988",
+            ended: "Approx. 2004",
+          },
+          {
+            place: "Chicago, Illinois",
+            hasEnded: true,
+            wasBornHere: true,
+            ended: "After 1988"
+          }
+        ],
+        education: [
+          {
+            place: "Hearst College",
+            hasEnded: true,
+            started: "2006",
+            ended: "Approx. 2010"
+          },
+          {
+            place: "Neptune High",
+            started: "Approx. 2004",
+            ended: "2006",
+            hasEnded: true,
+          }
+        ],
+        occupation: [
+          {
+            title: "Basketball Coach",
+            place: "Neptune High",
+            hasEnded: false,
+            started: "Approx. 2010",
+          }
+        ],
         actor: "Percy Daggs III",
         imageUrl: toImage("https://assets.mycast.io/characters/wallace-fennel-7194028-normal.jpg", "Character image"),
         posterUrl: toImage("https://static.tvmaze.com/uploads/images/medium_portrait/3/9303.jpg", "Poster image"),
@@ -24609,54 +24729,663 @@ tags: ["Mystery", "Crime", "Teen drama", "Drama"],
         id: "duncan-kane",
         firstName: "Duncan",
         lastName: "Kane",
+        gender: "M",
+        residence: [
+          {
+            place: "Mollymook, Australia",
+            hasEnded: false,
+            started: "Approx. 2005"
+          },
+          {
+            place: "Neptune, California",
+            wasBornHere: true,
+            hasEnded: true,
+            ended: "Approx. 2005"
+          }
+        ],
+        education: [
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "Approx. 2001",
+            ended: "Approx. 2005"
+          },
+        ],
         actor: "Teddy Dunn",
         imageUrl: toImage("https://www.tvguide.com/a/img/hub/2019/07/11/b7b2aff2-82c1-45eb-8adf-8a80278c4daf/duncan.png", "Character image"),
         posterUrl: toImage("https://baileydavidappelhans.wordpress.com/wp-content/uploads/2014/10/duncan-kane.jpg", "Poster image"),
         promo: true,
       },
       {
-        id: "logan-echolls",
-        firstName: "Logan",
-        lastName: "Echolls",
+        id: LoganEcholls_ID,
+        firstName: Logan_Name,
+        lastName: LoganEcholls_LastName,
+        gender: "M",
+        status: "Deceased",
+        causeOfDeath: "Explosion",
+        dateOfDeath: "2019",
+        residence: [
+          {
+            place: "Neptune, California",
+            wasBornHere: true,
+            hasEnded: true,
+            ended: "2019"
+          }
+        ],
+        education: [
+          {
+            place: "Hearst College",
+            hasEnded: true,
+            started: "2006",
+            ended: "Approx. 2010"
+          },
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "2002",
+            ended: "2006"
+          },
+        ],
+        occupation: [
+          {
+           title: "US Military Intelligence Officer",
+           hasEnded: true,
+           started: "Before 2019",
+           ended: "2019" 
+          },
+          {
+            title: "US Navy Pilot Liutenant",
+            hasEnded: true,
+            started: "Approx. 2010",
+            ended: "Before 2019"
+          },
+        ],
         actor: "Jason Dohring",
         imageUrl: toImage("https://ew.com/thmb/ezOpuCpLkRe8ih66L95XfiivaSI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/203551__logan_l-575927555e2340a7bb7ce34c5f1ba748.jpg", "Character image"),
         posterUrl:  toImage("https://www.cryptoseries.fr/media/k2/items/cache/6111134b69b9dcb9c953bb227317f7fc_XL.jpg", "Poster image"),
         promo: true,
       },
       {
-        id: "eli-navarro",
-        firstName: "Eli",
-        lastName: "Navarro",
+        id: EliNavarro_ID,
+        firstName: Eli_Name,
+        lastName: EliNavarro_LastName,
+        gender: "M",
+        residence: [
+          {
+            place: "Neptune, California",
+            hasEnded: false,
+            wasBornHere: true
+          },
+        ],
+        education: [
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "Approx. 2002",
+            ended: "2006"
+          }
+        ],
+        occupation: [
+          {
+            title: "Auto body shop owner",
+            hasEnded: false,
+            started: "Before 2019"
+          },
+          {
+            title: "Janitor",
+            place: "Hearst College",
+            hasEnded: true,
+            started: "2006",
+            ended: "Approx. 2007"
+          },
+        ],
         actor: "Francis Capra",
         imageUrl: toImage("https://i.pinimg.com/474x/16/ec/86/16ec86f96fd9daeb17cdef404835188f.jpg", "Character image"),
-        posterUrl:  toImage("https://a1cf74336522e87f135f-2f21ace9a6cf0052456644b80fa06d4f.ssl.cf2.rackcdn.com/images/characters/large/800/Eli-Navarro.Veronica-March .webp", "Poster image"),
+        posterUrl:  toImage("https://a1cf74336522e87f135f-2f21ace9a6cf0052456644b80fa06d4f.ssl.cf2.rackcdn.com/images/characters/large/800/Eli-Navarro.veronica-mars .webp", "Poster image"),
         promo: true,
       },
       {
-        id: "keith-March ",
-        firstName: "Keith",
-        lastName: "March ",
+        id: KeithMars_ID,
+        firstName: Keith_Name,
+        lastName: "Mars",
+        gender: "M",
+        residence: [
+          {
+            place: "Neptune, California",
+            hasEnded: false,
+            started: "Approx. 1980s",
+          },
+          {
+            place: "Omaha, Nebraska",
+            hasEnded: true,
+            wasBornHere: true,
+            ended: "Approx. 1980s"
+          }
+        ],
+        occupation: [
+          {
+            title: "Private Investigator",
+            hasEnded: false,
+            started: "2003"
+          },
+          {
+            title: "Sheriff",
+            place: "The Neptune Sherriff Department",
+            started: "Approx. 1980s",
+            hasEnded: true,
+            ended: "2003"
+          }
+        ],
         actor: "Enrico Colantoni",
         imageUrl: toImage("https://static.wikia.nocookie.net/veronicaMarch /images/4/47/ReKeith.png/revision/latest/smart/width/250/height/250?cb=20140420054713", "Character image"),
-        posterUrl:  toImage("https://media1.popsugar-assets.com/files/thumbor/-Bwnl2wttjvUVNF364RlE6p2lQI=/fit-in/792x1151/filters:format_auto():upscale()/2014/03/06/907/n/1922283/15c8518efbe5c1bf_veronica-March -photoshoots-veronica-March -9575201-950-1381.jpg", "Poster image"),
+        posterUrl:  toImage("https://media1.popsugar-assets.com/files/thumbor/-Bwnl2wttjvUVNF364RlE6p2lQI=/fit-in/792x1151/filters:format_auto():upscale()/2014/03/06/907/n/1922283/15c8518efbe5c1bf_veronica-mars -photoshoots-veronica-mars -9575201-950-1381.jpg", "Poster image"),
         promo: true,
       },
+      {
+         id: DickCasablancas_ID,
+         firstName: DickCasablancas_FirstName,
+         lastName: Casablancas_Name,
+         gender: "M",
+         residence: [
+          {
+            place: "Neptune, California",
+            wasBornHere: true,
+            hasEnded: false,
+          }
+        ],
+        education: [
+          {
+            place: "Hearst College",
+            hasEnded: true,
+            started: "2006",
+            ended: "Approx. 2010"
+          },
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "2002",
+            ended: "2006"
+          },
+        ],
+         actor: "Ryan Hansen",
+       },
+       {
+         id: BeaverCasablancas_ID,
+         firstName: "Cassidy",
+         lastName: Casablancas_Name,
+         nickname: [
+          "Beaver"
+         ],
+         goesByNickname: true,
+         gender: "M",
+         residence: [
+          {
+            place: "Neptune, California",
+            wasBornHere: true,
+            hasEnded: false,
+            ended: "2019"
+          }
+        ],
+        education: [
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "2004",
+            ended: "2008"
+          },
+        ],
+        occupation: [
+          {
+            title: "Real estate entrepreneur",
+            hasEnded: false
+          }
+        ],
+         actor: "Kyle Gallner",
+       },
+       {
+         id: JackieCook_ID,
+         firstName: Jackie_Name,
+         lastName: Cook_Name,
+         gender: "F",
+         residence: [
+          {
+            place: "Neptune, California",
+            hasEnded: false,
+            started: "Prior to 2005"
+          },
+          {
+            place: "Brooklyn, New York",
+            wasBornHere: true,
+            hasEnded: true,
+            ended: "Prior to 2005",
+          }
+         ],
+         education: [
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "2002",
+            ended: "2006"
+          },
+         ],
+         occupation: [
+          {
+            title: "Waitress",
+            place: "Java the Hut",
+            hasEnded: false
+          }
+         ],
+         actor: "Tessa Thompson",
+       },
+       {
+         id: MacMackenzie_ID,
+         firstName: Cindy_Name,
+         lastName: MacMackenzie_LastName,
+         gender: "F",
+         residence: [
+          {
+            place: "Neptune, California",
+            wasBornHere: true,
+            hasEnded: false,
+          }
+        ],
+        education: [
+          {
+            place: "Hearst College",
+            hasEnded: true,
+            started: "2006",
+            ended: "Approx. 2010"
+          },
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "2002",
+            ended: "2006"
+          },
+        ],
+         actor: "Tina Majorino",
+       },
+       {
+         id: DonLamb_ID,
+         firstName: DonLamb_FirstName,
+         lastName: DonLamb_LastName,
+         gender: "M",
+         residence: [
+            {
+              place: "Neptune, California",
+              hasEnded: false
+            }
+         ],
+         occupation: [
+          {
+            title: "Sheriff",
+            place: "the Balboa County Sheriff's Department",
+            hasEnded: true,
+            started: "Prior to 2003",
+            ended: "After 2007"
+          }
+         ],
+         actor: "Michael Muhney",
+       },
+       {
+         id: ParkerLee_ID,
+         firstName: Parker_Name,
+         lastName: Lee_Name,
+         residence: [
+          {
+            place: "Neptune, California",
+            hasEnded: false,
+            started: "2006"
+          },
+          {
+            place: "Denver, Colorado",
+            hasEnded: true,
+            wasBornHere: true,
+            ended: "Approx. 2006"
+          },
+         ],
+         gender: "F",
+         actor: "Julie Gonzalo",
+       },
+       {
+         id: GiaGoodman_ID,
+         firstName: GiaGoodman_FirstName,
+         lastName: GiaGoodman_LastName,
+         gender: "F",
+         status: "Deceased",
+         causeOfDeath: "Shot by Stu Coobler",
+         dateOfDeath: "2014",
+         residence: [
+          {
+            place: "Neptune, California",
+            hasEnded: true,
+            wasBornHere: true,
+            ended: "2014"
+          }
+         ],
+         education: [
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "2002",
+            ended: "2006"
+          },
+         ],
+         actor: "Krysten Rittver",
+       },
+       {
+         id: Piz_ID,
+         firstName: Piz_FirstName,
+         lastName: Piz_LastName,
+         nickname: ["Piz"],
+         goesByNickname: true,
+         residence: [
+          {
+            place: "Neptune, California",
+            hasEnded: true,
+            wasBornHere: true,
+            ended: "Approx. 2010"
+          },
+          {
+            place: "New York",
+            hasEnded: false,
+            started: "Approx. 2010",
+          },
+        ],
+         gender: "M",
+         actor: "Chris Lowell",
+       },
     ],
     seasons: [
       {
-        id: "veronica-March -season-1",
+        id: "veronica-mars-season-1",
         seasonNumber: 1,
         premiereDate:  "September 22, 2004" ,
         finaleDate:  "May 10, 2005" ,
         premiereEpisode: pilotLabel,
+        hasNewMainCast: true,
+        mainCast: [
+          {
+            actor: "Kristen Bell",
+            seasons: [
+              
+            ]
+          }
+        ],
         finaleEpisode: "Leave It to Beaver",
         title: "Veronica March , Season 1",
         posterUrl:
           toImage("https://m.media-amazon.com/images/I/91l7YBEyqUL._AC_SL1500_.jpg", "Poster image"),
         episodeCount: 22,
+        episodeBreakdown: [
+          {
+            id: "pilot",
+            seasonNumber: 1,
+            episodeNumber: 1,
+            episodeTitle: ["Pilot"],
+            imageUrl: toImage("", "Character image"),
+            director: "Mark Piznarski",
+            writtenBy: "Rob Thomas",
+            plot: "Veronica starts her junior year at Neptune High by freeing new student Wallace Fennel, who had been duct-taped to the school flag pole as retribution for calling the police on two PCH bikers shoplifting alcohol. Celeste Kane hires Keith to follow her husband Jake, and Veronica stakes out a seedy motel, where she photographs Jake meeting an unseen woman. Flashbacks depict last year's murder of Veronica's best friend, Lilly Kane, and Veronica's date rape at an 09er party.",
+            releaseDate: "September 22, 2004",
+            usViewers: 2.49,
+          },
+          {
+            id: "credit where credit's due",
+            seasonNumber: 1,
+            episodeNumber: 2,
+            episodeTitle: ["Credit Where Credit's Due"],
+            imageUrl: toImage("", "Character image"),
+            director: "Mark Piznarski",
+            writtenBy: "Rob Thomas",
+            plot: "When Weevil is accused of credit card fraud, Veronica sets out to prove him innocent. At school, Veronica is put into Ms. Dent's journalism class, and finds she has a flat tire after class. Veronica accepts a car ride with her ex-boyfriend Duncan, which turns out to be very awkward. Troy Vandegraff arrives in town and enrolls in Neptune High. Veronica also discovers that a red light camera picture proves Lilly was alive hours after her official time of death. Paris Hilton guest stars as Caitlin Ford, Logan's girlfriend.",
+            releaseDate: "September 28, 2004",
+            usViewers: 2.21,
+          },
+          {
+            id: "meet john smith",
+            seasonNumber: 1,
+            episodeNumber: 3,
+            episodeTitle: ["Meet John Smith"],
+            imageUrl: toImage("", "Character image"),
+            director: "Harry Winer",
+            writtenBy: "Jed Seidel",
+            plot: "A student hires Veronica to find his father, whom he believes is dead. Veronica and Troy's relationship deepens, Keith meets Veronica's guidance counselor, Rebecca James, and Veronica begins looking for her mother. Duncan temporarily stops taking his antidepressants, and hallucinates about his dead sister, Lilly, telling him that her secret will be revealed.",
+            releaseDate: "October 12, 2004",
+            usViewers: 2.71,
+          },
+          {
+            id: "the wrath of con",
+            seasonNumber: 1,
+            episodeNumber: 4,
+            episodeTitle: ["The Wrath of Con"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Fields",
+            writtenBy: "Diane Ruggiero",
+            plot: "Veronica helps Wallace's new girlfriend, Georgia, after she is cheated out of $6,000 by a couple of college students running a Nigerian scam. Veronica and her friends defeat the students' technology-heavy security system and hold their data hostage to force the return of Georgia's money. Logan assembles what is supposed to be a serious video memorial of Lilly, but includes some wilder footage Veronica provided. Logan's compilation is well received by the students at the dedication of Lilly's fountain on the Neptune High grounds.",
+            releaseDate: "October 19, 2004",
+            usViewers: 3.12,
+          },
+          {
+            id: "you think you know somebody",
+            seasonNumber: 1,
+            episodeNumber: 5,
+            episodeTitle: ["You Think You Know Somebody"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Gomez",
+            writtenBy: "Dayna Lynne North",
+            plot: "Troy's father's car is stolen and Veronica has only a limited amount of time to find it before Troy is shipped off to a Catholic boarding school. Veronica finds a set of photographs in her mother's safe deposit box which depict Veronica centered in telescopic sights. Lianne calls Veronica and says that she is fine, and that everything will make sense when the time is right.",
+            releaseDate: "October 26, 2004",
+            usViewers: 2.73,
+          },
+          {
+            id: "return of the kane",
+            seasonNumber: 1,
+            episodeNumber: 6,
+            episodeTitle: ["Return of the Kane"],
+            imageUrl: toImage("", "Character image"),
+            director: "Sarah Pia Anderson",
+            writtenBy: "Story by: Rob Thomas; Teleplay by: Phil Klemmer",
+            plot: "Logan pressures Duncan to run for class president against Wanda Varner's anti-09er platform. Duncan wins, but Veronica suspects that the election was rigged. Logan's father, A-list movie star Aaron Echolls, catches his son organizing Bumfights-like street fights. Abel Koontz fires his public defender, and Veronica discovers that Lilly's shoes, which were in her room after her murder, were found on Abel's houseboat.",
+            releaseDate: "November 2, 2004",
+            usViewers: 2.86,
+          },
+          {
+            id: "the girl next door",
+            seasonNumber: 1,
+            episodeNumber: 7,
+            episodeTitle: ["The Girl Next Door"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Story by: Jed Seidel; Teleplay by: Jed Seidel & Diane Ruggiero",
+            plot: "When her pregnant neighbor Sarah disappears, Veronica tries to find out if Sarah's boyfriend killed her. Logan and Weevil get detention together, and Logan discovers that Lilly was secretly seeing Weevil before her death. Veronica learns that her mom and Jake Kane were dating in high school, and a flashback shows Veronica trying to find out why Duncan broke up with her. Sarah is revealed to be a victim of incest. Her pregnancy was the result of sexual assault committed by her own stepfather. When Sarah finally confesses this trauma to her mother, a violent altercation breaks out. Keith Mars rushes in and shoots the stepfather to protect Sarah and her mother. Sarah is ultimately hospitalized and survives the traumatic ordeal, while her stepfather is taken away.",
+            releaseDate: "November 9, 2004",
+            usViewers: 2.74,
+          },
+          {
+            id: "like a virgin",
+            seasonNumber: 1,
+            episodeNumber: 8,
+            episodeTitle: ["Like a Virgin"],
+            imageUrl: toImage("", "Character image"),
+            director: "Guy Bee",
+            writtenBy: "Aury Wallington",
+            plot: "A purity test circulating around Neptune High has a negative impact on both Meg Manning, Veronica's last 09er friend, and Veronica herself. Veronica recruits Mac, a computer genius, to figure out who is publishing the fake purity tests. Abel Koontz tells Veronica that Jake Kane is probably her biological father. Keith helps out Mrs. Fennell, who is having doubts about Wallace hanging out with Veronica.",
+            releaseDate: "November 23, 2004",
+            usViewers: 2.76,
+          },
+          {
+            id: "drinking the kool-aid",
+            seasonNumber: 1,
+            episodeNumber: 9,
+            episodeTitle: ["Drinking the Kool-Aid"],
+            imageUrl: toImage("", "Character image"),
+            director: "Marcos Siega",
+            writtenBy: "Story by: Rob Thomas; Teleplay by: Russell Smith",
+            plot: "Veronica investigates Clarence Wiedman, the head of Kane Security who took pictures of her and sent them to her mother, on her own initiative. Concurrently, she investigates the Moon Calf Collective, a peace-loving cult that 09er Casey joined. Veronica takes a DNA test to find out if Keith is actually her biological father, but she destroys the results without looking at them.",
+            releaseDate: "November 30, 2004",
+            usViewers: 2.40,
+          },
+          {
+            id: "an echolls family christmas",
+            seasonNumber: 1,
+            episodeNumber: 10,
+            episodeTitle: ["An Echolls Family Christmas"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Diane Ruggiero",
+            plot: "When the money from a poker game between Logan, Weevil, and others disappears, Veronica is called in to investigate. Keith investigates a mysterious stalker whom Aaron fears will ruin his Christmas party. When Aaron is stabbed by his former lover, his wife Lynn learns of his infidelity.",
+            releaseDate: "December 14, 2004",
+            usViewers: 1.90,
+          },
+          {
+            id: "silence of the lamb",
+            seasonNumber: 1,
+            episodeNumber: 11,
+            episodeTitle: ["Silence of the Lamb"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Jed Seidel & Dayna Lynne North",
+            plot: "Students hire Veronica to dig up dirt on their parents, and she discovers that Mac was switched at birth with 09er Madison Sinclair, who was among those at the party where Veronica was raped. Keith and Sheriff Lamb work together to solve the E-String Strangler case.",
+            releaseDate: "January 4, 2005",
+            usViewers: 2.84,
+          },
+          {
+            id: "clash of the tritons",
+            seasonNumber: 1,
+            episodeNumber: 12,
+            episodeTitle: ["Clash of the Tritons"],
+            imageUrl: toImage("", "Character image"),
+            director: "David Barrett",
+            writtenBy: "Phil Klemmer & Aury Wallington",
+            plot: "When Veronica is arrested for selling fake IDs, she tries to find out who framed her, suspecting members of a secret society at Neptune High. Aaron hires Keith to find out who is causing him bad publicity. Weevil confesses during a grief counseling session that he had secretly dated Lilly, but she had gone back to Logan. Aaron threatens Lynn with a divorce, and her car is later shown abandoned on the Coronado Bridge.",
+            releaseDate: "January 11, 2005",
+            usViewers: 2.91,
+          },
+          {
+            id: "lord of the bling",
+            seasonNumber: 1,
+            episodeNumber: 13,
+            episodeTitle: ["Lord of the Bling"],
+            imageUrl: toImage("", "Character image"),
+            director: "Steve Gomer",
+            writtenBy: "John Enbom",
+            plot: "Yolanda, an old friend of Veronica's, is kidnapped. Yolanda's father, rap producer Percy \"Bone\" Hamilton, hires Keith to find her. Aaron tries to grieve after Lynn's suicide, but Logan thinks that he is faking, and that she is still alive. Logan asks Veronica to help find his mother.",
+            releaseDate: "February 8, 2005",
+            usViewers: 2.97,
+          },
+          {
+            id: "mars vs. mars",
+            seasonNumber: 1,
+            episodeNumber: 14,
+            episodeTitle: ["Mars vs. Mars"],
+            imageUrl: toImage("", "Character image"),
+            director: "Marcos Siega",
+            writtenBy: "Story by: Rob Thomas; Teleplay by: Jed Seidel & Diane Ruggiero",
+            plot: "When 09er gossip queen Carrie Bishop claims she had an affair with Mr. Rooks, Veronica's favorite teacher, Veronica sets out to prove his innocence. Keith, however, has been hired to prove Mr. Rooks' guilt. Veronica finds a video that shows Lynn plunging into the river from the bridge, and learns that Abel Koontz is terminally ill.",
+            releaseDate: "February 15, 2005",
+            usViewers: 2.70,
+          },
+          {
+            id: "ruskie business",
+            seasonNumber: 1,
+            episodeNumber: 15,
+            episodeTitle: ["Ruskie Business"],
+            imageUrl: toImage("", "Character image"),
+            director: "Guy Bee",
+            writtenBy: "Phil Klemmer & John Enbom",
+            plot: "Veronica is hired by a Russian Internet order bride to find the groom that she abandoned. Meg and Veronica uncover the identity of Meg's secret admirer, who turns out to be Duncan. Logan discovers that his sister Trina is back in town, and Veronica finds her mother in a bar.",
+            releaseDate: "February 22, 2005",
+            usViewers: 2.34,
+          },
+          {
+            id: "betty and veronica",
+            seasonNumber: 1,
+            episodeNumber: 16,
+            episodeTitle: ["Betty and Veronica"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Fields",
+            writtenBy: "Diane Ruggiero",
+            plot: "When someone steals Neptune High's mascot, Polly the Parrot, Veronica goes undercover at Neptune High's rival school, Pan High. Veronica checks her mother into an inpatient alcohol rehabilitation program, using her college savings to fund the cost. Lianne admits that she does not know whether Veronica's father is Keith or Jake.",
+            releaseDate: "March 29, 2005",
+            usViewers: 2.33,
+          },
+          {
+            id: "kanes and abel's",
+            seasonNumber: 1,
+            episodeNumber: 17,
+            episodeTitle: ["Kanes and Abel's"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Carolyn Murray",
+            plot: "Veronica finds Abel Koontz's daughter, Amelia DeLongpre, and searches for evidence that Jake Kane paid Abel to falsely confess to Lilly's murder before Clarence Wiedman gets to Amelia. Veronica is hired to find out who is mysteriously harassing a classmate.",
+            releaseDate: "April 5, 2005",
+            usViewers: 2.78,
+          },
+          {
+            id: "weapons of class destruction",
+            seasonNumber: 1,
+            episodeNumber: 18,
+            episodeTitle: ["Weapons of Class Destruction"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Jed Seidel",
+            plot: "Veronica discovers that Neptune High has been receiving bomb threats, and is kidnapped by a suspect while investigating the case. Logan intervenes to save Veronica, and they end up kissing. Duncan learns that Veronica is still investigating Lilly's death, and leaves town.",
+            releaseDate: "April 12, 2005",
+            usViewers: 2.30,
+          },
+          {
+            id: "hot dogs",
+            seasonNumber: 1,
+            episodeNumber: 19,
+            episodeTitle: ["Hot Dogs"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Dayna Lynne North",
+            plot: "When Mandy's dog vanishes, Veronica agrees to investigate and ventures into Neptune's seedy underbelly of dognapping rings. Weevil breaks into Lilly's room to steal a pink \"spy pen\", which she used to hold secret messages. Keith secretly takes hair samples from Veronica and sends them in for a DNA test. Veronica and Logan begin secretly dating.",
+            releaseDate: "April 19, 2005",
+            usViewers: 2.48,
+          },
+          {
+            id: "m.a.d.",
+            seasonNumber: 1,
+            episodeNumber: 20,
+            episodeTitle: ["M.A.D."],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Phil Klemmer & John Enbom",
+            plot: "When Carmen's boyfriend Tad blackmails her using a compromising video, Carmen turns to Veronica for help. Veronica devises a logical way to solve Carmen's problem, but Tad is functioning on emotion rather than logic. Tad admits to Veronica that he used GHB on Carmen, and that he received the drug from Logan. Veronica is shocked, as it was the same drug used on her before her rape at Shelly Pomroy's party.",
+            releaseDate: "April 26, 2005",
+            usViewers: 3.04,
+          },
+          {
+            id: "a trip to the dentist",
+            seasonNumber: 1,
+            episodeNumber: 21,
+            episodeTitle: ["A Trip to the Dentist"],
+            imageUrl: toImage("", "Character image"),
+            director: "Marcos Siega",
+            writtenBy: "Diane Ruggiero",
+            plot: "New information gives Veronica a lead on what happened to her the night of Shelly Pomroy's party, where she was drugged and raped. Veronica's mother returns to town, and Logan's 09er friends find out that he is dating Veronica. Flashbacks reveal that Duncan dumped Veronica because his mother told him that Veronica was his half-sister.",
+            releaseDate: "May 3, 2005",
+            usViewers: 2.85,
+          },
+          {
+            id: "leave it to beaver",
+            seasonNumber: 1,
+            episodeNumber: 22,
+            episodeTitle: ["Leave It to Beaver"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Fields",
+            writtenBy: "Story by: Rob Thomas; Teleplay by: Rob Thomas & Diane Ruggiero",
+            plot: "Dick's brother Cassidy admits Logan's whereabouts the day of Lilly's murder to Veronica, and her investigation concludes. Keith receives the DNA test results and tells Veronica that he is definitely her father. Veronica discovers that her mother left the alcohol rehabilitation program and asks her to leave town. Lianne does so, but steals Veronica's settlement check — which would have replaced the college funds she spent on Lianne's rehab — on her way out.",
+            releaseDate: "May 10, 2005",
+            usViewers: 2.99,
+          },
+        ],
       },
       {
-        id: "veronica-March -season-2",
+        id: "veronica-mars-season-2",
         seasonNumber: 2,
         premiereDate:  "September 28, 2005" ,
         finaleDate:  "May 9, 2006" ,
@@ -24666,9 +25395,275 @@ tags: ["Mystery", "Crime", "Teen drama", "Drama"],
         posterUrl:
           toImage("https://m.media-amazon.com/images/I/91XUGZT6ybL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 22,
+        episodeBreakdown: [
+          {
+            id: "normal is the watchword",
+            seasonNumber: 2,
+            episodeNumber: 1,
+            episodeTitle: ["Normal Is the Watchword"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Rob Thomas",
+            plot: "After breaking up with Logan during the summer and resuming dating Duncan, Veronica tries to rebuild a normal life. When several athletes—including Wallace and Meg—fail their drug tests, Veronica uncovers who faked the results. Logan is accused of murdering PCH biker gang member Felix Toombs, however the charges are dropped because of a lack of evidence. While on a school tour of the home ground of the professional baseball team Neptune Sharks, Veronica meets Woody Goodman, the team's owner. Veronica is thrust into a larger mystery when the school bus that she had just missed mysteriously plunges off a cliff into the Pacific Ocean.",
+            releaseDate: "September 28, 2005",
+            usViewers: 3.29,
+          },
+          {
+            id: "driver ed",
+            seasonNumber: 2,
+            episodeNumber: 2,
+            episodeTitle: ["Driver Ed"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Diane Ruggiero",
+            plot: "Veronica discovers that Meg is the only survivor from the bus crash, but is in a coma. When the bus driver is blamed for the crash, his daughter Jessie asks Veronica to clear his name. Wallace meets the new rich girl Jackie Cook, and tries to impress her. Woody is running for the position of Balboa County Supervisor, more commonly known as the \"Mayor of Neptune\". He asks Keith to run for Sheriff, and Keith accepts after seeing Sheriff Lamb's investigation of the bus crash case. Kevin Smith guest stars as Duane Anders.",
+            releaseDate: "October 5, 2005",
+            usViewers: 2.73,
+          },
+          {
+            id: "cheatty cheatty bang bang",
+            seasonNumber: 2,
+            episodeNumber: 3,
+            episodeTitle: ["Cheatty Cheatty Bang Bang"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Phil Klemmer & John Enbom",
+            plot: "Cassidy hires Veronica to prove that his stepmother, Kendall, is cheating on his father Richard. During the investigation, Veronica discovers that Richard is stealing money entrusted to his real estate company. She decides to go expose Richard's crime, which forces him to flee the country before the SEC can arrest him. Keith and Alicia, Wallace's mother, spend the weekend in Chicago, where Alicia runs into a man from her past.",
+            releaseDate: "October 12, 2005",
+            usViewers: 3.03,
+          },
+          {
+            id: "green-eyed monster",
+            seasonNumber: 2,
+            episodeNumber: 4,
+            episodeTitle: ["Green-Eyed Monster"],
+            imageUrl: toImage("", "Character image"),
+            director: "Jason Bloom",
+            writtenBy: "Dayna Lynne North",
+            plot: "Veronica investigates a woman's fiancé, but finds that the only secret he has been concealing is that he is independently wealthy. Meg's sister asks Duncan to help retrieve information from Meg's laptop before her parents find it. The man who Alicia met in Chicago comes to Neptune, and Keith finds out that he is Alicia's former husband and Wallace's father.",
+            releaseDate: "October 19, 2005",
+            usViewers: 3.05,
+          },
+          {
+            id: "blast from the past",
+            seasonNumber: 2,
+            episodeNumber: 5,
+            episodeTitle: ["Blast from the Past"],
+            imageUrl: toImage("", "Character image"),
+            director: "Harry Winer",
+            writtenBy: "Phil Klemmer & Cathy Belben",
+            plot: "Wallace confronts his mother about his father, Nathan Woods. Wallace confides in Veronica, but she is preoccupied with the crash and helping Jackie find out who stole her credit card. Wallace decides to leave with his father for Chicago. Veronica learns that Terrence Cook, Jackie's father, has a large gambling debt. Terrence tells Veronica that he is being blackmailed by Sheriff Lamb, who has threatened to reveal Terrence's address to the men he owes money to. Veronica later finds a voice mail message left by a student on the bus, which suggests that an explosion immediately preceded the crash. When she plays the message for Keith, he gives it to Sheriff Lamb rather than revealing it to the public.",
+            releaseDate: "October 26, 2005",
+            usViewers: 3.58,
+          },
+          {
+            id: "rat saw god",
+            seasonNumber: 2,
+            episodeNumber: 6,
+            episodeTitle: ["Rat Saw God"],
+            imageUrl: toImage("", "Character image"),
+            director: "Kevin Bray",
+            writtenBy: "John Enbom & Phil Klemmer",
+            plot: "Keith loses the election for Sheriff to Lamb, and Logan is re-arrested for Felix's murder after the anonymous 911 caller comes forward and says he will testify against Logan. Abel Koontz reappears and asks Veronica to track down his daughter Amelia so he can see her before he dies. Keith breaks into the area where the bus is kept and finds a rat taped under one of the seats. Joss Whedon guest stars as a rental car supervisor.",
+            releaseDate: "November 9, 2005",
+            usViewers: 3.07,
+          },
+          {
+            id: "nobody puts baby in a corner",
+            seasonNumber: 2,
+            episodeNumber: 7,
+            episodeTitle: ["Nobody Puts Baby in a Corner"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Diane Ruggiero",
+            plot: "When Duncan learns from Meg's emails that she had been babysitting an abused child, Veronica takes on a series of babysitting jobs to help Duncan try to find the victim. Logan asks Veronica to prove that the witness to Felix's murder, Dr. Tom Griffith, is lying and that he was not on the bridge the night of the killing. Woody wins the election and is named the Balboa County Supervisor. He tells Keith of his plan to incorporate the wealthy part of Neptune, which would widen the gap between the rich and the poor. Woody promises Keith that if his plan for incorporation passes, he will make Keith the Chief of Police.",
+            releaseDate: "November 16, 2005",
+            usViewers: 2.94,
+          },
+          {
+            id: "ahoy, mateys!",
+            seasonNumber: 2,
+            episodeNumber: 8,
+            episodeTitle: ["Ahoy, Mateys!"],
+            imageUrl: toImage("", "Character image"),
+            director: "Steve Gomer",
+            writtenBy: "John Enbom & Cathy Belben",
+            plot: "Veronica and Keith try to uncover who is tormenting the Oliveres family, whose son Marcos died in the crash. Veronica learns that the witness who saw Logan on the bridge, Dr. Griffith, has ties to the \"Fighting Fitzpatricks\", a Neptune crime family. Thumper, one of the PCHers, tells Weevil that the last people on the bridge with Felix were Hector and Bootsy.",
+            releaseDate: "November 23, 2005",
+            usViewers: 2.50,
+          },
+          {
+            id: "my mother, the fiend",
+            seasonNumber: 2,
+            episodeNumber: 9,
+            episodeTitle: ["My Mother, the Fiend"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Phil Klemmer & Dayna Lynne North",
+            plot: "After reading her mother's high school permanent record, Veronica investigates her mother's suspension for spreading \"malicious lies\" and a possible relation to Neptune High's deaf cafeteria lady. Weevil tells Logan that he no longer believes that Logan killed Felix, and they agree to work together in secret while publicly continuing their feud. Cassidy uses his trust fund money to start a real estate holding company, Phoenix Land Trust, with Kendall as the figurehead CEO. Veronica surreptitiously visits Meg in the hospital and discovers her still comatose and visibly pregnant.",
+            releaseDate: "November 30, 2005",
+            usViewers: 2.82,
+          },
+          {
+            id: "one angry veronica",
+            seasonNumber: 2,
+            episodeNumber: 10,
+            episodeTitle: ["One Angry Veronica"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Russell Smith",
+            plot: "Veronica is selected to be a juror for a case between two 09er boys and a poor Hispanic woman, and Keith investigates the disappearance of sex tapes from the evidence locker in the police station. Meg awakes from her coma and tells Veronica that she does not want her parents to receive custody of her baby. She apologizes to Veronica for her attitude towards her after Duncan dumped her, and although she dies shortly afterwards, her baby survives. Wallace returns from Chicago.",
+            releaseDate: "December 7, 2005",
+            usViewers: 3.42,
+          },
+          {
+            id: "donut run",
+            seasonNumber: 2,
+            episodeNumber: 11,
+            episodeTitle: ["Donut Run"],
+            imageUrl: toImage("", "Character image"),
+            director: "Rob Thomas",
+            writtenBy: "Rob Thomas",
+            plot: "Veronica helps Duncan, who kidnapped his daughter, escape the country under the noses of Sheriff Lamb and the FBI. Logan and Weevil, working together in secret to avoid the wrath of the PCHers, try to figure out which PCHer is working with the Fitzpatricks. Wallace reveals that he left Chicago because he was in the car when his teammate Rashard Rucker ran over a drunken homeless person in a hit-and-run accident.",
+            releaseDate: "January 25, 2006",
+            usViewers: 1.62,
+          },
+          {
+            id: "rashard and wallace go to white castle",
+            seasonNumber: 2,
+            episodeNumber: 12,
+            episodeTitle: ["Rashard and Wallace Go to White Castle"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "John Enbom",
+            plot: "When Wallace reveals Rashard's hit-and-run, Rashard and his uncle turn the tables by producing witnesses who will testify that Wallace was the driver. Weevil investigates the Fitzpatricks with Veronica's help, and finds out that it was Thumper who was working with them. However, Thumper organizes a coup against Weevil, and the PCHers beat him and throw his motorcycle into the ocean. Keith discovers that Woody told his daughter Gia not to ride the school bus the day of the bus crash.",
+            releaseDate: "February 1, 2006",
+            usViewers: 2.12,
+          },
+          {
+            id: "ain't no magic mountain high enough",
+            seasonNumber: 2,
+            episodeNumber: 13,
+            episodeTitle: ["Ain't No Magic Mountain High Enough"],
+            imageUrl: toImage("", "Character image"),
+            director: "Guy Bee",
+            writtenBy: "Diane Ruggiero",
+            plot: "At the winter carnival, the cash box with the money for the senior class trip is stolen and Veronica must find it to clear her name. Logan flirts with Hannah, the sophomore daughter of the bridge witness Dr. Griffith. Terrence is accused by Sheriff Lamb of planting the explosive device on the bus and detonating it with a cell phone. He hires Keith to prove his innocence, and reveals that he is a gambling addict.",
+            releaseDate: "February 8, 2006",
+            usViewers: 2.05,
+          },
+          {
+            id: "versatile toppings",
+            seasonNumber: 2,
+            episodeNumber: 14,
+            episodeTitle: ["Versatile Toppings"],
+            imageUrl: toImage("", "Character image"),
+            director: "Sarah Pia Anderson",
+            writtenBy: "Phil Klemmer",
+            plot: "Veronica is hired to capture two criminals; a person stealing from pizza boys and another who blackmails gay students at Neptune High. Logan uses his relationship with Hannah to put pressure on her father to drop his testimony against Logan. Keith finds out that Terrence was at a casino at the time of the bus crash, and could not have used his cell phone. Keith uses this information as an alibi and Terrence is released, but Lamb refuses to drop the charges. Veronica finds explosives and detonators in the garage where Terrence keeps his cars.",
+            releaseDate: "March 15, 2006",
+            usViewers: 2.73,
+          },
+          {
+            id: "the quick and the wed",
+            seasonNumber: 2,
+            episodeNumber: 15,
+            episodeTitle: ["The Quick and the Wed"],
+            imageUrl: toImage("", "Character image"),
+            director: "Rick Rosenthal",
+            writtenBy: "John Serge",
+            plot: "Veronica must find a missing bride-to-be who disappeared after her bachelorette party. Dr. Griffith agrees to drop his testimony after Logan stops seeing Hannah. Sheriff Lamb issues a warrant for Terrance's arrest, charging him with eight counts of murder. Kendall visits Aaron in prison, and she asks him to invest in Phoenix Land Trust. Aaron agrees to give her money if she can retrieve some of Duncan's hair.",
+            releaseDate: "March 22, 2006",
+            usViewers: 2.34,
+          },
+          {
+            id: "the rapes of graff",
+            seasonNumber: 2,
+            episodeNumber: 16,
+            episodeTitle: ["The Rapes of Graff"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Fields",
+            writtenBy: "John Enbom",
+            plot: "On a visit to Hearst College, Veronica runs into ex-boyfriend and drug dealer Troy Vandergraff, who claims to have reformed from his old life. The very next day, Troy is charged with a brutal date-rape and asks Veronica to help prove his innocence. Despite achieving his goals through the relationship, Logan feels guilty for hurting Hannah.",
+            releaseDate: "March 29, 2006",
+            usViewers: 2.15,
+          },
+          {
+            id: "plan b",
+            seasonNumber: 2,
+            episodeNumber: 17,
+            episodeTitle: ["Plan B"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Dayna Lynne North",
+            plot: "Weevil, Veronica and Logan try to prove that Thumper killed Felix. Woody receives a video of the inside of his own home, and asks Keith to investigate. When they discover it was filmed months before Woody announced his controversial incorporation plan, he asks Keith to stop searching for the stalker. Veronica and Logan contact the real caller from the bridge, and Veronica convinces him to tell Sheriff Lamb what he saw on the bridge. Weevil believes that the Fitzpatricks ordered Felix's murder because they found out about his relationship with Molly Fitzpatrick, and that Thumper was the one who killed him.",
+            releaseDate: "April 5, 2006",
+            usViewers: 2.85,
+          },
+          {
+            id: "i am god",
+            seasonNumber: 2,
+            episodeNumber: 18,
+            episodeTitle: ["I Am God"],
+            imageUrl: toImage("", "Character image"),
+            director: "Martha Mitchell",
+            writtenBy: "Diane Ruggiero & Cathy Belben",
+            plot: "The victims of the bus crash and a mysterious phrase haunt Veronica's dreams as she continues to search for the person responsible for the crash. Veronica finds out that Meg's parents had been trying to set her up with a Neptune High janitor named Tommy \"Lucky\" Dohanic. Keith discovers that the family of a bus crash victim won two million dollars from a secret settlement with Woody. Richard took out an insurance policy on his sons a few days after his marriage to Kendall, which makes them worth more dead than they are alive.",
+            releaseDate: "April 11, 2006",
+            usViewers: 1.76,
+          },
+          {
+            id: "nevermind the buttocks",
+            seasonNumber: 2,
+            episodeNumber: 19,
+            episodeTitle: ["Nevermind the Buttocks"],
+            imageUrl: toImage("", "Character image"),
+            director: "Jason Bloom",
+            writtenBy: "Phil Klemmer",
+            plot: "Veronica tries to discover who is responsible for a hit-and-run that killed a classmate's dog. Veronica and Keith find out that Kendall was Cormac Fitzpatrick's partner-in-crime, and that if Cassidy and Dick die simultaneously, she stands to receive more than ten million dollars. Desperate to be free of the brutal Fitzpatricks, the PCHers come to Weevil for help. Construction workers find one of Aaron Echolls' Oscars buried on Kane property, covered with Lilly's blood and Duncan's hair.",
+            releaseDate: "April 18, 2006",
+            usViewers: 1.91,
+          },
+          {
+            id: "look who's stalking",
+            seasonNumber: 2,
+            episodeNumber: 20,
+            episodeTitle: ["Look Who's Stalking"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Fields",
+            writtenBy: "John Enbom",
+            plot: "Gia asks Veronica to discover who is stalking her after she receives a video of her brother's soccer game, which is similar to the one received by Woody. The video turns out to be from Lucky, the janitor at Neptune High who used to be the batboy for the Neptune Sharks. Although he is arrested, his bail is paid by the Mannings. Woody enlists Keith to take to the hospital a semi-clad, young campaign worker who had gone to a motel with Woody the night before and was now unconscious.",
+            releaseDate: "April 25, 2006",
+            usViewers: 1.85,
+          },
+          {
+            id: "happy go lucky",
+            seasonNumber: 2,
+            episodeNumber: 21,
+            episodeTitle: ["Happy Go Lucky"],
+            imageUrl: toImage("", "Character image"),
+            director: "Steve Gomer",
+            writtenBy: "Diane Ruggiero",
+            plot: "Aaron finally goes to trial for his crimes, and Veronica and Logan are the key witnesses. Keith and Veronica discover that Woody molested two boys who died in the bus crash. Jackie's father Terrence is cleared as a suspect, but must work off his casino debt. Lucky shows up at Neptune High and threatens Gia Goodman, and is killed by security. Sheriff Lamb tries to arrest Goodman, and Aaron is acquitted at his trial.",
+            releaseDate: "May 2, 2006",
+            usViewers: 2.09,
+          },
+          {
+            id: "not pictured",
+            seasonNumber: 2,
+            episodeNumber: 22,
+            episodeTitle: ["Not Pictured"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Story by: Rob Thomas; Teleplay by: Rob Thomas & John Enbom",
+            plot: "It is Graduation Day for Veronica and her classmates, but Sheriff Lamb arrests Weevil during the ceremony for his involvement in Thumper's murder. Veronica continues to seek Woody's third victim, who she identifies as the bus bomber and a Neptune High student. Keith searches for Woody himself with the help of Vinnie Van Lowe. Aaron is assassinated by Clarence Wiedman, on orders from Duncan, who is shown relaxing on a beach in Australia. Veronica and Logan resume their romantic relationship.",
+            releaseDate: "May 9, 2006",
+            usViewers: 2.42,
+          },
+        ],
       },
       {
-        id: "veronica-March -season-3",
+        id: "veronica-mars -season-3",
         seasonNumber: 3,
         premiereDate:  "2006-10-03" ,
         finaleDate:  "May 22, 2007" ,
@@ -24678,9 +25673,251 @@ tags: ["Mystery", "Crime", "Teen drama", "Drama"],
         posterUrl:
           toImage("https://m.media-amazon.com/images/I/91MJfs6Y2WL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 20,
+        episodeBreakdown: [
+          {
+            id: "welcome wagon",
+            seasonNumber: 3,
+            episodeNumber: 1,
+            episodeTitle: ["Welcome Wagon"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Rob Thomas",
+            plot: "The fall term at Hearst College starts and Veronica and Logan are dating. Veronica is still living at home, and Mac and Wallace each have roommates. Wallace's roommate Piz asks Veronica to recover his stolen possessions. Veronica sneaks into Parker and Mac's darkened room to retrieve an item, and successfully avoids disturbing what she thinks is consensual sex. Parker later awakens from her drugged stupor to find her head shaved, and Veronica is horrified to realize she unintentionally allowed Parker to be raped.",
+            releaseDate: "October 3, 2006",
+            usViewers: 3.36,
+          },
+          {
+            id: "my big fat greek rush week",
+            seasonNumber: 3,
+            episodeNumber: 2,
+            episodeTitle: ["My Big Fat Greek Rush Week"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Diane Ruggiero",
+            plot: "Guilty over not having helped Parker, Veronica pursues the Hearst serial rapist by going undercover at the Theta Beta sorority during rush week. Parker's parents arrive, intending to take her home. Wallace and Logan participate in a guard/prisoner experiment for sociology class. On the night she was raped, Parker was taken back to her dorm room by a resident assistant because she was too intoxicated to get back herself. Veronica also learns that someone from Theta Beta could have had access to the keys to Parker's dorm room.",
+            releaseDate: "October 10, 2006",
+            usViewers: 2.96,
+          },
+          {
+            id: "wichita linebacker",
+            seasonNumber: 3,
+            episodeNumber: 3,
+            episodeTitle: ["Wichita Linebacker"],
+            imageUrl: toImage("", "Character image"),
+            director: "Harry Winer",
+            writtenBy: "Phil Klemmer & John Enbom",
+            plot: "To help Weevil stay out of prison, Veronica convinces her father to give him a job at Mars Investigations. A Hearst football player loses the team playbook and, with his scholarship at stake, hires Veronica to find it. Veronica fights with Logan after she discovers that he chose to gamble with his friends instead of spending time with her. The Dean of Hearst threatens to expel Veronica unless she reveals her sources for a sorority article she wrote. Claire, one of the girls of Lilith House, a center of feminist activism, is raped.",
+            releaseDate: "October 17, 2006",
+            usViewers: 3.12,
+          },
+          {
+            id: "charlie don't surf",
+            seasonNumber: 3,
+            episodeNumber: 4,
+            episodeTitle: ["Charlie Don't Surf"],
+            imageUrl: toImage("", "Character image"),
+            director: "Jason Bloom",
+            writtenBy: "Diane Ruggiero & Jason Elen",
+            plot: "Logan asks Veronica and Keith to discover why his trust fund money is disappearing. With a court hearing approaching, Dick and the Pi-Sigs hire Veronica to prove their innocence, to the chagrin of Parker and the other rape victims. Keith's friend Harmony hires him to prove her husband is cheating, and the two grow close. Veronica investigates Claire's rape, and learns that she was with a man the night that she was raped.",
+            releaseDate: "October 24, 2006",
+            usViewers: 3.33,
+          },
+          {
+            id: "president evil",
+            seasonNumber: 3,
+            episodeNumber: 5,
+            episodeTitle: ["President Evil"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Jonathan Moskin & David Mulei",
+            plot: "Veronica attends Mercer's Halloween party at the campus casino, but before Logan arrives, the party is robbed by armed men wearing masks modeled after past United States presidents. Weevil is arrested for the crime, but Veronica suspects he has been framed when it is revealed that the loot was dumped and the guns were not real. Keith looks for the ex-husband of the Dean's wife as a possible bone marrow donor for her critically ill son. Veronica finds out that the man Claire was with the night of her rape is her boyfriend; however, she claims that she does not know him.",
+            releaseDate: "October 31, 2006",
+            usViewers: 2.70,
+          },
+          {
+            id: "hi, infidelity",
+            seasonNumber: 3,
+            episodeNumber: 6,
+            episodeTitle: ["Hi, Infidelity"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Fields",
+            writtenBy: "John Enbom",
+            plot: "Veronica is accused of plagiarizing her criminology research paper. Seeking to clear herself, she discovers that Professor Landry is having an affair with Dean O'Dell's wife. Wallace is pardoned by the Dean for cheating on his exam, but resigns from the basketball team to focus on his studies. Piz invites Veronica to a night of bowling and she decides to bring Logan and Parker, unaware Piz wanted the evening to be more of a date. Veronica learns that the Lilith House rape was faked, and no hair or DNA from the rapist had been found at the crime scenes. Mercer is arrested after Parker recognizes his cologne to be the rapist's, and Veronica finds clippers in his room.",
+            releaseDate: "November 7, 2006",
+            usViewers: 2.75,
+          },
+          {
+            id: "of vice and men",
+            seasonNumber: 3,
+            episodeNumber: 7,
+            episodeTitle: ["Of Vice and Men"],
+            imageUrl: toImage("", "Character image"),
+            director: "Harry Winer",
+            writtenBy: "Phil Klemmer",
+            plot: "Increasingly frustrated by what she sees as dishonesty by Keith, Logan, and Professor Landry, Veronica withdraws from all of them. While staying at Wallace and Piz's dorm room, she meets a girl trying to locate her missing boyfriend. Professor Landry offers Veronica an internship with the FBI, Keith breaks up with Harmony after being blackmailed by Vinnie Van Lowe, and Mercer is cleared of being the rapist by providing an alibi - being live on air with his radio show. After being drugged at the food court, Veronica almost becomes the rapist's latest victim as she collapses in a car park, but he is frightened off by Logan arriving at the scene.",
+            releaseDate: "November 14, 2006",
+            usViewers: 2.69,
+          },
+          {
+            id: "lord of the pi's",
+            seasonNumber: 3,
+            episodeNumber: 8,
+            episodeTitle: ["Lord of the Pi's"],
+            imageUrl: toImage("", "Character image"),
+            director: "Steve Gomer",
+            writtenBy: "Diane Ruggiero",
+            plot: "Keith and Veronica are hired to find the missing granddaughter of the founder of Hearst College. They learn that the granddaughter's swing vote could spell the end of fraternities and sororities at Hearst. Logan fears for Veronica's safety as she continues to investigate the campus rapes. The girls at Lilith House explain that they faked Claire's rape to help shut down the Greek houses on campus, which they believed were responsible for the real rapes. Patty Hearst guest stars as a Hearst College trustee called \"Selma Hearst Rose\".",
+            releaseDate: "November 21, 2006",
+            usViewers: 2.57,
+          },
+          {
+            id: "spit & eggs",
+            seasonNumber: 3,
+            episodeNumber: 9,
+            episodeTitle: ["Spit & Eggs"],
+            imageUrl: toImage("", "Character image"),
+            director: "Rob Thomas",
+            writtenBy: "Rob Thomas",
+            plot: "Logan offers Veronica a choice, but neither option is beneficial for their relationship. To salvage their friendship, Logan dumps Veronica as a girlfriend. Under pressure, Dean O'Dell reinstates the Greek system. Veronica discovers the identity of the Hearst rapist after a Pi Sig fraternity party, but also finds herself in trouble. Keith tells Dean O'Dell about his wife's affair, and Weevil finds him dead hours later from a gunshot wound. Logan attacks a police car to get arrested and exact vengeance on the rapist for attacking Veronica.",
+            releaseDate: "November 28, 2006",
+            usViewers: 3.44,
+          },
+          {
+            id: "show me the monkey",
+            seasonNumber: 3,
+            episodeNumber: 10,
+            episodeTitle: ["Show Me the Monkey"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Story by: John Enbom; Teleplay by: John Enbom & Robert Hull",
+            plot: "Six weeks later, Dean O'Dell's death has been ruled a suicide. Mindy O'Dell asks Keith to investigate the Dean's death because his insurance policy does not cover suicide. Mac and Veronica go undercover as animal rights activists to find a missing lab monkey. Veronica talks to Piz about not letting things slip by, not realizing that he is trying to ask her out. Logan is upset after breaking up with Veronica and she realises that she wants Logan back in her life and shows up at his door and the pair decide to get back together.",
+            releaseDate: "January 23, 2007",
+            usViewers: 3.23,
+          },
+          {
+            id: "poughkeepsie, tramps and thieves",
+            seasonNumber: 3,
+            episodeNumber: 11,
+            episodeTitle: ["Poughkeepsie, Tramps and Thieves"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Diane Ruggiero",
+            plot: "A classmate asks Veronica to locate the woman he loves; she is later revealed to be a sex worker. Keith continues his investigation of Dean O'Dell's murder by visiting the Lilith House girls. Veronica asks Logan some difficult relationship questions, and learns he had sex with someone else while they were split up but accepts it. Keith learns that three of the Lilith House girls were in the area of the Dean's office around the time of his murder, which was egged by unknown assailants.",
+            releaseDate: "January 30, 2007",
+            usViewers: 2.69,
+          },
+          {
+            id: "there's got to be a morning after pill",
+            seasonNumber: 3,
+            episodeNumber: 12,
+            episodeTitle: ["There's Got to Be a Morning After Pill"],
+            imageUrl: toImage("", "Character image"),
+            director: "Tricia Brock",
+            writtenBy: "Story by: Jonathan Moskin & David Mulei; Teleplay by: Jonathan Moskin & Phil Klemmer & John Enbom",
+            plot: "A student asks Veronica to find out who slipped her RU-486, which caused a miscarriage. While searching through Tim Foyle's computer, Veronica discovers that he is also investigating Dean O'Dell's murder, which took place at around 2:20 am. Upon learning that Logan slept with Madison Sinclair after their first break up, Veronica breaks up with him. Keith discovers that Mindy's car was egged on the night of the Dean's murder, which suggests that she was lying about her whereabouts at the time.",
+            releaseDate: "February 6, 2007",
+            usViewers: 2.40,
+          },
+          {
+            id: "postgame mortem",
+            seasonNumber: 3,
+            episodeNumber: 13,
+            episodeTitle: ["Postgame Mortem"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Joe Voci",
+            plot: "Logan is upset after Veronica breaks up with him, so Dick invites two girls over to cheer him up, but Logan has to babysit an eleven-year-old girl instead. Keith and Veronica discover that the alibis given by Mindy O'Dell and Professor Landry do not match. Wallace rejoins the Hearst basketball team right before the coach is found dead. His widow hires Keith to investigate the murder and clear her son Josh. When Josh escapes from prison, Veronica is arrested for allegedly being his accomplice.",
+            releaseDate: "February 13, 2007",
+            usViewers: 2.37,
+          },
+          {
+            id: "mars, bars",
+            seasonNumber: 3,
+            episodeNumber: 14,
+            episodeTitle: ["Mars, Bars"],
+            imageUrl: toImage("", "Character image"),
+            director: "Harry Winer",
+            writtenBy: "Story by: Phil Klemmer & John Enbom & Joe Voci; Teleplay by: Phil Klemmer & John Enbom",
+            plot: "Without any evidence to hold her, Sheriff Lamb releases Veronica from jail. Keith learns that the coach's wife hired Vinnie Van Lowe to find out if her husband was having an affair, while Josh makes contact with Veronica and insists that he is being framed for his father's murder. Logan joins Mac and Parker on a Valentine's Day scavenger hunt, and draws closer to Parker. Lamb attempts to apprehend a suspect without waiting for backup, and is killed.",
+            releaseDate: "February 20, 2007",
+            usViewers: 2.27,
+          },
+          {
+            id: "papa's cabin",
+            seasonNumber: 3,
+            episodeNumber: 15,
+            episodeTitle: ["Papa's Cabin"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Fields",
+            writtenBy: "John Enbom",
+            plot: "Keith, again appointed sheriff after Lamb's death, interrogates Mindy O'Dell, who reveals that the third man in her hotel room the night of the Dean's murder was Dean O'Dell himself. Veronica and Tim set out to prove Professor Landry's innocence, and Veronica ends up uncovering the real murderer.",
+            releaseDate: "February 27, 2007",
+            usViewers: 2.66,
+          },
+          {
+            id: "un-american graffiti",
+            seasonNumber: 3,
+            episodeNumber: 16,
+            episodeTitle: ["Un-American Graffiti"],
+            imageUrl: toImage("", "Character image"),
+            director: "John Kretchmer",
+            writtenBy: "Robert Hull",
+            plot: "Veronica is hired by a Middle Eastern restaurant owner to find out who has been vandalizing his family business. When a drunken teenager stumbles from a bar and gets hit by a car, Keith orders his deputies to conduct surprise ID checks. While doing his own surprise search, Keith catches Piz and Wallace using fake IDs provided by Veronica. Logan decides to throw a birthday party for Parker, where Veronica and Piz kiss.",
+            releaseDate: "May 1, 2007",
+            usViewers: 2.35,
+          },
+          {
+            id: "debasement tapes",
+            seasonNumber: 3,
+            episodeNumber: 17,
+            episodeTitle: ["Debasement Tapes"],
+            imageUrl: toImage("", "Character image"),
+            director: "Dan Etheridge",
+            writtenBy: "John Enbom",
+            plot: "Piz escorts aging rock star Desmond Fellows (Paul Rudd guest stars) before a benefit concert for the radio station. When Fellows' irreplaceable backing tapes go missing, Piz recruits Veronica to locate them. Vinnie Van Lowe files to oppose Keith in the special election for sheriff.",
+            releaseDate: "May 8, 2007",
+            usViewers: 1.85,
+          },
+          {
+            id: "i know what you'll do next summer",
+            seasonNumber: 3,
+            episodeNumber: 18,
+            episodeTitle: ["I Know What You'll Do Next Summer"],
+            imageUrl: toImage("", "Character image"),
+            director: "Nick Marck",
+            writtenBy: "Jonathan Moskin & David Mulei",
+            plot: "Veronica passes the Private Investigator license exam, while Piz interviews Apollo Bukenya, an African student at Hearst who wrote a book about his years as an orphan child-soldier. Veronica is hired by an African man to help prove that he is Apollo's father, but her investigation risks exposing Apollo as a fraud. Meanwhile, as the election nears, Keith fights a crime spree in Neptune. Parker consults Veronica for advice about Logan.",
+            releaseDate: "May 15, 2007",
+            usViewers: 2.10,
+          },
+          {
+            id: "weevils wobble but they don't go down",
+            seasonNumber: 3,
+            episodeNumber: 19,
+            episodeTitle: ["Weevils Wobble But They Don't Go Down"],
+            imageUrl: toImage("", "Character image"),
+            director: "Jason Bloom",
+            writtenBy: "Phil Klemmer",
+            plot: "Weevil is arrested for selling fake debit cards, but claims he is being framed and asks Veronica for help. On Piz's radio show, Keith debates Vinnie Van Lowe about the upcoming election, while Dick drunkenly apologizes to Mac for the way he has treated her. Veronica and Piz make up after their argument, and a sex tape of them is posted on the internet. Dick shows the sex tape to Logan who thinks Piz filmed the act without Veronica's knowledge and beats him up at his radio show.",
+            releaseDate: "May 22, 2007",
+            usViewers: 1.78,
+          },
+          {
+            id: "the bitch is back",
+            seasonNumber: 3,
+            episodeNumber: 20,
+            episodeTitle: ["The Bitch Is Back"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Fields",
+            writtenBy: "Rob Thomas & Diane Ruggiero",
+            plot: "Angry that Logan attacked Piz, Veronica tells him to leave her alone. Parker confronts Logan about his continuing feelings for Veronica and breaks up with him, while Piz assures Veronica that he had nothing to do with the sex video. Veronica, with Weevil's help, investigates how the tape originated and discovers Jake Kane is linked to The Castle and pays him a visit. Logan apologizes to Veronica for attacking Piz and beats up the real culprit in the cafeteria after which he apologizes to Piz.",
+            releaseDate: "May 22, 2007",
+            usViewers: 2.15,
+          },
+        ]
       },
       {
-        id: "veronica-March -season-4",
+        id: "veronica-mars-season-4",
         seasonNumber: 4,
         premiereDate:  "July 19, 2019" ,
         premiereEpisode: "Spring Break Forever",
@@ -24689,29 +25926,119 @@ tags: ["Mystery", "Crime", "Teen drama", "Drama"],
         posterUrl:
           toImage("https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185042_b_v8_ac.jpg", "Poster image"),
         episodeCount: 8,
+        episodeBreakdown: [
+          {
+            id: "spring break forever",
+            seasonNumber: 4,
+            episodeNumber: 1,
+            episodeTitle: ["Spring Break Forever"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Lehmann",
+            writtenBy: "Rob Thomas",
+            plot: "Panic spreads throughout Neptune when a bomb goes off during spring break; the wealthy family of one of the bombing's victims hires Veronica and Keith to find out who is responsible.",
+            releaseDate: "July 19, 2019",
+          },
+          {
+            id: "chino and the man",
+            seasonNumber: 4,
+            episodeNumber: 2,
+            episodeTitle: ["Chino and the Man"],
+            imageUrl: toImage("", "Character image"),
+            director: "Michael Fields",
+            writtenBy: "Diane Ruggiero-Wright",
+            plot: "Police Chief Langdon is put on edge when Veronica and Keith begin their investigation into the bombing. Plus, Penn goes public with a wild theory about the bomber's identity and local teen Matty Ross starts her own hunt for her father's killer.",
+            releaseDate: "July 19, 2019",
+          },
+          {
+            id: "keep-calm-and-party-on",
+            seasonNumber: 4,
+            episodeNumber: 3,
+            episodeTitle: ["Keep Calm and Party On"],
+            imageUrl: toImage("", "Character image"),
+            director: "Joaquin Sedillo",
+            writtenBy: "Heather V. Regnier",
+            plot: "Veronica and Keith's client, Daniel Maloof, makes a shocking confession; Langdon closes in on her top suspect; Veronica and Matty join forces as the entire investigation is flipped on its head.",
+            releaseDate: "July 19, 2019",
+          },
+          {
+            id: "heads-you-lose",
+            seasonNumber: 4,
+            episodeNumber: 4,
+            episodeTitle: ["Heads You Lose"],
+            imageUrl: toImage("", "Character image"),
+            director: "Rachel Goldberg",
+            writtenBy: "David Walpert",
+            plot: "Convinced that the bomber is still at large, Veronica visits Chino to learn more about Clyde and Big Dick; Mayor Dobbins' request for help from the FBI brings an old flame to Neptune; Veronica confronts her mugger.",
+            releaseDate: "July 19, 2019",
+          },
+          {
+            id: "losing-streak",
+            seasonNumber: 4,
+            episodeNumber: 5,
+            episodeTitle: ["Losing Streak"],
+            imageUrl: toImage("", "Character image"),
+            director: "Scott Winant",
+            writtenBy: "David Walpert",
+            plot: "Veronica discovers that Keith has been hiding something scary from her; the real reason for Penn's latest theory on the bomber comes to light; Veronica loses confidence in new friend Nicole, owner of Comrade Quacks.",
+            releaseDate: "July 19, 2019",
+          },
+          {
+            id: "entering-a-world-of-pain",
+            seasonNumber: 4,
+            episodeNumber: 6,
+            episodeTitle: ["Entering a World of Pain"],
+            imageUrl: toImage("", "Character image"),
+            director: "Tessa Blake",
+            writtenBy: "Kareem Abdul-Jabbar & Raymond Obstfeld",
+            plot: "As Veronica learns more about Nicole's past, her suspicions deepen; a frantic phone call from Paris leads to a search for Matty; Veronica unwittingly does legwork for Leo.",
+            releaseDate: "July 19, 2019",
+          },
+          {
+            id: "gods-of-war",
+            seasonNumber: 4,
+            episodeNumber: 7,
+            episodeTitle: ["Gods of War"],
+            imageUrl: toImage("", "Character image"),
+            director: "Amanda Marsalis",
+            writtenBy: "Diane Ruggiero-Wright & Heather V. Renier",
+            plot: "Veronica debates whether to come clean to Nicole; Veronica's fidelity is tested; Veronica and Keith discover that they aren't the only ones who believe they have found the bomber; a surprising potential client tries to hire Mars Investigations.",
+            releaseDate: "July 19, 2019",
+          },
+          {
+            id: "years-continents-bloodshed",
+            seasonNumber: 4,
+            episodeNumber: 8,
+            episodeTitle: ["Years, Continents, Bloodshed"],
+            imageUrl: toImage("", "Character image"),
+            director: "Scott Winant",
+            writtenBy: "Rob Thomas",
+            plot: "Veronica and Keith follow a new lead -- and discover another victim; Matty follows her own instincts, landing herself dangerously close to a killer; Veronica has a tragic epiphany as the clock continues ticking.",
+            releaseDate: "July 19, 2019",
+          },
+        ]
       },
     ],
     soundtrack: [
       {
-        id: "veronica-March -season-1-soundtrack",
+        id: "veronica-mars -season-1-soundtrack",
         type: "soundtrack",
         noImage: true,
         noSeason: 1
       },
       {
-        id: "veronica-March -season-2-soundtrack",
+        id: "veronica-mars -season-2-soundtrack",
         type: "soundtrack",
         noImage: true,
         noSeason: 2
       },
       {
-        id: "veronica-March -season-3-soundtrack",
+        id: "veronica-mars -season-3-soundtrack",
         type: "soundtrack",
         noImage: true,
         noSeason: 3
       },
       {
-        id: "veronica-March -season-4-soundtrack",
+        id: "veronica-mars -season-4-soundtrack",
         type: "soundtrack",
         noImage: true,
         noSeason: 4
