@@ -106,12 +106,64 @@ import {
   TreyAtwood_ID
 } from "../helpers/drama/oc";
 import { generateId } from "@/app/functions/generateID";
-import { Alex_Name, Anna_Name, Brian_Name, Chase_Name, Cindy_Name, Cook_Name, DanielAttias_Name, Eli_Name, Graham_Name, Jackie_Name, JoshSchwartz_Name, Julie_Name, Keith_Name, Lee_Name, Logan_Name, Luke_Name, Parker_Name, REMArtist, Seth_Name, Sharon_Name, Taylor_Name, Veronica_Name, Wood_Name } from "../helpers/commonPeople";
-import { generatePrime } from "crypto";
+import { 
+  Aaron_Name, Alex_Name, Anna_Name, AlysonHannigan_Name,
+  Brian_Name, 
+  Charlie_Name, Chase_Name, Cindy_Name, Cook_Name, 
+  DanielAttias_Name, 
+  Eli_Name, 
+  Graham_Name, 
+  Jackie_Name, Jake_Name, JoshSchwartz_Name, Julie_Name, 
+  Keith_Name, Kendall_Name, 
+  Lee_Name, Logan_Name, Luke_Name, Lynn_Name, 
+  Parker_Name, 
+  REMArtist, 
+  Seth_Name, Sharon_Name, Stone_Name, 
+  Taylor_Name, Trina_Name, 
+  Veronica_Name, 
+  Wood_Name, 
+  Lilly_Name,
+  Duncan_Name,
+  Rebecca_Name,
+  James_Name
+} from "../helpers/commonPeople";
 import { generateLabel } from "@/app/functions/generateLabel";
 import { AmberVallone_FullName, AmberVallone_ID, AngelaChase_FullName, AngelaChase_ID, BrianKrakow_FullName, BrianKrakow_ID, BrianKrakow_LastName, CamilleCherski_FullName, CamilleCherski_ID, ChuckWood_FullName, ChuckWood_ID, DanielleChase_FirstName, DanielleChase_FullName, DanielleChase_ID, GrahamChase_FullName, GrahamChase_ID, JordanCatalano_FirstName, JordanCatalano_FullName, JordanCatalano_ID, JordanCatalano_LastName, KyleVinnovich_FullName, KyleVinnovich_ID, MrKatimski_FullName, MrKatimski_ID, mscl_Title, NeilChase_FullName, NeilChase_ID, PattyChase_FullName, PattyChase_ID, RayanneGraff_FirstName, RayanneGraff_FullName, RayanneGraff_ID, RayanneGraff_LastName, RickieVasquez_FullName, RickieVasquez_ID, SharonCherski_FullName, SharonCherski_ID, SharonCherski_LastName, VivianWood_FullName, VivianWood_ID } from "../helpers/drama/my-so-called-life";
 import { bhReboot_Title } from "../helpers/drama/90210/bh-reboot";
-import { BeaverCasablancas_ID, Casablancas_Name, DickCasablancas_FirstName, DickCasablancas_ID, DonLamb_FirstName, DonLamb_ID, DonLamb_LastName, EliNavarro_ID, EliNavarro_LastName, GiaGoodman_FirstName, GiaGoodman_ID, GiaGoodman_LastName, JackieCook_ID, KeithMars_ID, LoganEcholls_ID, LoganEcholls_LastName, MacMackenzie_ID, MacMackenzie_LastName, ParkerLee_ID, Piz_FirstName, Piz_ID, Piz_LastName } from "../helpers/drama/veronicamars";
+import { 
+  BeaverCasablancas_ID, Casablancas_Name, DickCasablancas_FirstName, DickCasablancas_ID, 
+  DonLamb_FirstName, DonLamb_ID, DonLamb_LastName, 
+  EliNavarro_ID, EliNavarro_LastName, 
+  GiaGoodman_FirstName, GiaGoodman_ID, GiaGoodman_LastName, 
+  JackieCook_ID, 
+  KeithMars_FullName, KeithMars_ID, 
+  LoganEcholls_ID, Echolls_Name, 
+  MacMackenzie_ID, MacMackenzie_LastName, 
+  ParkerLee_ID, 
+  Piz_FirstName, Piz_ID, Piz_LastName, 
+  VeronicaMars_Label, VeronicaMarsChar_ID, 
+  Kane_Name, Mars_Name, 
+  DickCasablancas_FullName, KendallCasablancas_ID, RichardCasablancas_ID, RichardCasablancas_FullName, 
+  vmS2Ep1, vmS2Ep2, 
+  vmS3Ep1, 
+  vmS4Ep8,
+  AaronEcholls_FullName, TrinaEcholls_ID, TrinaEcholls_FullName, 
+  WallaceFennel_ID, WallaceFennel_FullName, WallaceFennel_FirstName, WallaceFennel_LastName,
+  LillyKane_ID, LillyKane_FullName, 
+  EliNavarro_FullName, 
+  LoganEcholls_FullName, 
+  DuncanKane_ID,
+  LynnEcholls_FullName,
+  ParkerLee_FullName,
+  DuncanKane_FullName,
+  JackieCook_FullName,
+  BeaverCasablancas_FullName,
+  LianneMars_ID,
+  LianneMars_FullName,
+  JakeKane_ID,
+  JakeKane_FullName,
+  CelesteKane_ID,
+  CelesteKane_FullName, } from "../helpers/drama/veronicamars";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -5957,7 +6009,7 @@ export const dramaSeries: Show[] = [
       },
       {
         id: "jake-hanson",
-        firstName: "Jake",
+        firstName: Jake_Name,
         lastName: "Hanson",	
         imageUrl: toImage("https://i.pinimg.com/236x/7d/43/52/7d4352253c7ec1e045cb1f8b31aa2298.jpg", "Character image"),
         actor: "Grant Show	",	
@@ -18222,7 +18274,7 @@ tags: ["Musical", "Comedy-drama", "Teen drama"],
       },
       {
         id: "jake-puckerman",
-        firstName: "Jake",
+        firstName: Jake_Name,
         lastName: "Puckerman",
         actor: "Jacob Artist",
         imageUrl: toImage("/images/jake.webp", "Character image"),
@@ -20347,7 +20399,7 @@ tags: ["Teen drama", "Drama"],
       {
         id: "peter-stone",
         firstName: "Peter",
-        lastName: "Stone",
+        lastName: Stone_Name,
         actor: "Jamie Johnston",
         imageUrl: toImage("https://lanateramae.com/wp-content/uploads/2021/03/degrassi-peter-screenshot.png?w=1024", "Character image"),
         promo: true,
@@ -20696,7 +20748,7 @@ tags: ["Teen drama", "Drama"],
         actor: "Justin Kelly",
         imageUrl: toImage("https://i.pinimg.com/736x/01/97/f7/0197f7f30099140f30b893f909eac3ef.jpg", "Character image"),
         promo: true,
-        nickname: ["Jake"],
+        nickname: [Jake_Name],
         classOf: "2013",
         goesByNickname: true,
       },
@@ -21613,7 +21665,7 @@ tags: ["Supernatural", "Teen drama", "Horror", "Comedy-drama"],
         id: "willow-rosenberg",
         firstName: "Willow",
         lastName: "Rosenberg",
-        actor: "Alyson Hannigan",
+        actor: AlysonHannigan_Name,
         imageUrl: toImage("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkDNvjXjrcM4F4YUpFM83fJqPaqUQKvKI0gkZs9Tyy6F1hzqhfxhwBhd8TaPPlw7p6UTKEboQgiGlS07lZf_Gz9gkBqRn_YJGE_5drga9U-6xkRXusN8VdZ2h_4ssc0CHPh1oFi5JjC-8Y/s1600/WillowFeatured.jpg", "Character image"),
         posterUrl:  toImage("https://ucarecdn.com/2df32aec-57cb-427d-b66c-f81cb957663f/-/crop/320x320/60,0/-/preview/-/progressive/yes/-/format/auto/", "Poster image"),
         promo: true,
@@ -24597,10 +24649,37 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
     numberOfEpisodes: 72,
     mainCharacters: [
       {
-        id: "veronica-Mars ",
+        id: VeronicaMarsChar_ID,
         firstName: Veronica_Name,
-        lastName: "Mars",
+        lastName: Mars_Name,
         gender: "F",
+        minorRelationships: [
+             {
+                name: "Hunter Scott",
+                type: "Family",
+                typeOfFamily: "Biological",
+                half: "Maternal",
+                family: "Sibling",
+                gender: "M",
+             },
+             {
+                name: "Aurora Scott",
+                type: "Family",
+                typeOfFamily: "Biological",
+                half: "Maternal",
+                family: "Sibling",
+                gender: "M",
+             },
+             {
+                name: "Madeline Reynolds",
+                type: "Family",
+                typeOfFamily: "Biological",
+                family: "Grandparent/Grandchild",
+                gender: "M",
+                older: true
+             },
+             
+        ],
         residence: [
           {
             place: "Neptune, California",
@@ -24675,10 +24754,59 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         promo: true,
       },
       {
-        id: "wallace-fennel",
-        firstName: "Wallace",
-        lastName: "Fennel",
+        id: WallaceFennel_ID,
+        firstName: WallaceFennel_FirstName,
+        lastName: WallaceFennel_LastName,
         gender: "M",
+        minorRelationships: [
+          // Family
+            {
+              name: "Alicia " + WallaceFennel_LastName,
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: true,
+              gender: "F"
+            },
+            {
+              name: "Hank " + WallaceFennel_LastName,
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: true,
+              gender: "M"
+            },
+            {
+              name: "Darell " + WallaceFennel_LastName,
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Sibling",
+              half: "Paternal",
+              gender: "M"
+            },
+            {
+              name: "Noah " + WallaceFennel_LastName,
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: false,
+              gender: "M"
+            },
+          
+          // Romances
+            {
+              name: "Shae " + WallaceFennel_LastName,
+              type: "Romantic",
+              romantic: "Wife/Husband",
+              gender: "F"
+            },
+            {
+              name: "Jane Kuhne",
+              type: "Romantic",
+              romantic: "Ex-Boyfriend/Ex-Girlfriend",
+              gender: "F"
+            },
+        ],
         residence: [
           {
             place: "Neptune, California",
@@ -24727,8 +24855,8 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
       },
       {
         id: "duncan-kane",
-        firstName: "Duncan",
-        lastName: "Kane",
+        firstName: Duncan_Name,
+        lastName: Kane_Name,
         gender: "M",
         residence: [
           {
@@ -24759,7 +24887,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
       {
         id: LoganEcholls_ID,
         firstName: Logan_Name,
-        lastName: LoganEcholls_LastName,
+        lastName: Echolls_Name,
         gender: "M",
         status: "Deceased",
         causeOfDeath: "Explosion",
@@ -24847,8 +24975,28 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
       {
         id: KeithMars_ID,
         firstName: Keith_Name,
-        lastName: "Mars",
+        lastName: Mars_Name,
         gender: "M",
+        minorRelationships: [
+          {
+            name: generateLabel(Rebecca_Name, James_Name),
+            type: "Romantic",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            gender: "F",
+          },
+          {
+            name: generateLabel("Alicia", WallaceFennel_LastName),
+            type: "Romantic",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            gender: "F"
+          },
+          {
+            name: generateLabel("Harmony", Chase_Name),
+            type: "Romantic",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            gender: "F"
+          },
+        ],
         residence: [
           {
             place: "Neptune, California",
@@ -24877,7 +25025,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
           }
         ],
         actor: "Enrico Colantoni",
-        imageUrl: toImage("https://static.wikia.nocookie.net/veronicaMarch /images/4/47/ReKeith.png/revision/latest/smart/width/250/height/250?cb=20140420054713", "Character image"),
+        imageUrl: toImage("https://static.wikia.nocookie.net/veronica-mars/images/4/47/ReKeith.png/revision/latest/smart/width/250/height/250?cb=20140420054713", "Character image"),
         posterUrl:  toImage("https://media1.popsugar-assets.com/files/thumbor/-Bwnl2wttjvUVNF364RlE6p2lQI=/fit-in/792x1151/filters:format_auto():upscale()/2014/03/06/907/n/1922283/15c8518efbe5c1bf_veronica-mars -photoshoots-veronica-mars -9575201-950-1381.jpg", "Poster image"),
         promo: true,
       },
@@ -25095,6 +25243,881 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
          gender: "M",
          actor: "Chris Lowell",
        },
+    ],
+    recurring: [
+      {
+        id: generateId(Kendall_Name + " " + Casablancas_Name),
+        firstName: Kendall_Name,
+        lastName: Casablancas_Name,
+        status: "Deceased",
+        causeOfDeath: "Shot",
+        occupation: [
+          {
+            title: "Con Artist",
+            hasEnded: true
+          },
+          {
+            title: "Trophy Wife",
+            hasEnded: true
+          },
+        ],
+        firstEpisode: vmS2Ep1 ,
+        lastEpisode: vmS3Ep1,
+        gender: "F",
+        actor: "Charisma Carpenter"
+      },
+      {
+        id: generateId("Richard " + Casablancas_Name),
+        firstName: "Richard",
+        lastName: Casablancas_Name,
+        status: "Deceased",
+        causeOfDeath: "Murder",
+        dateOfDeath: "2018",
+        minorRelationships: [
+          {
+            id: generateId("Sadie ", Casablancas_Name),
+            name: "Sadie ", Casablancas_Name,
+            type: "Romantic",
+            romantic: "Ex-Wife/Ex-Husband",
+          },
+          {
+            id: generateId("Betina ", Casablancas_Name),
+            name: "Betina ", Casablancas_Name,
+            type: "Romantic",
+            romantic: "Ex-Wife/Ex-Husband",
+          },
+        ],
+        occupation: [
+          {
+            title: "C.E.O",
+            place: Casablancas_Name + " Enterprises",
+            started: "Prior to 2004",
+            ended: "2019",
+            hasEnded: true,
+          }
+        ],
+        firstEpisode: vmS2Ep2 ,
+        lastEpisode: vmS4Ep8,
+        actor: "David Starzyk",
+      },
+      {
+        id: generateId("Terrence " + Cook_Name),
+        firstName: "Terrence",
+        lastName: Cook_Name,
+        minorRelationships: [
+          {
+            name: "Jackie's mother",
+            type: "Romantic",
+            romantic: "Hook-Up",            
+          },
+          {
+            name: "Mrs. Dumas",
+            type: "Romantic",
+            romantic: "Affair"
+          },
+        ],
+        occupation: [
+          {
+            title: "Professional Basketball Player",
+            hasEnded:false,
+          },
+        ],
+        firstEpisode: vmS2Ep1,
+        lastEpisode: vmS2Ep2,
+        actor: "Jeffrey D. Sams"
+
+       },
+      {
+         id: generateId(Trina_Name + " " + Echolls_Name),
+         firstName: Trina_Name,
+         lastName: Echolls_Name,
+         minorRelationships: [
+          {
+            name: "Mary Mooney",
+            type: "Family",
+            typeOfFamily: "Biological",
+            adopted: true,
+            family: "Parent/Child",
+            older: true,
+            gender: "F"
+          },
+          {
+            name: "Alan Morehead",
+            type: "Family",
+            typeOfFamily: "Biological",
+            adopted: true,
+            family: "Parent/Child",
+            older: true,
+            gender: "M"
+          },
+          {
+            name: "Dylan Goran",
+            type: "Romantic",
+            romantic: "Girlfriend/Boyfriend",
+            gender: "M"
+          },
+         ],
+         gender: "F",
+         actor: AlysonHannigan_Name
+      },
+      {
+        id: generateId(Aaron_Name + " " + Echolls_Name),
+        firstName: Aaron_Name,
+        lastName: Echolls_Name
+      },
+      {
+        id: generateId(Lynn_Name + " " + Echolls_Name),
+        firstName: Lynn_Name,
+        lastName: Echolls_Name
+      },
+      {
+        id: generateId(Trina_Name + " " + Echolls_Name),
+        firstName: "Trina",
+        lastName: Echolls_Name
+      },
+      {
+        id: generateId(Jake_Name + " " + Kane_Name),
+        firstName: Jake_Name,
+        lastName: Kane_Name
+      },
+      {
+        id: generateId("Celeste " + Kane_Name),
+        firstName: "Celeste",
+        lastName: Kane_Name
+      },
+      {
+        id: generateId(Lilly_Name, Kane_Name),
+        firstName: Lilly_Name,
+        lastName: Kane_Name
+      },
+      {
+        id: generateId("Lianne "),
+        firstName: "Lianne",
+        lastName: Mars_Name
+      },
+      {
+        id: generateId("Charlie Stone"),
+        firstName: Charlie_Name,
+        lastName: Stone_Name
+      },
+      {
+        id: generateId("Nathan Woods"),
+        firstName: "Nathan",
+        lastName: "Woods"
+      },
+      {
+        id: generateId("Claudia Navarro"),
+        firstName: "Claudia",
+        lastName: "Navarro"
+      },
+      {
+        id: generateId("Amalia Maloof"),
+        firstName: "Amalia",
+        lastName: "Maloof"
+      },
+      {
+        id: generateId("Alex Maloof"),
+        firstName: Alex_Name,
+        lastName: "Maloof"
+      },
+      {
+        id: generateId("Steve Batando"),
+        firstName: "Steve",
+        lastName: "Batando"
+      },
+      {
+        id: generateId("Harmony " + Chase_Name),
+        firstName: "Harmony",
+        lastName: Chase_Name
+      },
+      {
+        id: generateId("Leo D'Amato"),
+        firstName: "Leo",
+        lastName: "D'Amato"
+      },
+      {
+        id: generateId("Liam Fitzpatrick"),
+        firstName: "Liam",
+        lastName: "Fitzpatrick"
+      },
+      {
+        id: generateId("Woody Goodman"),
+        firstName: "Woody",
+        lastName: "Goodman"
+      },
+     {
+        id: generateId("Tom Griffith"),
+        firstName: "Tom",
+        lastName: "Griffith"
+      },
+      {
+        id: generateId("Abel Koontz"),
+        firstName: "Abel",
+        lastName: "Koontz"
+      },
+      {
+        id: generateId("Cliff McCormack"),
+        firstName: "Cliff",
+        lastName: "McCormack"
+      },
+      {
+        id: generateId("Mindy O'Dell"),
+        firstName: "Mindy",
+        lastName: "O'Dell"
+      },
+      {
+        id: generateId("Vinnie Van Lowe"),
+        firstName: "Vinnie",
+        lastName: "Van Lowe"
+      },
+      {
+        id: generateId("Clarence Weidman"),
+        firstName: "Clarence",
+        lastName: "Weidman"
+      },
+      {
+        id: generateId("Penn Epner"),
+        firstName: "Penn",
+        lastName: "Epner"
+      },
+      {
+        id: generateId("Nicole Malloy"),
+        firstName: "Nicole",
+        lastName: "Malloy"
+      },
+      {
+        id: generateId("Clyde Pickett"),
+        firstName: "Clyde",
+        lastName: "Pickett"
+      },
+      {
+        id: generateId("Marcia Langdon"),
+        firstName: "Marcia",
+        lastName: "Langdon"
+      },
+    ],
+    relationships: [
+      // Veronica 
+        // Family
+          // Immediate
+           {
+             id: generateId("Veronica and Keith"),
+             type: "Family",
+             family: "Parent/Child",
+             characters: [
+               {
+                 content: {
+                    id: VeronicaMarsChar_ID, 
+                    label: VeronicaMars_Label,
+                    gender: "F",
+                   },
+                 older: false
+               },
+               {
+                 content: {
+                    id: KeithMars_ID, 
+                    label: KeithMars_FullName,
+                    gender: "M",
+                   },
+                 older: true
+               },
+             ],
+           },
+           {
+             id: generateId("Veronica and Lianne"),
+             type: "Family",
+             family: "Parent/Child",
+             characters: [
+               {
+                 content: {
+                    id: VeronicaMarsChar_ID, 
+                    label: VeronicaMars_Label,
+                    gender: "F",
+                   },
+                 older: false
+               },
+               {
+                 content: {
+                    id: generateId("Lianne ", Mars_Name), 
+                    label: "Lianne ", Mars_Name,
+                    gender: "F",
+                   },
+                 older: true
+               },
+             ],
+           },
+
+         // In Laws 
+           {
+             id: generateId("Veronica and Aaron"),
+             type: "Family",
+             typeOfFamily: "In-Law",
+             family: "Parent/Child",
+             characters: [
+               {
+                 content: {
+                    id: VeronicaMarsChar_ID, 
+                    label: VeronicaMars_Label,
+                    gender: "F",
+                   },
+                 older: false
+               },
+               {
+                 content: {
+                    id: generateId(Aaron_Name, Echolls_Name), 
+                    label: AaronEcholls_FullName,
+                    gender: "M",
+                   },
+                 older: true
+               },
+             ],
+           },
+           {
+             id: generateId("Veronica and Lynn"),
+             type: "Family",
+             typeOfFamily: "In-Law",
+             family: "Parent/Child",
+             characters: [
+               {
+                 content: {
+                    id: VeronicaMarsChar_ID, 
+                    label: VeronicaMars_Label,
+                    gender: "F",
+                   },
+                 older: false
+               },
+               {
+                 content: {
+                    id: generateId(Lynn_Name, Echolls_Name), 
+                    label: LynnEcholls_FullName,
+                    gender: "F",
+                   },
+                 older: true
+               },
+             ],
+           },
+           {
+             id: generateId("Veronica and Trina"),
+             type: "Family",
+             typeOfFamily: "In-Law",
+             family: "Sibling",
+             adopted: true,
+             characters: [
+               {
+                 content: {
+                    id: VeronicaMarsChar_ID, 
+                    label: VeronicaMars_Label,
+                    gender: "F",
+                   },
+               },
+               {
+                 content: {
+                    id: TrinaEcholls_ID, 
+                    label: TrinaEcholls_FullName,
+                    gender: "F",
+                   },
+               },
+             ],
+           },
+           {
+             id: generateId("Veronica and Charlie"),
+             type: "Family",
+             typeOfFamily: "In-Law",
+             family: "Sibling",
+             characters: [
+               {
+                 content: {
+                    id: VeronicaMarsChar_ID, 
+                    label: VeronicaMars_Label,
+                    gender: "F",
+                 },
+               },
+               {
+                 content: {
+                    id: generateId(Charlie_Name, Stone_Name ), 
+                    label: Charlie_Name + " " + Stone_Name,
+                    gender: "M",
+                   },
+               },
+             ],
+           },
+
+        // Friendships
+          {
+            id: generateId("Veronica and Wallace"),
+            type: "Friendship",
+            kindOfFriendship: "Best Friend",
+            characters: [
+              {
+                content: {
+                   id: VeronicaMarsChar_ID, 
+                   label: VeronicaMars_Label,
+                   gender: "F",
+                  },
+              },
+              {
+                content: {
+                   id: WallaceFennel_ID, 
+                   label: WallaceFennel_FullName,
+                   gender: "M",
+                  },
+              },
+            ],
+          },
+          {
+            id: generateId("Veronica and Lilly"),
+            type: "Friendship",
+            kindOfFriendship: "Best Friend",
+            characters: [
+              {
+                content: {
+                   id: VeronicaMarsChar_ID, 
+                   label: VeronicaMars_Label,
+                   gender: "F",
+                  },
+              },
+              {
+                content: {
+                   id: LillyKane_ID, 
+                   label: LillyKane_FullName,
+                   gender: "F",
+                  },
+              },
+            ],
+          },
+          {
+            id: generateId("Veronica and Eli"),
+            type: "Friendship",
+            kindOfFriendship: "Close",
+            characters: [
+              {
+                content: {
+                   id: VeronicaMarsChar_ID, 
+                   label: VeronicaMars_Label,
+                   gender: "F",
+                  },
+              },
+              {
+                content: {
+                   id: EliNavarro_ID, 
+                   label: EliNavarro_FullName,
+                   gender: "M",
+                  },
+              },
+            ],
+          },
+          {
+            id: generateId("Veronica and Dick"),
+            type: "Friendship",
+            kindOfFriendship: "Close",
+            characters: [
+              {
+                content: {
+                   id: VeronicaMarsChar_ID, 
+                   label: VeronicaMars_Label,
+                   gender: "F",
+                  },
+              },
+              {
+                content: {
+                   id: DickCasablancas_ID, 
+                   label: DickCasablancas_FullName,
+                   gender: "M",
+                  },
+              },
+            ],
+          },
+          {
+            id: generateId("Veronica and Parker"),
+            type: "Friendship",
+            kindOfFriendship: "Close",
+            characters: [
+              {
+                content: {
+                   id: VeronicaMarsChar_ID, 
+                   label: VeronicaMars_Label,
+                   gender: "F",
+                  },
+              },
+              {
+                content: {
+                   id: ParkerLee_ID, 
+                   label: ParkerLee_FullName,
+                   gender: "F",
+                  },
+              },
+            ],
+          },
+
+        // Romances
+          {
+              id: generateId("Veronica and Logan"),
+              type: "Romantic",
+              romantic: "Wife/Husband",
+              characters: [
+                {
+                  content: {
+                     id: VeronicaMarsChar_ID, 
+                     label: VeronicaMars_Label,
+                     gender: "F",
+                    },
+                },
+                {
+                  content: {
+                     id: LoganEcholls_ID, 
+                     label: LoganEcholls_FullName,
+                     gender: "M",
+                  },
+                },
+              ],
+            },
+            {
+              id: generateId("Veronica and Duncan"),
+              type: "Romantic",
+              romantic: "Ex-Boyfriend/Ex-Girlfriend",
+              characters: [
+                {
+                  content: {
+                     id: VeronicaMarsChar_ID, 
+                     label: VeronicaMars_Label,
+                     gender: "F",
+                    },
+                },
+                {
+                  content: {
+                     id: DuncanKane_ID, 
+                     label: DuncanKane_FullName,
+                     gender: "M",
+                  },
+                },
+              ],
+            },
+            {
+              id: generateId("Veronica and Piz"),
+              type: "Romantic",
+              romantic: "Ex-Boyfriend/Ex-Girlfriend",
+              characters: [
+                {
+                  content: {
+                     id: VeronicaMarsChar_ID, 
+                     label: VeronicaMars_Label,
+                     gender: "F",
+                    },
+                },
+                {
+                  content: {
+                     id: Piz_ID, 
+                     label: generateLabel("Piz", Piz_LastName),
+                     gender: "M",
+                  },
+                },
+              ],
+            },
+
+      // Keith 
+        // Romances
+          {
+            id: generateId("Keith and Liannne"),
+            type: "Romantic",
+            romantic: "Ex-Wife/Ex-Husband",
+            characters: [
+              {
+                content: {
+                  id:KeithMars_ID,
+                  label: KeithMars_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: LianneMars_ID,
+                  label: LianneMars_FullName,
+                  gender: "F"
+                },
+              },
+            ],
+          },
+      // Wallace
+        // Friendships
+         {
+            id: generateId("Wallace and Logan"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                   id: WallaceFennel_ID, 
+                   label: WallaceFennel_FullName,
+                   gender: "M",
+                  },
+              },
+              {
+                content: {
+                   id: LoganEcholls_ID, 
+                   label: LoganEcholls_FullName,
+                   gender: "M",
+                  },
+              },
+            ],
+          },
+          {
+            id: generateId("Wallace and Piz"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                   id: WallaceFennel_ID, 
+                   label: WallaceFennel_FullName,
+                   gender: "M",
+                  },
+              },
+              {
+                content: {
+                   id: Piz_ID, 
+                   label: generateId("Piz ", Piz_LastName),
+                   gender: "M",
+                  },
+              },
+            ],
+          },
+          {
+            id: generateId("Wallace and Keith"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                   id: WallaceFennel_ID, 
+                   label: WallaceFennel_FullName,
+                   gender: "M",
+                  },
+              },
+              {
+                content: {
+                   id: KeithMars_ID, 
+                   label: KeithMars_FullName,
+                   gender: "M",
+                  },
+              },
+            ],
+          },
+
+        // Romances
+          {
+            id: generateId("Wallace and Jackie"),
+            type: "Romance",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            characters: [
+              {
+                content: {
+                   id: WallaceFennel_ID, 
+                   label: WallaceFennel_FullName,
+                   gender: "M",
+                  },
+              },
+              {
+                content: {
+                   id: JackieCook_ID, 
+                   label: JackieCook_FullName,
+                   gender: "F",
+                  },
+              },
+            ],
+          },
+
+
+      // Duncan
+        // Family
+           {
+            id: generateId("Duncan and Jake"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                   id: DuncanKane_ID, 
+                   label: DuncanKane_FullName,
+                   gender: "M",
+                  },
+                  older: false
+              },
+              {
+                content: {
+                   id: JakeKane_ID, 
+                   label: JakeKane_FullName,
+                   gender: "M",
+                  },
+                  older: true
+              },
+            ],
+          },
+          {
+            id: generateId("Duncan and Celeste"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                   id: DuncanKane_ID, 
+                   label: DuncanKane_FullName,
+                   gender: "M",
+                  },
+                  older: false
+              },
+              {
+                content: {
+                   id: CelesteKane_ID, 
+                   label: CelesteKane_FullName,
+                   gender: "F",
+                  },
+                  older: true
+              },
+            ],
+          },
+           {
+            id: generateId("Duncan and Lilly"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Sibling",
+            characters: [
+              {
+                content: {
+                   id: DuncanKane_ID, 
+                   label: DuncanKane_FullName,
+                   gender: "M",
+                  },
+              },
+              {
+                content: {
+                   id: LillyKane_ID, 
+                   label: LillyKane_FullName,
+                   gender: "M",
+                  },
+              },
+            ],
+          },
+      // The Casablancas 
+      {
+          id: generateId("Richard and Dick"),
+          type: "Family",
+          family: "Parent/Child",
+          typeOfFamily: "Biological",
+          characters: [
+            {
+              content: {
+                 id: DickCasablancas_ID, 
+                 label: DickCasablancas_FullName,
+                 gender: "M",
+                },
+              older: false
+            },
+            {
+              content: {
+                 id: RichardCasablancas_ID, 
+                 label: RichardCasablancas_FullName,
+                 gender: "M",
+                },
+              older: true
+            },
+          ],
+        },
+        {
+          id: generateId("Richard and Cassidy"),
+          type: "Family",
+          family: "Parent/Child",
+          typeOfFamily: "Biological",
+          characters: [
+            {
+              content: {
+                 id: BeaverCasablancas_ID, 
+                 label: BeaverCasablancas_FullName,
+                 gender: "M",
+                },
+              older: false
+            },
+            {
+              content: {
+                 id: RichardCasablancas_ID, 
+                 label: RichardCasablancas_FullName,
+                 gender: "M",
+                },
+              older: true
+            },
+          ],
+        },
+        {
+          id: generateId("Beaver and Dick"),
+          type: "Family",
+          family: "Sibling",
+          typeOfFamily: "Biological",
+          characters: [
+            {
+              content: {
+                 id: BeaverCasablancas_ID, 
+                 label: BeaverCasablancas_FullName,
+                 gender: "M",
+                },
+              older: false
+            },
+            {
+              content: {
+                 id: DickCasablancas_ID, 
+                 label: DickCasablancas_FullName,
+                 gender: "M",
+                },
+              older: true
+            },
+          ],
+        },
+        {
+          id: generateId("Kendall and Dick"),
+          type: "Family",
+          family: "Parent/Child",
+          typeOfFamily: "Step",
+          characters: [
+            {
+              content: {
+                 id: DickCasablancas_ID, 
+                 label: DickCasablancas_FullName,
+                 gender: "M",
+                },
+              older: false
+            },
+            {
+              content: {
+                 id: KendallCasablancas_ID, 
+                 label: KendallCasablancas_ID,
+                 gender: "F",
+                },
+              older: true
+            },
+          ],
+        },
+        {
+          id: generateId("Kendall and Richard"),
+          type: "Romantic",
+          romantic: "Wife/Husband",
+          characters: [
+            {
+              content: {
+                 id: RichardCasablancas_ID, 
+                 label: RichardCasablancas_FullName,
+                 gender: "M",
+                },
+            },
+            {
+              content: {
+                 id: KendallCasablancas_ID, 
+                 label: KendallCasablancas_ID,
+                 gender: "F",
+              },
+            },
+          ],
+        },
+
     ],
     seasons: [
       {
@@ -25389,7 +26412,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         seasonNumber: 2,
         premiereDate:  "September 28, 2005" ,
         finaleDate:  "May 9, 2006" ,
-        premiereEpisode: "Normal Is the Watchword",
+        premiereEpisode: vmS2Ep1 ,
         finaleEpisode: "Not Pictured",
         title: "Veronica March , Season 2",
         posterUrl:
@@ -25397,10 +26420,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         episodeCount: 22,
         episodeBreakdown: [
           {
-            id: "normal is the watchword",
+            id: vmS2Ep1 ,
             seasonNumber: 2,
             episodeNumber: 1,
-            episodeTitle: ["Normal Is the Watchword"],
+            episodeTitle: [vmS2Ep1 ],
             imageUrl: toImage("", "Character image"),
             director: "John Kretchmer",
             writtenBy: "Rob Thomas",
@@ -25409,10 +26432,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 3.29,
           },
           {
-            id: "driver ed",
+            id: vmS2Ep2 ,
             seasonNumber: 2,
             episodeNumber: 2,
-            episodeTitle: ["Driver Ed"],
+            episodeTitle: [vmS2Ep2 ],
             imageUrl: toImage("", "Character image"),
             director: "Nick Marck",
             writtenBy: "Diane Ruggiero",
@@ -25637,10 +26660,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 1.85,
           },
           {
-            id: "happy go lucky",
+            id: "vmS2Ep2 1",
             seasonNumber: 2,
             episodeNumber: 21,
-            episodeTitle: ["Happy Go Lucky"],
+            episodeTitle: ["vmS2Ep2 1"],
             imageUrl: toImage("", "Character image"),
             director: "Steve Gomer",
             writtenBy: "Diane Ruggiero",
@@ -25667,7 +26690,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         seasonNumber: 3,
         premiereDate:  "2006-10-03" ,
         finaleDate:  "May 22, 2007" ,
-        premiereEpisode: "Welcome Wagon",
+        premiereEpisode: vmS3Ep1,
         finaleEpisode: "The Bitch Is Back",
         title: "Veronica March , Season 3",
         posterUrl:
@@ -25675,10 +26698,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         episodeCount: 20,
         episodeBreakdown: [
           {
-            id: "welcome wagon",
+            id: vmS3Ep1,
             seasonNumber: 3,
             episodeNumber: 1,
-            episodeTitle: ["Welcome Wagon"],
+            episodeTitle: [vmS3Ep1],
             imageUrl: toImage("", "Character image"),
             director: "John Kretchmer",
             writtenBy: "Rob Thomas",
@@ -25921,7 +26944,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         seasonNumber: 4,
         premiereDate:  "July 19, 2019" ,
         premiereEpisode: "Spring Break Forever",
-        finaleEpisode: "Years, Continents, Bloodshed",
+        finaleEpisode: vmS4Ep8,
         title: "Veronica March , Season 4",
         posterUrl:
           toImage("https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185042_b_v8_ac.jpg", "Poster image"),
@@ -26008,7 +27031,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             id: "years-continents-bloodshed",
             seasonNumber: 4,
             episodeNumber: 8,
-            episodeTitle: ["Years, Continents, Bloodshed"],
+            episodeTitle: [vmS4Ep8],
             imageUrl: toImage("", "Character image"),
             director: "Scott Winant",
             writtenBy: "Rob Thomas",
@@ -26021,7 +27044,6 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
     soundtrack: [
       {
         id: "veronica-mars -season-1-soundtrack",
-        type: "soundtrack",
         noImage: true,
         noSeason: 1
       },
@@ -26448,7 +27470,7 @@ tags: ["drama", "Romance", "lgbtq", "school"],
     mainCharacters: [
       {
         id: "charlie-spring",
-        firstName: "Charlie",
+        firstName: Charlie_Name,
         lastName: "Spring",
         actor: "Joe Locke",
         imageUrl:
@@ -26940,7 +27962,7 @@ tags: ["drama", "netflix", "boarding-school", "Romance"],
       },
       {
         id: "charlie-st-george",
-        firstName: "Charlie",
+        firstName: Charlie_Name,
         lastName: "St. George",
         imageUrl:
           toImage("https://static.wikia.nocookie.net/13reasonswhy/images/0/0b/Charlie_St_George.png/revision/latest?cb=20190928123632", "Character image"),
@@ -27928,7 +28950,7 @@ tags: ["drama", "MTV", "School", "Dramedy"],
       },
       {
         id: "jake-rosati",
-        firstName: "Jake",
+        firstName: Jake_Name,
         lastName: "Rosati",
         actor: "Brett Davern",
         imageUrl:
@@ -28521,7 +29543,7 @@ tags: ["drama", "family", "teen-siblings"],
     mainCharacters: [
       {
         id: "charlie-salinger",
-        firstName: "Charlie",
+        firstName: Charlie_Name,
         lastName: "Salinger",
         actor: "Matthew Fox",
         imageUrl:

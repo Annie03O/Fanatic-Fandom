@@ -1,11 +1,17 @@
 import { generateId } from "@/app/functions/generateID";
-import { Cindy_Name, Eli_Name, Keith_Name, Lee_Name, Logan_Name, Parker_Name, Veronica_Name } from "../commonPeople";
+import { Aaron_Name, Celeste_Name, Cindy_Name, Cook_Name, Eli_Name, Jake_Name, Keith_Name, Kendall_Name, Lee_Name, Lilly_Name, Logan_Name, Lynn_Name, Parker_Name, Richard_Name, Trina_Name, Veronica_Name } from "../commonPeople";
 import { generateLabel } from "@/app/functions/generateLabel";
 
-export var VeronicaMars_Label = Veronica_Name + " Mars";
+export var Mars_Name = "Mars";
+
+export var VeronicaMars_Label = Veronica_Name + " " + Mars_Name;
 export var VeronicaMarsShow_ID = generateId(VeronicaMars_Label + " series" );
 
 export var Casablancas_Name = "Casablancas"
+export var Echolls_Name = "Echolls";
+export var Kane_Name = "Kane";
+   
+
 
 // Seasons 
    // Season 1
@@ -36,13 +42,11 @@ export var Casablancas_Name = "Casablancas"
 
     // Duncan
        export var DuncanKane_FirstName = "Duncan";
-       export var DuncanKane_LastName = "Kane";
-       export var DuncanKane_FullName = generateLabel(DuncanKane_FirstName, DuncanKane_LastName);
+       export var DuncanKane_FullName = generateLabel(DuncanKane_FirstName, Kane_Name);
        export var DuncanKane_ID = generateId(DuncanKane_FullName!);
 
     // Logan
-       export var LoganEcholls_LastName = "Echolls";
-       export var LoganEcholls_FullName = generateLabel(Logan_Name, LoganEcholls_LastName);
+       export var LoganEcholls_FullName = generateLabel(Logan_Name, Echolls_Name);
        export var LoganEcholls_ID = generateId(LoganEcholls_FullName!);
 
     // Eli
@@ -51,9 +55,9 @@ export var Casablancas_Name = "Casablancas"
        export var EliNavarro_ID = generateId(EliNavarro_FullName!);
 
     // Keith 
-       export var KeithMars_FullName = Keith_Name + " Mars" 
+       export var KeithMars_FullName = Keith_Name + " " + Mars_Name 
        export var KeithMars_ID = generateId(KeithMars_FullName);
-
+   
     // Dick
        export var DickCasablancas_FirstName = "Dick";
        export var DickCasablancas_FullName = generateLabel(DickCasablancas_FirstName, Casablancas_Name);
@@ -66,8 +70,8 @@ export var Casablancas_Name = "Casablancas"
     
     // Jack 
        export var JackieCook_FirstName = "Jackie";
-       export var JackieCook_LastName = "Kane";
-       export var JackieCook_FullName = generateLabel(DuncanKane_FirstName, DuncanKane_LastName);
+       export var JackieCook_LastName = Cook_Name;
+       export var JackieCook_FullName = generateLabel(DuncanKane_FirstName, Cook_Name);
        export var JackieCook_ID = generateId(DuncanKane_FullName!);
 
     // Mac
@@ -96,3 +100,57 @@ export var Casablancas_Name = "Casablancas"
        export var Piz_LastName = "Piznarski";
        export var Piz_FullName = generateLabel(Piz_FirstName, Piz_LastName);
        export var Piz_ID = generateId(Piz_FullName!);
+
+// Recurring
+    // Lilly
+       export var LillyKane_FullName = generateLabel(Lilly_Name, Kane_Name);
+       export var LillyKane_ID = generateId(LillyKane_FullName!);
+   
+   // Jake
+       export var JakeKane_FullName = generateLabel(Jake_Name, Kane_Name);
+       export var JakeKane_ID = generateId(JakeKane_FullName!);
+
+   // Celeste
+       export var CelesteKane_FullName = generateLabel(Celeste_Name, Kane_Name);
+       export var CelesteKane_ID = generateId(CelesteKane_FullName!);
+
+
+   // Aaron
+       export var AaronEcholls_FullName = generateLabel(Aaron_Name, Echolls_Name);
+       export var AaronEcholls_ID = generateId(AaronEcholls_FullName!);
+
+   // Lynn
+       export var LynnEcholls_FullName = generateLabel(Lynn_Name, Echolls_Name);
+       export var LynnEcholls_ID = generateId(LynnEcholls_FullName!);
+
+   // Trina
+       export var TrinaEcholls_FullName = generateLabel(Trina_Name, Echolls_Name);
+       export var TrinaEcholls_ID = generateId(TrinaEcholls_FullName!);
+
+   // Richard
+       export var RichardCasablancas_FullName = generateLabel(Richard_Name, Casablancas_Name);
+       export var RichardCasablancas_ID = generateId(RichardCasablancas_FullName!);
+    
+   // Kendall
+       export var KendallCasablancas_FullName = generateLabel(Kendall_Name, Casablancas_Name);
+       export var KendallCasablancas_ID = generateId(KendallCasablancas_FullName!);
+
+   // Lianne
+      export var LianneMars_FullName = "Lianne " + Mars_Name;
+      export var LianneMars_ID = generateId(LianneMars_FullName!);
+        
+// Seasons
+   // Season 1
+      export var vmS1Ep15 = "Ruskie Business"
+ 
+   // Season 2
+      export var vmS2Ep1 = "Normal is the Watchword";
+      export var vmS2Ep2 = "Driver Ed"
+      export var vmS2Ep21 = "Happy Go Lucky"
+    
+   // Season 3
+       export var vmS3Ep1 = "Welcome Wagon"
+
+   // Season 4
+
+       export var vmS4Ep8 = "Years, Continents, Bloodshed"

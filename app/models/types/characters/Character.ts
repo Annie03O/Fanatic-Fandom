@@ -13,7 +13,7 @@ export type Character = {
     posterUrl?: Image;
     imageUrl?: Image;
     nickname?: string[]
-    actor?: string | string[];
+    actor: string | string[];
     birthday?: string; 
     status?: "Alive" | "Deceased";
     dateOfDeath?: string;

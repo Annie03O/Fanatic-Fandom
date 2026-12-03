@@ -1,8 +1,14 @@
 import { got_ID, got_Title, gotS1_ID, gotS1Ep3_ID } from "../helpers/fantasy/got";
+import { Image } from "../types/structure/Image";
 import { Show } from "../types/structure/Show";
 import { pilotLabel } from "./dramaSeries";
-import { Chase_Name } from "../helpers/commonPeople";
+import { AlysonHannigan_Name, Chase_Name } from "../helpers/commonPeople";
 
+const toImage = (src: string, alt: string): Image => ({
+  src,
+  alt,
+  pageId: [],
+});
 
 export const fantasySeries: Show[] = [
   {
@@ -58,7 +64,7 @@ export const fantasySeries: Show[] = [
         id: "robert-baratheon",
         firstName: "Robert",
         lastName: "Baratheon",	
-        imageUrl: "https://i.pinimg.com/736x/b2/0e/e5/b20ee5400068f1f92d1627309c8efe3b.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/b2/0e/e5/b20ee5400068f1f92d1627309c8efe3b.jpg", "Character image"),
         actor: "Mark Addy",
         promo: true,
       },
@@ -66,7 +72,7 @@ export const fantasySeries: Show[] = [
         id:	"catelyn-stark",
         firstName: "Catelyn",
         lastName: "Stark",	
-        imageUrl: "https://i.pinimg.com/736x/6e/9a/47/6e9a474dcd2efe0249e0a4c973bfea34.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/6e/9a/47/6e9a474dcd2efe0249e0a4c973bfea34.jpg", "Character image"),
         actor: "Michelle Fairley",
         promo: true
       },
@@ -74,7 +80,7 @@ export const fantasySeries: Show[] = [
         id: "cersei-lannister",
         firstName: "Cersei",
         lastName:"Lannister",
-        imageUrl: "https://i.pinimg.com/736x/94/6a/c9/946ac944c3c510088dfd6a63c77e8a73.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/94/6a/c9/946ac944c3c510088dfd6a63c77e8a73.jpg", "Character image"),
         actor: "Lena Headey",
         promo: true,	
       },
@@ -82,7 +88,7 @@ export const fantasySeries: Show[] = [
         id: "daenerys-targaryen",
         firstName: "Daenerys",
         lastName: "Targaryen",
-        imageUrl: "https://i.pinimg.com/736x/b1/b9/8b/b1b98bc7ea07224073b1cf98da3ac0de.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/b1/b9/8b/b1b98bc7ea07224073b1cf98da3ac0de.jpg", "Character image"),
         actor: "Emilia Clarke",
         promo: true,
       },
@@ -90,7 +96,7 @@ export const fantasySeries: Show[] = [
         id: "jorah-mormont",
         firstName: "Jorah",
         lastName: "Mormont",
-        imageUrl: "https://i.pinimg.com/736x/6b/20/d1/6b20d1601d586340c6a20a5c831eff4c.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/6b/20/d1/6b20d1601d586340c6a20a5c831eff4c.jpg", "Character image"),
         actor: "Iain Glen",
         promo: true,
       },
@@ -98,7 +104,7 @@ export const fantasySeries: Show[] = [
         id:"viserys-targaryen",
         firstName: "Viserys",
         lastName: "Targaryen",
-        imageUrl: "https://i.pinimg.com/1200x/86/40/d3/8640d38934caa73367978dd2e3d2120e.jpg",
+        imageUrl: toImage("https://i.pinimg.com/1200x/86/40/d3/8640d38934caa73367978dd2e3d2120e.jpg", "Character image"),
         actor: "Harry Lloyd",
         promo: true,
       },
@@ -106,7 +112,7 @@ export const fantasySeries: Show[] = [
         id: "jon-snow",
         firstName: "Jon",
         lastName: "Snow",
-        imageUrl: "https://i.pinimg.com/1200x/1b/ee/de/1beede75606ba190d6b12593121ccadc.jpg",
+        imageUrl: toImage("https://i.pinimg.com/1200x/1b/ee/de/1beede75606ba190d6b12593121ccadc.jpg", "Character image"),
         actor: "Kit Harington",
         promo: true,
       },
@@ -114,7 +120,7 @@ export const fantasySeries: Show[] = [
         id: "robb-stark",
         firstName: "Robb",
         lastName: "Stark",
-        imageUrl: "https://i.pinimg.com/736x/a4/8a/d9/a48ad96bb5be9e5bf0d8347e0e3f3487.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/a4/8a/d9/a48ad96bb5be9e5bf0d8347e0e3f3487.jpg", "Character image"),
         actor: "Richard Madden",
         promo: true,
       },
@@ -122,7 +128,7 @@ export const fantasySeries: Show[] = [
         id: "sansa-stark",
         firstName: "Sansa",
         lastName: "Stark",
-        imageUrl: "https://i.pinimg.com/736x/5d/8e/20/5d8e20159512e3f41702a3a93bd4bcef.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/5d/8e/20/5d8e20159512e3f41702a3a93bd4bcef.jpg", "Character image"),
         actor: "Sophie Turner",
         promo: true
       },
@@ -130,7 +136,7 @@ export const fantasySeries: Show[] = [
         id: "arya-stark",
         firstName: "Arya",
         lastName: "Stark",
-        imageUrl: "https://i.pinimg.com/736x/65/8e/f9/658ef910c0933e514156e8fab0a68bfc.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/65/8e/f9/658ef910c0933e514156e8fab0a68bfc.jpg", "Character image"),
         actor: "Maisie Williams", 
         promo: true,
       },
@@ -138,7 +144,7 @@ export const fantasySeries: Show[] = [
         id: "theon-greyjoy",
         firstName: "Theon",
         lastName: "Greyjoy",
-        imageUrl: "https://i.pinimg.com/736x/04/66/90/04669034ee9cb29bd1170412047cbd2b.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/04/66/90/04669034ee9cb29bd1170412047cbd2b.jpg", "Character image"),
         actor: "Alfie Allen",
         promo: true,
       },
@@ -146,7 +152,7 @@ export const fantasySeries: Show[] = [
         id:	"bran-stark",	
         firstName: "Bran",
         lastName: "Stark",
-        imageUrl: "https://i.pinimg.com/736x/cd/ea/2e/cdea2e483deefcfe203120cb3dbb4246.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/cd/ea/2e/cdea2e483deefcfe203120cb3dbb4246.jpg", "Character image"),
         actor: "Isaac Hempstead Wright",
         promo: true,
       },
@@ -154,7 +160,7 @@ export const fantasySeries: Show[] = [
         id: "joffrey-baratheon",	
         firstName: "Joffrey",
         lastName: "Baratheon",
-        imageUrl: "https://i.pinimg.com/736x/88/b6/b3/88b6b3d16688dcd667a7ef734fc61be2.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/88/b6/b3/88b6b3d16688dcd667a7ef734fc61be2.jpg", "Character image"),
         actor: "Jack Gleeson",
         promo: true,
       },
@@ -162,7 +168,7 @@ export const fantasySeries: Show[] = [
         id: "sandor-clegane",
         firstName: "Sandor",
         lastName: "Clegane",
-        imageUrl: "https://i.pinimg.com/736x/fd/90/a6/fd90a6dd810a6824ec81040cdb6cb78e.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/fd/90/a6/fd90a6dd810a6824ec81040cdb6cb78e.jpg", "Character image"),
         actor: "Rory McCann",
         nickname: [
           "The Hound"
@@ -174,7 +180,7 @@ export const fantasySeries: Show[] = [
         id: "tyrion-lannister",
         firstName: "Tyrion",
         lastName: "Lannister",
-        imageUrl: "https://i.pinimg.com/736x/62/bc/63/62bc638baa42394d340c5e476871ab1e.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/62/bc/63/62bc638baa42394d340c5e476871ab1e.jpg", "Character image"),
         actor: "Peter Dinklage",
         promo: true,
       },
@@ -182,7 +188,7 @@ export const fantasySeries: Show[] = [
         id: "khal-drogo",		
         firstName: "Khal",
         lastName: "Drogo",
-        imageUrl: "https://i.pinimg.com/1200x/6d/18/79/6d187964157d0cad473bbcc773245421.jpg",
+        imageUrl: toImage("https://i.pinimg.com/1200x/6d/18/79/6d187964157d0cad473bbcc773245421.jpg", "Character image"),
         actor: "Jason Momoa",
         promo: true,
       },
@@ -190,7 +196,7 @@ export const fantasySeries: Show[] = [
         id: "littlefinger-baelish",	
         firstName: "Petyr",
         lastName: "Baelish",
-        imageUrl: "https://i.pinimg.com/736x/83/1f/c5/831fc5d8d86f61f152127d413a0af31f.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/83/1f/c5/831fc5d8d86f61f152127d413a0af31f.jpg", "Character image"),
         actor: "Aidan Gillen",
         nickname: ["Littlefinger"],
         goesByNickname: true,
@@ -200,7 +206,7 @@ export const fantasySeries: Show[] = [
         id: "davos-seaworth",	
         firstName: "Davos",
         lastName: "Seaworth",
-        imageUrl: "https://i.pinimg.com/736x/be/bc/98/bebc9834d9769bbaa9fc8d4916aafe13.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/be/bc/98/bebc9834d9769bbaa9fc8d4916aafe13.jpg", "Character image"),
         actor: "Liam Cunningham",
         promo: true,
       },
@@ -208,7 +214,7 @@ export const fantasySeries: Show[] = [
         id: "samwell-tarly",
         firstName: "Samwell",
         lastName: "Tarly",
-        imageUrl: "https://i.pinimg.com/1200x/bb/e6/fa/bbe6fa0591e815ceb99ea57867d2d1c7.jpg",
+        imageUrl: toImage("https://i.pinimg.com/1200x/bb/e6/fa/bbe6fa0591e815ceb99ea57867d2d1c7.jpg", "Character image"),
         actor: "John Bradley",
         promo: true,
       },
@@ -216,13 +222,13 @@ export const fantasySeries: Show[] = [
         id: "stannis-baratheon",
         firstName: "Stannis",
         lastName: "Baratheon",
-        imageUrl: "https://i.pinimg.com/736x/68/9b/12/689b12dd009667044711549b3281611b.jpg", 
+        imageUrl: toImage("https://i.pinimg.com/736x/68/9b/12/689b12dd009667044711549b3281611b.jpg", "Character image"), 
         actor: "Stephen Dillane",
       },
       {
         id: "melisandre",	
         label: "Melisandre",
-        imageUrl: "https://i.pinimg.com/1200x/f1/fa/2f/f1fa2f3aca86f14704bd6918a6c7b661.jpg",
+        imageUrl: toImage("https://i.pinimg.com/1200x/f1/fa/2f/f1fa2f3aca86f14704bd6918a6c7b661.jpg", "Character image"),
         actor: "Carice van Houten",
         promo: true,
       },
@@ -230,28 +236,28 @@ export const fantasySeries: Show[] = [
         id: "jeor-mormont",
         firstName: "Jeor",
         lastName: "Mormont",
-        imageUrl: "https://i.pinimg.com/736x/2e/53/f3/2e53f3aa3487a1d0d0604b2d4094492e.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/2e/53/f3/2e53f3aa3487a1d0d0604b2d4094492e.jpg", "Character image"),
         actor: "James Cosmo",
         promo: true,
       },
       {
         id: "bronn",
         firstName: "Bronn",
-        imageUrl: "https://i.pinimg.com/1200x/3a/28/1e/3a281e8fecc8954ec45f6fd9b6af6df6.jpg",
+        imageUrl: toImage("https://i.pinimg.com/1200x/3a/28/1e/3a281e8fecc8954ec45f6fd9b6af6df6.jpg", "Character image"),
         actor: "Jerome Flynn",
         promo: true,
       },
       {
         id: "varys",
         firstName: "Varys",
-        imageUrl: "https://i.pinimg.com/736x/31/37/fc/3137fc49b6d1f653dc303ea9ca64e86a.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/31/37/fc/3137fc49b6d1f653dc303ea9ca64e86a.jpg", "Character image"),
         actor: "Conleth Hill",
         promo: true,
       },
       {
         id:	"shae",	
         firstName: "Shae",
-        imageUrl: "https://i.pinimg.com/736x/e7/f2/f3/e7f2f30d4cf10d9da8846312636e9408.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/e7/f2/f3/e7f2f30d4cf10d9da8846312636e9408.jpg", "Character image"),
         actor: "Sibel Kekilli",
         promo: true,
       },
@@ -259,7 +265,7 @@ export const fantasySeries: Show[] = [
         id:	"margaery-tyrell",		
         firstName: "Margaery",
         lastName: "Tyrell",
-        imageUrl: "https://i.pinimg.com/1200x/f5/26/7f/f5267f0667afdf8e6e2b687e0044f4f9.jpg",
+        imageUrl: toImage("https://i.pinimg.com/1200x/f5/26/7f/f5267f0667afdf8e6e2b687e0044f4f9.jpg", "Character image"),
         actor: "Natalie Dormer",
         promo: true,
       },
@@ -267,7 +273,7 @@ export const fantasySeries: Show[] = [
         id: "tywin-lannister",
         firstName: "Tywin",
         lastName: "Lannister",
-        imageUrl: "https://i.pinimg.com/736x/f0/57/b4/f057b491fe9204cb9cff0baa3a9f5c40.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/f0/57/b4/f057b491fe9204cb9cff0baa3a9f5c40.jpg", "Character image"),
         actor: "Charles Dance",
         promo: true
       },
@@ -275,14 +281,14 @@ export const fantasySeries: Show[] = [
         id:	"talisa-maegyr",	
         firstName: "Talisa",
         lastName: "Maegyr",
-        imageUrl: "https://i.pinimg.com/736x/26/fb/b1/26fbb1a8655d79f5d599b8e473426fb1.jpg",	
+        imageUrl: toImage("https://i.pinimg.com/736x/26/fb/b1/26fbb1a8655d79f5d599b8e473426fb1.jpg", "Character image"),	
         actor: "Oona Chaplin",
         promo: true,
       },
       {
         id:	"ygritte",
         firstName: "Ygritte",
-        imageUrl: "https://i.pinimg.com/1200x/75/db/fd/75dbfd812eb8abc1cd76216879b83ad4.jpg",
+        imageUrl: toImage("https://i.pinimg.com/1200x/75/db/fd/75dbfd812eb8abc1cd76216879b83ad4.jpg", "Character image"),
         actor: "Rose Leslie",
         promo: true,
       },
@@ -290,7 +296,7 @@ export const fantasySeries: Show[] = [
         id: "gendry-baratheon",
         firstName: "Gendry",	
         lastEpisode: "Baratheon",
-        imageUrl: "https://i.pinimg.com/736x/50/a3/65/50a365cd46d09771f193922ef8bf1939.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/50/a3/65/50a365cd46d09771f193922ef8bf1939.jpg", "Character image"),
         actor: "Joe Dempsie",
         promo: true,
       },
@@ -298,7 +304,7 @@ export const fantasySeries: Show[] = [
         id: "tormund-giantsbane",	
         firstName: "Tormund",
         lastName: "Giantsbane",
-        imageUrl: "https://i.pinimg.com/736x/b9/47/01/b94701c71707e3b3530e5e31fac66093.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/b9/47/01/b94701c71707e3b3530e5e31fac66093.jpg", "Character image"),
         actor: "Kristofer Hivju",
         promo: true
       },
@@ -306,7 +312,7 @@ export const fantasySeries: Show[] = [
         id: "brienne-of-tarth",		
         firstName: "Brienne",
         lastName: "of Tarth",
-        imageUrl: "https://i.pinimg.com/736x/d5/6a/97/d56a976cc11fc48076b2815f3fc9aaf6.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/d5/6a/97/d56a976cc11fc48076b2815f3fc9aaf6.jpg", "Character image"),
         actor: "Gwendoline Christie",
         promo: true,
       },
@@ -314,14 +320,14 @@ export const fantasySeries: Show[] = [
         id: "ramsay-bolton",
         firstName: "Ramsay",
         lastName: "Bolton",
-        imageUrl: "https://i.pinimg.com/736x/99/e8/31/99e83123cfe214b2d8b6c36868947e79.jpg", 
+        imageUrl: toImage("https://i.pinimg.com/736x/99/e8/31/99e83123cfe214b2d8b6c36868947e79.jpg", "Character image"), 
         actor: "Iwan Rheon",
         promo: true,
       },
       {
         id:	"gilly",
         firstName: "Gilly",
-        imageUrl: "https://i.pinimg.com/1200x/b6/c3/5a/b6c35a472fd0aed872d5581b627f4732.jpg",		
+        imageUrl: toImage("https://i.pinimg.com/1200x/b6/c3/5a/b6c35a472fd0aed872d5581b627f4732.jpg", "Character image"),		
         actor: "Hannah Murray",
         promo: true
       },
@@ -329,14 +335,14 @@ export const fantasySeries: Show[] = [
         id: "daario-naharis",
         firstName: "Daario", 
         lastName: "Naharis",
-        imageUrl: "https://i.pinimg.com/736x/36/89/93/36899307f71a333ff6109388769348ef.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/36/89/93/36899307f71a333ff6109388769348ef.jpg", "Character image"),
         actor: "Michiel Huisman",
         promo: true,
       },
       {
         id: "missandei",
         firstName: "Missandei",
-        imageUrl: "https://i.pinimg.com/736x/47/27/4e/47274e7122bf33b6febba15d0d12c709.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/47/27/4e/47274e7122bf33b6febba15d0d12c709.jpg", "Character image"),
         actor: "Nathalie Emmanuel",
         promo: true,
       },
@@ -344,7 +350,7 @@ export const fantasySeries: Show[] = [
         id: "tommen-baratheon",
         firstName: "Tommen",
         lastName: "Baratheon",
-        imageUrl: "https://i.pinimg.com/736x/79/b6/5e/79b65e6a28b7159641caefe99d68e20d.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/79/b6/5e/79b65e6a28b7159641caefe99d68e20d.jpg", "Character image"),
         actor: "Dean-Charles Chapman",
         promo: true,
       },
@@ -352,7 +358,7 @@ export const fantasySeries: Show[] = [
         id: "ellaria-sand",
         firstName: "Ellaria",
         lastName: "Sand",
-        imageUrl: "https://i.pinimg.com/736x/1f/1b/ae/1f1bae92b0edca2386ffbe5c6b09a7e8.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/1f/1b/ae/1f1bae92b0edca2386ffbe5c6b09a7e8.jpg", "Character image"),
         actor: "Indira Varma",
         promo: true,
       },
@@ -360,7 +366,7 @@ export const fantasySeries: Show[] = [
         id: "jaqen-h'ghar",
         firstName: "Jaqen",
         lastName: "H'ghar",		
-        imageUrl: "https://i.pinimg.com/736x/a8/9e/4c/a89e4c25787c02f33bdce1a980ecc6d3.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/a8/9e/4c/a89e4c25787c02f33bdce1a980ecc6d3.jpg", "Character image"),
         actor: "Tom Wlaschiha",
         promo: true
       },
@@ -368,14 +374,14 @@ export const fantasySeries: Show[] = [
         id:	"roose-bolton",	
         firstName: "Roose",
         lastName: "Bolton",
-        imageUrl: "https://i.pinimg.com/736x/5a/50/bb/5a50bb94c62c1df0f86081d64cbab6c6.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/5a/50/bb/5a50bb94c62c1df0f86081d64cbab6c6.jpg", "Character image"),
         actor: "Michael McElhatton",
         promo: true
       },
       {
         id: "the-high-sparrow",
         label: "The High Sparrow",
-        imageUrl: "https://static.wikia.nocookie.net/antagonists/images/3/3d/High_Sparrow.jpg/revision/latest?cb=20180422023243",
+        imageUrl: toImage("https://static.wikia.nocookie.net/antagonists/images/3/3d/High_Sparrow.jpg/revision/latest?cb=20180422023243", "Character image"),
         actor: "Jonathan Pryce",
         promo: true,
       },
@@ -383,7 +389,7 @@ export const fantasySeries: Show[] = [
         id: "grey-worm",
         firstName: "Grey",
         lastName: "Worm",
-        imageUrl: "https://i.pinimg.com/736x/0d/8c/4f/0d8c4f49e7262613683d7d24d836c715.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/0d/8c/4f/0d8c4f49e7262613683d7d24d836c715.jpg", "Character image"),
         actor: "Jacob Anderson",
         promo: true,
       },
@@ -395,7 +401,7 @@ export const fantasySeries: Show[] = [
         episodeCount: 10,
         premiereDate: "April 17, 2011",	
         finaleDate: "June 19, 2011",
-        posterUrl: "https://static.wikia.nocookie.net/gameofthrones/images/1/14/Game_of_Thrones-_Season_1.jpg/revision/latest/scale-to-width-down/1200?cb=20110406150536",
+        posterUrl: toImage("https://static.wikia.nocookie.net/gameofthrones/images/1/14/Game_of_Thrones-_Season_1.jpg/revision/latest/scale-to-width-down/1200?cb=20110406150536", "Poster image"),
       },
       {
         id: "game-of-thrones-season-2",
@@ -403,7 +409,7 @@ export const fantasySeries: Show[] = [
         episodeCount: 10,
         premiereDate: "April 1, 2012",
         finaleDate:	"June 3, 2012",	
-        posterUrl: "https://static.wikia.nocookie.net/gameofthrones/images/6/64/Game_of_Thrones-_Season_2.jpg/revision/latest?cb=20120301142149",
+        posterUrl: toImage("https://static.wikia.nocookie.net/gameofthrones/images/6/64/Game_of_Thrones-_Season_2.jpg/revision/latest?cb=20120301142149", "Poster image"),
       },
       {
         id: "game-of-thrones-season-3",
@@ -411,7 +417,7 @@ export const fantasySeries: Show[] = [
         episodeCount: 10,
         premiereDate: "March 31, 2013",
         finaleDate:	"June 9, 2013",
-        posterUrl: "https://www.studioremarkable.com/wp-content/uploads/2013/06/Game-of-Thrones-Season-3-Poster.jpg",
+        posterUrl: toImage("https://www.studioremarkable.com/wp-content/uploads/2013/06/Game-of-Thrones-Season-3-Poster.jpg", "Poster image"),
       },
       {
         id: "game-of-thrones-season-4",
@@ -419,7 +425,7 @@ export const fantasySeries: Show[] = [
         episodeCount: 10,
         premiereDate: "April 6, 2014",
         finaleDate:	"June 15, 2014",
-        posterUrl: "https://i.ebayimg.com/images/g/hu8AAOSwWbVmDIT4/s-l400.jpg",
+        posterUrl: toImage("https://i.ebayimg.com/images/g/hu8AAOSwWbVmDIT4/s-l400.jpg", "Poster image"),
       },
       {
         id: "game-of-thrones-season-5",
@@ -427,7 +433,7 @@ export const fantasySeries: Show[] = [
         episodeCount: 10,
         premiereDate: "April 12, 2015",
         finaleDate:	"June 14, 2015",
-        posterUrl: "https://static.wikia.nocookie.net/gameofthrones/images/5/54/Game_of_Thrones-_Season_5.jpg/revision/latest?cb=20150228004741",
+        posterUrl: toImage("https://static.wikia.nocookie.net/gameofthrones/images/5/54/Game_of_Thrones-_Season_5.jpg/revision/latest?cb=20150228004741", "Poster image"),
       },
       {
         id: "game-of-thrones-season-6",
@@ -435,7 +441,7 @@ export const fantasySeries: Show[] = [
         episodeCount: 10,
         premiereDate: "April 24, 2016",
         finaleDate:	"June 26, 2016",
-        posterUrl: "https://static.wikia.nocookie.net/gameofthrones/images/3/33/Game_of_Thrones-_Season_6.jpg/revision/latest?cb=20160224183949",
+        posterUrl: toImage("https://static.wikia.nocookie.net/gameofthrones/images/3/33/Game_of_Thrones-_Season_6.jpg/revision/latest?cb=20160224183949", "Poster image"),
       },
       {
         id: "game-of-thrones-season-7",
@@ -443,7 +449,7 @@ export const fantasySeries: Show[] = [
         episodeCount:7 ,
         premiereDate: "July 16, 2017",
         finaleDate:	"August 27, 2017",
-        posterUrl: "https://static.wikia.nocookie.net/gameofthrones/images/5/54/Game_of_Thrones-_Season_7.jpg/revision/latest?cb=20170523174752",
+        posterUrl: toImage("https://static.wikia.nocookie.net/gameofthrones/images/5/54/Game_of_Thrones-_Season_7.jpg/revision/latest?cb=20170523174752", "Poster image"),
       },
       {
         id: "game-of-thrones-season-8",
@@ -451,7 +457,7 @@ export const fantasySeries: Show[] = [
         episodeCount: 6,
         premiereDate: "April 14, 2019",
         finaleDate:	"May 19, 2019",
-        posterUrl: "https://resizing.flixster.com/RxGQ1fzthgCQ0P2XMLVm675mK7c=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vUlRUVjQ1NTIwMC53ZWJw",
+        posterUrl: toImage("https://resizing.flixster.com/RxGQ1fzthgCQ0P2XMLVm675mK7c=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vUlRUVjQ1NTIwMC53ZWJw", "Poster image"),
       },
     ],
     soundtrack: [
@@ -550,19 +556,19 @@ tags: [
       {
         id:"house-of-the-dragon", 
         title: "House of the Dragon", 
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BOWU2ZDA0M2EtNWEyYy00MWUwLWI4NjAtYzkxMDFjYzZkNGFiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BOWU2ZDA0M2EtNWEyYy00MWUwLWI4NjAtYzkxMDFjYzZkNGFiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
       },
       {
         id: "a-knight-of-the-seven-kingdoms",
         title: "A Knight of the Seven Kingdoms",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BYzg4M2U3YWMtMWY4MS00MzFkLTk2ZWQtOThiOGYxZDEyMGQ2XkEyXkFqcGc@._V1_.jpg",
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BYzg4M2U3YWMtMWY4MS00MzFkLTk2ZWQtOThiOGYxZDEyMGQ2XkEyXkFqcGc@._V1_.jpg", "Poster image"),
       }
     ],
  },
   {
     id:"bleach-thousand-year-blood-war", 
     title: "Bleach: Thousand-Year Blood War", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMjgyM2QzMjAtOGZjOS00OGFkLTkxZGYtMDJjZGM5MzIzYmM3XkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMjgyM2QzMjAtOGZjOS00OGFkLTkxZGYtMDJjZGM5MzIzYmM3XkEyXkFqcGc@._V1_.jpg", "Poster image"),
     firstAirDate: "2022",
     genre: "fantasy",
 tags: [
@@ -575,7 +581,7 @@ tags: [
   {
     id:"stuart-fails-to-save-the-universe", 
     title: "Stuart Fails to Save the Universe", 
-    posterUrl: "https://resizing.flixster.com/OcTqg5V8FXrBe_dEBrcNbwsLAp4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmIxNDdhYzYtMGY3ZS00NTc4LWIwY2QtMjYzY2VjMDE5MmM4LmpwZw==",
+    posterUrl: toImage("https://resizing.flixster.com/OcTqg5V8FXrBe_dEBrcNbwsLAp4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvNmIxNDdhYzYtMGY3ZS00NTc4LWIwY2QtMjYzY2VjMDE5MmM4LmpwZw==", "Poster image"),
     firstAirDate: "2026",
     genre: "fantasy",
 tags: [
@@ -588,7 +594,7 @@ tags: [
   {
     id:"house-of-the-dragon", 
     title: "House of the Dragon", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BOWU2ZDA0M2EtNWEyYy00MWUwLWI4NjAtYzkxMDFjYzZkNGFiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BOWU2ZDA0M2EtNWEyYy00MWUwLWI4NjAtYzkxMDFjYzZkNGFiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     firstAirDate: "2022",
     genre: "fantasy",
 tags: [
@@ -610,7 +616,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
     language: "en",
     country: "US",
     posterUrl:
-      "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/11/teen-wolf-poster.jpg?q=49&fit=contain&w=480&dpr=2",
+      toImage("https://static0.srcdn.com/wordpress/wp-content/uploads/2024/11/teen-wolf-poster.jpg?q=49&fit=contain&w=480&dpr=2", "Poster image"),
     numberOfSeasons: 6,
     numberOfEpisodes: 100,
     mainCharacters: [
@@ -620,7 +626,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         lastName: "McCall",
         actor: "Tyler Posey",
         imageUrl:
-          "https://preview.redd.it/daily-character-discussion-scott-mccall-v0-6jd0q429ckbb1.jpg?width=300&format=pjpg&auto=webp&s=0f6b129244017bafafdd1fbce8d1e2590d8ec913",
+          toImage("https://preview.redd.it/daily-character-discussion-scott-mccall-v0-6jd0q429ckbb1.jpg?width=300&format=pjpg&auto=webp&s=0f6b129244017bafafdd1fbce8d1e2590d8ec913", "Character image"),
         promo: true,
       },
       {
@@ -629,7 +635,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         lastName: "Argent",
         actor: "Crystal Reed",
         imageUrl:
-          "https://i.pinimg.com/736x/c9/ef/8f/c9ef8f8e7fc740e9050bd1375fbabcb4.jpg",
+          toImage("https://i.pinimg.com/736x/c9/ef/8f/c9ef8f8e7fc740e9050bd1375fbabcb4.jpg", "Character image"),
         promo: true,
       },
       {
@@ -637,7 +643,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         firstName: "Stiles",
         lastName: "Stilinski",
         actor: "Dylan O'Brien",
-        imageUrl: "https://s1.r29static.com/bin/entry/c9d/x/1728758/image.png",
+        imageUrl: toImage("https://s1.r29static.com/bin/entry/c9d/x/1728758/image.png", "Character image"),
         promo: true,
       },
       {
@@ -646,7 +652,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         lastName: "Hale",
         actor: "Tyler Hoechlin",
         imageUrl:
-          "https://i.pinimg.com/736x/02/66/f7/0266f73427e64a58ea542ab47b9ab3e4.jpg",
+          toImage("https://i.pinimg.com/736x/02/66/f7/0266f73427e64a58ea542ab47b9ab3e4.jpg", "Character image"),
         promo: true,
       },
       {
@@ -654,7 +660,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         firstName: "Lydia",
         lastName: "Martin",
         actor: "Holland Roden",
-        imageUrl: "https://i.ebayimg.com/images/g/ou0AAOSwzDBbEjWk/s-l960.webp",
+        imageUrl: toImage("https://i.ebayimg.com/images/g/ou0AAOSwzDBbEjWk/s-l960.webp", "Character image"),
         promo: true,
       },
       {
@@ -663,7 +669,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         lastName: "Tate",
         actor: "Colton Haynes",
         imageUrl:
-          "https://i.pinimg.com/736x/7c/53/54/7c5354dde51080c497ff947ed4bfc8e0.jpg",
+          toImage("https://i.pinimg.com/736x/7c/53/54/7c5354dde51080c497ff947ed4bfc8e0.jpg", "Character image"),
         promo: true,
       },
       {
@@ -672,7 +678,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         lastName: "Yukimura",
         actor: "Arden Cho",
         imageUrl:
-          "https://preview.redd.it/lets-talk-about-kira-v0-a2036yj34ref1.jpg?width=600&format=pjpg&auto=webp&s=b7f8094de5a1d781e1c6de702a83dafbcf2c2c5a",
+          toImage("https://preview.redd.it/lets-talk-about-kira-v0-a2036yj34ref1.jpg?width=600&format=pjpg&auto=webp&s=b7f8094de5a1d781e1c6de702a83dafbcf2c2c5a", "Character image"),
         promo: true,
       },
       {
@@ -681,7 +687,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         lastName: "Dunbar",
         actor: "Dylan Sprayberry",
         imageUrl:
-          "https://i.redd.it/daily-character-discussion-liam-dunbar-v0-7bdmcu6rwd9b1.jpg?width=405&format=pjpg&auto=webp&s=af184877268b34b9b3986ff35125e7aa1627d287",
+          toImage("https://i.redd.it/daily-character-discussion-liam-dunbar-v0-7bdmcu6rwd9b1.jpg?width=405&format=pjpg&auto=webp&s=af184877268b34b9b3986ff35125e7aa1627d287", "Character image"),
         promo: true,
       },
       {
@@ -689,7 +695,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         firstName: "Noah",
         lastName: "Stilinski",
         actor: "Linden hby",
-        imageUrl: "/images/Teen Wolf/Noah.jpg",
+        imageUrl: toImage("/images/Teen Wolf/Noah.jpg", "Character image"),
         promo: true,
         nickname: ["Sheriff Stilinski"],
       },
@@ -699,7 +705,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         lastName: "McCall",
         actor: "Melissa Ponzio",
         imageUrl:
-          "https://preview.redd.it/whats-you-favorite-melissa-mccall-quote-v0-k4wozl4uy2be1.jpeg?auto=webp&s=89664668cb6f0f4a64f1fe217b65d5d1d290e3e3",
+          toImage("https://preview.redd.it/whats-you-favorite-melissa-mccall-quote-v0-k4wozl4uy2be1.jpeg?auto=webp&s=89664668cb6f0f4a64f1fe217b65d5d1d290e3e3", "Character image"),
         promo: false,
       },
       {
@@ -707,7 +713,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         firstName: "Chris Argent",
         actor: "JR Bourne",
         imageUrl:
-          "https://i.pinimg.com/originals/58/fa/a8/58faa89c08dc8d6df89e787cfeb9a12f.jpg",
+          toImage("https://i.pinimg.com/originals/58/fa/a8/58faa89c08dc8d6df89e787cfeb9a12f.jpg", "Character image"),
         promo: true,
       },
     ],
@@ -720,7 +726,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         premiereEpisode: "Wolf Moon",
         finaleEpisode: "Code Breaker",
         title: "Teen Wolf, Season 1",
-        posterUrl: "https://m.media-amazon.com/images/I/41TxA3B-+0L.jpg",
+        posterUrl: toImage("https://m.media-amazon.com/images/I/41TxA3B-+0L.jpg", "Poster image"),
         episodeCount: 12,
       },
       {
@@ -732,7 +738,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         finaleEpisode: "Master Plan",
         title: "Teen Wolf, Season 2",
         posterUrl:
-          "https://m.media-amazon.com/images/I/81gUN66t3zL._AC_SL1500_.jpg",
+          toImage("https://m.media-amazon.com/images/I/81gUN66t3zL._AC_SL1500_.jpg", "Poster image"),
         episodeCount: 12,
       },
       {
@@ -744,7 +750,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         finaleEpisode: "The Divine Move",
         title: "Teen Wolf, Season 3",
         posterUrl:
-          "https://m.media-amazon.com/images/I/81gUN66t3zL._AC_UF894,1000_QL80_.jpg",
+          toImage("https://m.media-amazon.com/images/I/81gUN66t3zL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 24,
       },
       {
@@ -756,7 +762,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         finaleEpisode: "Smoke and Mirrors",
         title: "Teen Wolf, Season 4",
         posterUrl:
-          "https://m.media-amazon.com/images/I/81Nd92tXkZL._AC_UF894,1000_QL80_.jpg",
+          toImage("https://m.media-amazon.com/images/I/81Nd92tXkZL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 12,
       },
       {
@@ -768,7 +774,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         finaleEpisode: "Apotheosis",
         title: "Teen Wolf, Season 5",
         posterUrl:
-          "https://m.media-amazon.com/images/I/7174udHnWpL._AC_UF894,1000_QL80_.jpg",
+          toImage("https://m.media-amazon.com/images/I/7174udHnWpL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 20,
       },
       {
@@ -780,7 +786,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
         finaleEpisode: "The Wolves of War",
         title: "Teen Wolf, Season 6",
         posterUrl:
-          "https://m.media-amazon.com/images/I/71s2W4wx65L._AC_UF894,1000_QL80_.jpg",
+          toImage("https://m.media-amazon.com/images/I/71s2W4wx65L._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 20,
       },
     ],
@@ -858,29 +864,29 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
       {
         id: "teen-wolf-1985-film",
         title: "Teen Wolf (1985 film)",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BMzNmYWJkMzktNGUxMS00ZGY1LTllNTAtNGY3YTg1YjliM2Q3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMzNmYWJkMzktNGUxMS00ZGY1LTllNTAtNGY3YTg1YjliM2Q3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
       },
       {
         id: "teen-wolf-too",
         title: "Teen Wolf Too",
-        posterUrl: "https://upload.wikimedia.org/wikipedia/en/6/60/Teen_wolf_too.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+        posterUrl: toImage("https://upload.wikimedia.org/wikipedia/en/6/60/Teen_wolf_too.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", "Poster image")
       },
       {
         id: "teen-wolf-1986-series",
         title: "Teen Wolf (1986 TV series)",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BMzVmODAzMGQtMWQ1My00YjQ2LWE3ZDYtYWU0YjA1MmJiZjk3XkEyXkFqcGc@._V1_.jpg",
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMzVmODAzMGQtMWQ1My00YjQ2LWE3ZDYtYWU0YjA1MmJiZjk3XkEyXkFqcGc@._V1_.jpg", "Poster image"),
       },
       {
         id: "teen-wolf-the-movie",
         title: "Teen Wolf: The Movie",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BZjZhOTliNTMtZGVlOS00NDgwLWE5MzctM2VlNTY1OWE3YzRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BZjZhOTliNTMtZGVlOS00NDgwLWE5MzctM2VlNTY1OWE3YzRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image")
       },
     ],
   },
   {
     id:"supernatural", 
     title: "Supernatural", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMzJhNDk0MGUtMWI0YS00ZGFmLWE3OTktZTMwNjhlZjExNWZhXkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMzJhNDk0MGUtMWI0YS00ZGFmLWE3OTktZTMwNjhlZjExNWZhXkEyXkFqcGc@._V1_.jpg", "Poster image"),
     firstAirDate:"2005", 
     lastAirDate: "2020",
     genre: "fantasy",
@@ -893,7 +899,7 @@ tags: [
   {
     id:"attack-on-titan", 
     title: "Attack on Titan", 
-    posterUrl: "https://m.media-amazon.com/images/I/81NCTgKhW9L._AC_UF1000,1000_QL80_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/I/81NCTgKhW9L._AC_UF1000,1000_QL80_.jpg", "Poster image"),
     firstAirDate:"2013", 
     lastAirDate: "2023",
     genre: "fantasy",
@@ -906,7 +912,7 @@ tags: [
   {
     id:"merlin-series",
     title: "Merlin", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BNmI5NDgyZmQtNDc3YS00Mjg0LThmMzEtZjcyNzczOTJlYWY4XkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BNmI5NDgyZmQtNDc3YS00Mjg0LThmMzEtZjcyNzczOTJlYWY4XkEyXkFqcGc@._V1_.jpg", "Poster image"),
     firstAirDate: "2008",
     lastAirDate: "2012",
     genre: "fantasy",
@@ -919,7 +925,7 @@ tags: [
     id: "stranger-things",
     title: "Stranger Things",
     posterUrl:
-      "https://resizing.flixster.com/0xxuABVVuzJrUT130WFHKE-irEg=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNzUyMTFhOTktZTU4Ni00ODkyLWJlYjQtZTgxYTllZmU2OGM0LmpwZw==",
+      toImage("https://resizing.flixster.com/0xxuABVVuzJrUT130WFHKE-irEg=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNzUyMTFhOTktZTU4Ni00ODkyLWJlYjQtZTgxYTllZmU2OGM0LmpwZw==", "Poster image"),
     country: "US",
     language: "En",
     firstAirDate: "July 15, 2016",
@@ -936,8 +942,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Eleven",
         lastName: "",
         actor: "Millie Bobby Brown",
-        imageUrl: "https://preview.redd.it/happy-birthday-to-our-eleven-10-millie-bobby-brown-v0-ig0uqyhn65ja1.gif?format=png8&s=c24dd6d2896f5bf926b027da6730404354f6943f",
-        posterUrl: "https://pbs.twimg.com/media/FS5XuDqWAAE3X8k?format=jpg&name=900x900",
+        imageUrl: toImage("https://preview.redd.it/happy-birthday-to-our-eleven-10-millie-bobby-brown-v0-ig0uqyhn65ja1.gif?format=png8&s=c24dd6d2896f5bf926b027da6730404354f6943f", "Character image"),
+        posterUrl: toImage("https://pbs.twimg.com/media/FS5XuDqWAAE3X8k?format=jpg&name=900x900", "Poster image"),
         promo: true,
       },
       {
@@ -945,8 +951,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Mike",
         lastName: "Wheeler",
         actor: "Finn Wolfhard",
-        imageUrl: "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/01/strange-things-finale-mike.jpg?w=1200&h=675&fit=crop",
-        posterUrl: "https://preview.redd.it/lock-this-prediction-in-guys-mike-wheeler-will-die-in-v0-fjp4tvslcq1g1.jpeg?width=1080&crop=smart&auto=webp&s=f4190eea000864b6da56b20ff0fe0ac6e1a569d0",
+        imageUrl: toImage("https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/01/strange-things-finale-mike.jpg?w=1200&h=675&fit=crop", "Character image"),
+        posterUrl: toImage("https://preview.redd.it/lock-this-prediction-in-guys-mike-wheeler-will-die-in-v0-fjp4tvslcq1g1.jpeg?width=1080&crop=smart&auto=webp&s=f4190eea000864b6da56b20ff0fe0ac6e1a569d0", "Poster image"),
         promo: true,
       },
       {
@@ -954,8 +960,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Dustin",
         lastName: "Henderson",
         actor: "Gaten Matarazzo",
-        imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeMt-XlqViokU38IgXP3yo65JtjSPmrF_t0EN-mpBMXemZbIqLkqpDu4E&s=10",
-        posterUrl:  "https://preview.redd.it/realistically-following-spoiler-s-death-how-do-we-think-v0-l4jmlnnim48c1.jpeg?auto=webp&s=fc17e3bedc852c5e313748c549129b8b85a642f5",
+        imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeMt-XlqViokU38IgXP3yo65JtjSPmrF_t0EN-mpBMXemZbIqLkqpDu4E&s=10", "Character image"),
+        posterUrl:  toImage("https://preview.redd.it/realistically-following-spoiler-s-death-how-do-we-think-v0-l4jmlnnim48c1.jpeg?auto=webp&s=fc17e3bedc852c5e313748c549129b8b85a642f5", "Poster image"),
         promo: true,
       },
       {
@@ -963,8 +969,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Lucas ",
         lastName: "Sinclair",
         actor: "Caleb McLaughlin",
-        imageUrl: "https://i.pinimg.com/736x/a2/49/81/a24981fc75a8c9faccb4f762860454b6.jpg",
-        posterUrl: "https://pbs.twimg.com/media/G5C3RQUWcAE02DP?format=jpg&name=large",
+        imageUrl: toImage("https://i.pinimg.com/736x/a2/49/81/a24981fc75a8c9faccb4f762860454b6.jpg", "Character image"),
+        posterUrl: toImage("https://pbs.twimg.com/media/G5C3RQUWcAE02DP?format=jpg&name=large", "Poster image"),
         promo: true,
       },
       {
@@ -972,8 +978,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "William",
         lastName: "Byers",
         actor: "Noah Schnapp",
-        imageUrl: "https://i.pinimg.com/736x/43/7e/63/437e6395e4ef156c70da4a24951ee60c.jpg",
-        posterUrl: "https://hips.hearstapps.com/hmg-prod/images/will-stranger-things-season-4-1653571856.jpg?crop=0.799xw:0.540xh;0.0839xw,0.0304xh&resize=980:*",
+        imageUrl: toImage("https://i.pinimg.com/736x/43/7e/63/437e6395e4ef156c70da4a24951ee60c.jpg", "Character image"),
+        posterUrl: toImage("https://hips.hearstapps.com/hmg-prod/images/will-stranger-things-season-4-1653571856.jpg?crop=0.799xw:0.540xh;0.0839xw,0.0304xh&resize=980:*", "Poster image"),
         promo: true,
         nickname: ["Will"],
         goesByNickname: true,
@@ -983,8 +989,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Nancy",
         lastName: "Wheeler",
         actor: "Natalia Dyer",
-        imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcFuTVcKUWB3_24i1JDfaRVO2zPjIoWXjK45s1c4sVi8oyoNqTAWerj8E&s=10",
-        posterUrl: "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXgC49ODKjMbO5WhTfH1VDQ7Tdm25RjnU043H3IfM4G10RX5sg",
+        imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcFuTVcKUWB3_24i1JDfaRVO2zPjIoWXjK45s1c4sVi8oyoNqTAWerj8E&s=10", "Character image"),
+        posterUrl: toImage("https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXgC49ODKjMbO5WhTfH1VDQ7Tdm25RjnU043H3IfM4G10RX5sg", "Poster image"),
         promo: true,
       },
       {
@@ -992,8 +998,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Jonathan",
         lastName: "Byers",
         actor: "Charlie Heaton",
-        imageUrl: "https://i.pinimg.com/736x/1b/90/bb/1b90bb0a4cc3041361cdbdb877b7a284.jpg",
-        posterUrl: "https://preview.redd.it/who-do-you-guys-got-dying-almost-100-in-season-5-v0-ntff0h42bcgf1.jpeg?auto=webp&s=e5c729af59044159e1a57936d5aa9c01fcc9f16e",
+        imageUrl: toImage("https://i.pinimg.com/736x/1b/90/bb/1b90bb0a4cc3041361cdbdb877b7a284.jpg", "Character image"),
+        posterUrl: toImage("https://preview.redd.it/who-do-you-guys-got-dying-almost-100-in-season-5-v0-ntff0h42bcgf1.jpeg?auto=webp&s=e5c729af59044159e1a57936d5aa9c01fcc9f16e", "Poster image"),
         promo: true,
       },
       {
@@ -1001,8 +1007,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Karen",
         lastName: "Wheeler",
         actor: "Cara Buono",
-        imageUrl: "https://static.wikia.nocookie.net/strangerthings8338/images/0/05/Karen_s5.png/revision/latest/smart/width/300/height/300?cb=20251128114405", 
-        posterUrl: "https://i.redd.it/a7udb90jzkzf1.jpeg",
+        imageUrl: toImage("https://static.wikia.nocookie.net/strangerthings8338/images/0/05/Karen_s5.png/revision/latest/smart/width/300/height/300?cb=20251128114405", "Character image"), 
+        posterUrl: toImage("https://i.redd.it/a7udb90jzkzf1.jpeg", "Poster image"),
         promo: true,
       },
       {
@@ -1010,8 +1016,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Martin",
         lastName: "Brenner",
         actor: "Matthew Modine",
-        imageUrl: "https://static.wikia.nocookie.net/strangerthings8338/images/b/be/Brenner_S1.png/revision/latest/smart/width/300/height/300?cb=20221115135716",
-        posterUrl: "https://preview.redd.it/opinions-on-martin-brenner-as-a-character-villain-v0-ez1zfvzmcmia1.jpg?auto=webp&s=08c110b5bff109f9bedce85ef5df0e704bedb01c",
+        imageUrl: toImage("https://static.wikia.nocookie.net/strangerthings8338/images/b/be/Brenner_S1.png/revision/latest/smart/width/300/height/300?cb=20221115135716", "Character image"),
+        posterUrl: toImage("https://preview.redd.it/opinions-on-martin-brenner-as-a-character-villain-v0-ez1zfvzmcmia1.jpg?auto=webp&s=08c110b5bff109f9bedce85ef5df0e704bedb01c", "Poster image"),
         promo: true,
         nickname: ["Dr. Brenner"],
         goesByNickname: true,
@@ -1021,8 +1027,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Maxine",
         lastName: "Mayfield",
         actor: "Sadie Sink",
-        imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk1sVQuzB0emAkre5Dnjscfx1t8hTK61DC5l71PF4pHdWhhGGXIT24xu8&s=10",
-        posterUrl: "https://pbs.twimg.com/media/G69hQIbXwAEzxHd?format=jpg&name=large",
+        imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk1sVQuzB0emAkre5Dnjscfx1t8hTK61DC5l71PF4pHdWhhGGXIT24xu8&s=10", "Character image"),
+        posterUrl: toImage("https://pbs.twimg.com/media/G69hQIbXwAEzxHd?format=jpg&name=large", "Poster image"),
         promo: true,
         nickname: ["Max"],
         goesByNickname: true,
@@ -1032,8 +1038,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Steven",
         lastName: "Harrington",
         actor: "Joe Keery",
-        imageUrl: "https://media.allure.com/photos/59f355a64921eb420a913a69/1:1/w_3720,h_3720,c_limit/wv_publicity_pre_launch_A_still_40.000001R.jpeg", 
-        posterUrl: "https://images.thedirect.com/media/photos/steves.jpg",
+        imageUrl: toImage("https://media.allure.com/photos/59f355a64921eb420a913a69/1:1/w_3720,h_3720,c_limit/wv_publicity_pre_launch_A_still_40.000001R.jpeg", "Character image"), 
+        posterUrl: toImage("https://images.thedirect.com/media/photos/steves.jpg", "Poster image"),
         promo: true,
         nickname: ["Steve"],
         goesByNickname: true,
@@ -1043,8 +1049,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Robin",
         lastName: "Buckley",
         actor: "Maya Hawke",
-        imageUrl: "https://i1.sndcdn.com/artworks-z6mk5ayqRU3QGizj-lvxL9A-t500x500.jpg",
-        posterUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiGQBvALn2aTH1ff1SMLSJ7G7w-DH-Jdaf295h1ye7ArPiVoZP",
+        imageUrl: toImage("https://i1.sndcdn.com/artworks-z6mk5ayqRU3QGizj-lvxL9A-t500x500.jpg", "Character image"),
+        posterUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiGQBvALn2aTH1ff1SMLSJ7G7w-DH-Jdaf295h1ye7ArPiVoZP", "Poster image"),
         promo: true,
       },
       {
@@ -1052,8 +1058,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "William",
         lastName: "Hargrove",
         actor: "Dacre Montgomery",
-        imageUrl: "https://media.vanityfair.com/photos/59f49b5220586235aaecf93b/1:1/w_3681,h_3681,c_limit/wv_publicity_pre_launch_A_still_7.000001.jpeg",
-        posterUrl: "https://assets.change.org/photos/9/ji/ey/MpjieYqjSjSJUGW-1600x900-noPad.jpg?1563395498",
+        imageUrl: toImage("https://media.vanityfair.com/photos/59f49b5220586235aaecf93b/1:1/w_3681,h_3681,c_limit/wv_publicity_pre_launch_A_still_7.000001.jpeg", "Character image"),
+        posterUrl: toImage("https://assets.change.org/photos/9/ji/ey/MpjieYqjSjSJUGW-1600x900-noPad.jpg?1563395498", "Poster image"),
         promo: true,
         nickname: ["Billy"],
         goesByNickname: true
@@ -1063,8 +1069,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Robert",
         lastName: "Newby",
         actor: "Sean Astin",
-        imageUrl: "https://i.pinimg.com/736x/fa/ef/b3/faefb3a6385a519cbf1daa375590e44b.jpg",
-        posterUrl: "https://i.redd.it/nk30b23cnn141.png",
+        imageUrl: toImage("https://i.pinimg.com/736x/fa/ef/b3/faefb3a6385a519cbf1daa375590e44b.jpg", "Character image"),
+        posterUrl: toImage("https://i.redd.it/nk30b23cnn141.png", "Poster image"),
         promo: true,
         nickname: ["Bob"],
         goesByNickname: true,
@@ -1075,7 +1081,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         lastName: "Owens",
         actor: "Paul Reiser",
         imageUrl:
-          "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/04/stranger-things-sam-owens.jpg?q=50&fit=crop&w=825&dpr=1.5",
+          toImage("https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/04/stranger-things-sam-owens.jpg?q=50&fit=crop&w=825&dpr=1.5", "Character image"),
         promo: true,
         nickname: ["Sam"],
       },
@@ -1084,8 +1090,8 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Erica",
         lastName: "Sinclair",
         actor: "Priah Ferguson",
-        imageUrl: "https://i.pinimg.com/736x/ab/07/28/ab072811bffbbca1d642d73164d46668.jpg",
-        posterUrl: "https://i.namu.wiki/i/KX35S683vYCvEYBsM1B9awIzFlSK-M4uHMyr0YvfRAbixwNdKQ5Avzfnnila_pvGhtRBr-tn35ZUWhnPmsSS4g.webp",
+        imageUrl: toImage("https://i.pinimg.com/736x/ab/07/28/ab072811bffbbca1d642d73164d46668.jpg", "Character image"),
+        posterUrl: toImage("https://i.namu.wiki/i/KX35S683vYCvEYBsM1B9awIzFlSK-M4uHMyr0YvfRAbixwNdKQ5Avzfnnila_pvGhtRBr-tn35ZUWhnPmsSS4g.webp", "Poster image"),
         promo: true,
       },
       {
@@ -1093,16 +1099,16 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         firstName: "Murray",
         lastName: "Bauman",
         actor: "Brett Gelman",
-        imageUrl: "https://static.wikia.nocookie.net/strangerthings8338/images/d/dd/Murray2.jpg/revision/latest/smart/width/300/height/300?cb=20201103150557",
-        posterUrl: "https://preview.redd.it/whats-your-opinion-on-murray-v0-170nejcuxtba1.png?auto=webp&s=095cf7e18e9a3d41505df5d5338f48e3c63da984",
+        imageUrl: toImage("https://static.wikia.nocookie.net/strangerthings8338/images/d/dd/Murray2.jpg/revision/latest/smart/width/300/height/300?cb=20201103150557", "Character image"),
+        posterUrl: toImage("https://preview.redd.it/whats-your-opinion-on-murray-v0-170nejcuxtba1.png?auto=webp&s=095cf7e18e9a3d41505df5d5338f48e3c63da984", "Poster image"),
         promo: true,
       },
       {
         id: "dr-kay",
         lastName: "Kay",
         actor: "Linda Hamilton",
-        imageUrl: "https://cdn.mos.cms.futurecdn.net/RQyWsaKTAKNjpksJFgjQBh.jpg",
-        posterUrl:"https://pbs.twimg.com/media/G9noTBvbIAA4Oeh?format=jpg&name=900x900",
+        imageUrl: toImage("https://cdn.mos.cms.futurecdn.net/RQyWsaKTAKNjpksJFgjQBh.jpg", "Character image"),
+        posterUrl:toImage("https://pbs.twimg.com/media/G9noTBvbIAA4Oeh?format=jpg&name=900x900", "Poster image"),
         promo: true,
         nickname: ["Dr. Kay"],
         goesByNickname: true,
@@ -1113,7 +1119,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         lastName: "Creel",
         actor: "Jamie Campbell Bower",
         imageUrl:
-          "https://preview.redd.it/vecnas-vision-v0-f44uvni8e31c1.jpg?auto=webp&s=2919d4f6232706aacb3c51d63131d3515f5e6a7d",
+          toImage("https://preview.redd.it/vecnas-vision-v0-f44uvni8e31c1.jpg?auto=webp&s=2919d4f6232706aacb3c51d63131d3515f5e6a7d", "Character image"),
         promo: true,
         nickname: ["Vecna"],
         goesByNickname: true,
@@ -1128,7 +1134,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         finaleEpisode: "Chapter Eight: The Upside Down",
         title: "Stranger Things, Season 1",
         posterUrl:
-          "https://i.ebayimg.com/images/g/8YcAAOSw-K9ZLtaa/s-l1600.webp",
+          toImage("https://i.ebayimg.com/images/g/8YcAAOSw-K9ZLtaa/s-l1600.webp", "Poster image"),
         episodeCount: 8,
       },
       {
@@ -1139,7 +1145,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         finaleEpisode: "Chapter Nine: The Gate",
         title: "Stranger Things, Season 2",
         posterUrl:
-          "https://i.ebayimg.com/images/g/LK4AAOSwkZdgZEyl/s-l1600.webp",
+          toImage("https://i.ebayimg.com/images/g/LK4AAOSwkZdgZEyl/s-l1600.webp", "Poster image"),
         episodeCount: 9,
       },
       {
@@ -1150,7 +1156,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         finaleEpisode: "Chapter Eight: The Battle of Starcourt",
         title: "Stranger Things, Season 3",
         posterUrl:
-          "http://www.lisaschmoelzer.at/wp-content/uploads/2019/07/StrangerThingsPoster-692x1024.jpg",
+          toImage("http://www.lisaschmoelzer.at/wp-content/uploads/2019/07/StrangerThingsPoster-692x1024.jpg", "Poster image"),
         episodeCount: 8,
       },
       {
@@ -1161,7 +1167,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         finaleEpisode: "Chapter Nine: The Piggyback",
         title: "Stranger Things, Season 4",
         posterUrl:
-          "https://miro.medium.com/v2/resize:fit:720/format:webp/0*9qnmU5A1A-mSju2c",
+          toImage("https://miro.medium.com/v2/resize:fit:720/format:webp/0*9qnmU5A1A-mSju2c", "Poster image"),
         episodeCount: 9,
       },
       {
@@ -1173,7 +1179,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
         finaleEpisode: "Chapter Eight: The Rightside Up",
         title: "Stranger Things, Season 5",
         posterUrl:
-          "https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg",
+          toImage("https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg", "Poster image"),
         episodeCount: 8,
       },
     ],
@@ -1233,14 +1239,14 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
     related: [
       {
         id: "stranger-things-tales-from-85",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BMWU5NzgzY2QtNDVjZS00NDFkLThmMzctNTIzZmY5ZWYxZTE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMWU5NzgzY2QtNDVjZS00NDFkLThmMzctNTIzZmY5ZWYxZTE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image")
       }, 
       ],
   }, 
    {
     id:"from", 
     title: "From", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BNDAwNDljNWEtNWE1Zi00YjFlLWEzM2UtY2E3ZTM1MTcxMTcyXkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BNDAwNDljNWEtNWE1Zi00YjFlLWEzM2UtY2E3ZTM1MTcxMTcyXkEyXkFqcGc@._V1_.jpg", "Poster image"),
     firstAirDate: "2022",
     genre: "fantasy",
 tags: [
@@ -1254,7 +1260,7 @@ tags: [
     id: "smallville",
     title: "Smallville",
     posterUrl:
-      "https://i.ebayimg.com/00/s/MTYwMFgxMDc4/z/EgAAAOSw4h9lruPO/$_57.JPG?set_id=880000500F",
+      toImage("https://i.ebayimg.com/00/s/MTYwMFgxMDc4/z/EgAAAOSw4h9lruPO/$_57.JPG?set_id=880000500F", "Poster image"),
     country: "US",
     language: "En",
     firstAirDate: "October 16, 2001",
@@ -1277,8 +1283,8 @@ tags: [
         firstName: "Clark",
         lastName: "Kent",
         actor: "Tom Welling",
-        imageUrl: "https://tvovermind.com/wp-content/uploads/2021/09/serie-smallville-ator-tom-welling-credito-divulgacao-the-cw-grande.jpg",
-        posterUrl: "https://i.pinimg.com/736x/13/d9/03/13d903d03aaedc4dc62cad51fdbd894d.jpg",
+        imageUrl: toImage("https://tvovermind.com/wp-content/uploads/2021/09/serie-smallville-ator-tom-welling-credito-divulgacao-the-cw-grande.jpg", "Character image"),
+        posterUrl: toImage("https://i.pinimg.com/736x/13/d9/03/13d903d03aaedc4dc62cad51fdbd894d.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1286,8 +1292,8 @@ tags: [
         firstName: "Lana",
         lastName: "Lang",
         actor: "Kristin Kreuk",
-        imageUrl: "https://i.ytimg.com/vi/4I-XDv3f6Ds/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA-mimP1uAgVTogoADgdwEyeMeLTQ",
-        posterUrl: "https://i.ebayimg.com/images/g/8FsAAOSwnsljvaWa/s-l1600.webp",
+        imageUrl: toImage("https://i.ytimg.com/vi/4I-XDv3f6Ds/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLA-mimP1uAgVTogoADgdwEyeMeLTQ", "Character image"),
+        posterUrl: toImage("https://i.ebayimg.com/images/g/8FsAAOSwnsljvaWa/s-l1600.webp", "Poster image"),
         promo: true,
       },
       {
@@ -1295,8 +1301,8 @@ tags: [
         firstName: "Lex",
         lastName: "Luthor",
         actor: "Michael Rosenbaum",
-        imageUrl: "https://bleedingcool.com/wp-content/uploads/2024/02/lexluthorsmallville-1-2000x1125.jpg",
-        posterUrl: "https://i.namu.wiki/i/I9C4uHAGeVd9Poo9phWmXTSsHFByp_ahK6G6jOq_-HyaEv063F-tXKBvZQ5xs4QaZDEkcyScnPdziVJmzenExg.webp",
+        imageUrl: toImage("https://bleedingcool.com/wp-content/uploads/2024/02/lexluthorsmallville-1-2000x1125.jpg", "Character image"),
+        posterUrl: toImage("https://i.namu.wiki/i/I9C4uHAGeVd9Poo9phWmXTSsHFByp_ahK6G6jOq_-HyaEv063F-tXKBvZQ5xs4QaZDEkcyScnPdziVJmzenExg.webp", "Poster image"),
         promo: true,
       },
       {
@@ -1304,8 +1310,8 @@ tags: [
         firstName: "Lois",
         lastName: "Lane",
         actor: "Erica Durance",
-        imageUrl: "https://i.redd.it/who-do-you-consider-the-female-lead-of-season-8-v0-d7o8rvoqo31g1.jpg?width=967&format=pjpg&auto=webp&s=357d836afdaf3e3c2fe2be9f1845496084a04648",
-        posterUrl: "https://i.ebayimg.com/images/g/HywAAOSwRxpk1M8X/s-l1600.webp",
+        imageUrl: toImage("https://i.redd.it/who-do-you-consider-the-female-lead-of-season-8-v0-d7o8rvoqo31g1.jpg?width=967&format=pjpg&auto=webp&s=357d836afdaf3e3c2fe2be9f1845496084a04648", "Character image"),
+        posterUrl: toImage("https://i.ebayimg.com/images/g/HywAAOSwRxpk1M8X/s-l1600.webp", "Poster image"),
         promo: true,
       },
       {
@@ -1313,8 +1319,8 @@ tags: [
         firstName: "Chloe",
         lastName: "Sullivan",
         actor: "Allison Mack",
-        imageUrl: "https://i.pinimg.com/736x/43/f8/56/43f856e57c186a9fbdd5ae5d83db2234.jpg",
-         posterUrl: "https://i.pinimg.com/736x/bb/e3/b6/bbe3b69b5c23cb7464c218b8770bec9b.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/43/f8/56/43f856e57c186a9fbdd5ae5d83db2234.jpg", "Character image"),
+         posterUrl: toImage("https://i.pinimg.com/736x/bb/e3/b6/bbe3b69b5c23cb7464c218b8770bec9b.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1322,8 +1328,8 @@ tags: [
         firstName: "Jonathan",
         lastName: "Kent",
         actor: "John Schneider",
-        imageUrl: "https://i.pinimg.com/736x/71/9f/5c/719f5c6a9f98264d87c2ceead185c3f3.jpg",
-        posterUrl: "https://photos1.blogger.com/blogger/7807/2295/1600/john%20schneider%202.jpg",
+        imageUrl: toImage("https://i.pinimg.com/736x/71/9f/5c/719f5c6a9f98264d87c2ceead185c3f3.jpg", "Character image"),
+        posterUrl: toImage("https://photos1.blogger.com/blogger/7807/2295/1600/john%20schneider%202.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1331,8 +1337,8 @@ tags: [
         firstName: "Martha",
         lastName: "Kent",
         actor: "Annette O'Toole",
-        imageUrl: "https://i.pinimg.com/564x/ba/82/16/ba82168d45cc64f2655b87e307be0c77.jpg",
-        posterUrl: "https://static.hdrezka.ac/i/2016/6/23/kbc68e2144712zt15p65b.jpeg",
+        imageUrl: toImage("https://i.pinimg.com/564x/ba/82/16/ba82168d45cc64f2655b87e307be0c77.jpg", "Character image"),
+        posterUrl: toImage("https://static.hdrezka.ac/i/2016/6/23/kbc68e2144712zt15p65b.jpeg", "Poster image"),
         promo: true,
       },
       {
@@ -1340,8 +1346,8 @@ tags: [
         firstName: "Lionel",
         lastName: "Luthor",
         actor: "John Glover",
-        imageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyupBcDngSZ1h4_ZeM18UGeK3B7iKUSxjpQpyYFiIg4h3fIyqMGdODepGrcGN_ON2QeI_VTRosdTTsIdiKprqtw4sdT6ixVE98MYbuIjwafBW4yAvHRW1rqJP1bgOTjJaOqmiHoV8cjAvQmcEuP3HFel4GKV815tPvUNnN7l_pqb9DuIWaADwUXsHk/s1120/Smallville-108-Lionel-Luthor.jpg",
-        posterUrl: "https://i.redd.it/1yzeok3nim2c1.jpg",
+        imageUrl: toImage("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyupBcDngSZ1h4_ZeM18UGeK3B7iKUSxjpQpyYFiIg4h3fIyqMGdODepGrcGN_ON2QeI_VTRosdTTsIdiKprqtw4sdT6ixVE98MYbuIjwafBW4yAvHRW1rqJP1bgOTjJaOqmiHoV8cjAvQmcEuP3HFel4GKV815tPvUNnN7l_pqb9DuIWaADwUXsHk/s1120/Smallville-108-Lionel-Luthor.jpg", "Character image"),
+        posterUrl: toImage("https://i.redd.it/1yzeok3nim2c1.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1349,8 +1355,8 @@ tags: [
         firstName: "Peter",
         lastName: "Ross",
         actor: "Sam Jones III",
-        imageUrl: "https://static.wikia.nocookie.net/superman/images/a/aa/Pete_Ross_-_Sam_Jones.jpg/revision/latest?cb=20160827172248",
-        posterUrl: "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/09/sam-jones-iii-as-pete-ross-from-smallville.jpg?w=1200&h=628&fit=crop",
+        imageUrl: toImage("https://static.wikia.nocookie.net/superman/images/a/aa/Pete_Ross_-_Sam_Jones.jpg/revision/latest?cb=20160827172248", "Character image"),
+        posterUrl: toImage("https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/09/sam-jones-iii-as-pete-ross-from-smallville.jpg?w=1200&h=628&fit=crop", "Poster image"),
         promo: true,
         nickname: ["Pete"],
         goesByNickname: true,
@@ -1360,8 +1366,8 @@ tags: [
         firstName: "Henry-James",
         lastName: "Olsen",
         actor: "Aaron Ashmore",
-        imageUrl: "https://pbs.twimg.com/media/HITGXkYWkAAHdFp.jpg",
-        posterUrl: "https://i.pinimg.com/736x/73/22/be/7322bee6bd6efba43384694e9060617b.jpg",
+        imageUrl: toImage("https://pbs.twimg.com/media/HITGXkYWkAAHdFp.jpg", "Character image"),
+        posterUrl: toImage("https://i.pinimg.com/736x/73/22/be/7322bee6bd6efba43384694e9060617b.jpg", "Poster image"),
         promo: true,
         nickname: ["Jimmy"],
         goesByNickname: true
@@ -1371,8 +1377,8 @@ tags: [
         firstName: "Kara",
         lastName: "Kent",
         actor: "Laura Vandervoort",
-        imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBd-UCqJgosBqtZnol9d_tSe_q2q7xC8AyGnAkByD3cp4l4ZlhwYRHNi9m&s=10",
-        posterUrl: "https://preview.redd.it/supergirl-laura-vandervoort-v0-akaex1edj20c1.jpg?width=1080&crop=smart&auto=webp&s=0cb4475b65f8a5ed24b0fb90682c350afc2e6140",
+        imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBd-UCqJgosBqtZnol9d_tSe_q2q7xC8AyGnAkByD3cp4l4ZlhwYRHNi9m&s=10", "Character image"),
+        posterUrl: toImage("https://preview.redd.it/supergirl-laura-vandervoort-v0-akaex1edj20c1.jpg?width=1080&crop=smart&auto=webp&s=0cb4475b65f8a5ed24b0fb90682c350afc2e6140", "Poster image"),
         promo: true,
       },
     ],
@@ -1386,7 +1392,7 @@ tags: [
         finaleEpisode: "Tempest",
         title: "Smallville, Season 1",
         posterUrl:
-          "https://m.media-amazon.com/images/I/81aShIuryPL._AC_SL1500_.jpg",
+          toImage("https://m.media-amazon.com/images/I/81aShIuryPL._AC_SL1500_.jpg", "Poster image"),
         episodeCount: 21,
       },
       {
@@ -1398,7 +1404,7 @@ tags: [
         finaleEpisode: "Exodus",
         title: "Smallville, Season 2",
         posterUrl:
-          "https://m.media-amazon.com/images/I/518qYq3I-wL._AC_UF894,1000_QL80_.jpg",
+          toImage("https://m.media-amazon.com/images/I/518qYq3I-wL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 23,
       },
       {
@@ -1410,7 +1416,7 @@ tags: [
         finaleEpisode: "Covenant",
         title: "Smallville, Season 3",
         posterUrl:
-          "https://m.media-amazon.com/images/I/91ffFyuGqjL._AC_SL1500_.jpg",
+          toImage("https://m.media-amazon.com/images/I/91ffFyuGqjL._AC_SL1500_.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1422,7 +1428,7 @@ tags: [
         finaleEpisode: "Commencement",
         title: "Smallville, Season 4",
         posterUrl:
-          "https://m.media-amazon.com/images/I/916s4wnUeoL._AC_SL1500_.jpg",
+          toImage("https://m.media-amazon.com/images/I/916s4wnUeoL._AC_SL1500_.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1434,7 +1440,7 @@ tags: [
         finaleEpisode: "Vessel",
         title: "Smallville, Season 5",
         posterUrl:
-          "https://m.media-amazon.com/images/I/71zVXXpMhJL._AC_UF894,1000_QL80_.jpg",
+          toImage("https://m.media-amazon.com/images/I/71zVXXpMhJL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1446,7 +1452,7 @@ tags: [
         finaleEpisode: "Phantom",
         title: "Smallville, Season 6",
         posterUrl:
-          "https://m.media-amazon.com/images/I/71wVNVavUeL._AC_UF894,1000_QL80_.jpg",
+          toImage("https://m.media-amazon.com/images/I/71wVNVavUeL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1458,7 +1464,7 @@ tags: [
         finaleEpisode: "Arctic",
         title: "Smallville, Season 7",
         posterUrl:
-          "https://i.ebayimg.com/images/g/A0EAAMXQU6tQ9xg3/s-l960.webp",
+          toImage("https://i.ebayimg.com/images/g/A0EAAMXQU6tQ9xg3/s-l960.webp", "Poster image"),
         episodeCount: 20,
       },
       {
@@ -1470,7 +1476,7 @@ tags: [
         finaleEpisode: "Doomsday",
         title: "Smallville, Season 8",
         posterUrl:
-          "https://m.media-amazon.com/images/I/91aIzoIil-L._AC_SL1500_.jpg",
+          toImage("https://m.media-amazon.com/images/I/91aIzoIil-L._AC_SL1500_.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1482,7 +1488,7 @@ tags: [
         finaleEpisode: "Salvation",
         title: "Smallville, Season 9",
         posterUrl:
-          "https://m.media-amazon.com/images/I/613aP3zxrSL._AC_UF894,1000_QL80_.jpg",
+          toImage("https://m.media-amazon.com/images/I/613aP3zxrSL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 21,
       },
       {
@@ -1494,7 +1500,7 @@ tags: [
         finaleEpisode: "Finale",
         title: "Smallville, Season 10",
         posterUrl:
-          "https://media.themoviedb.org/t/p/w500/nUiw76eCg1uT8uz5Ibtu6FWYlgX.jpg",
+          toImage("https://media.themoviedb.org/t/p/w500/nUiw76eCg1uT8uz5Ibtu6FWYlgX.jpg", "Poster image"),
         episodeCount: 22,
       },
     ],
@@ -1617,7 +1623,7 @@ tags: [
   {
     id:"outlander", 
     title: "Outlander", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMTc4M2JmYmEtMjJhOC00MmRlLThhZDEtMWRhZTZiNTI0ZDZhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMTc4M2JmYmEtMjJhOC00MmRlLThhZDEtMWRhZTZiNTI0ZDZhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     firstAirDate: "2014",
     lastAirDate: "2026",
     genre: "fantasy",
@@ -1633,7 +1639,7 @@ tags: [
   {
     id:"heroes",
     title: "Heroes", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMjI3ODU0OTQ1MV5BMl5BanBnXkFtZTgwNzI0MTQ2MzE@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMjI3ODU0OTQ1MV5BMl5BanBnXkFtZTgwNzI0MTQ2MzE@._V1_.jpg", "Poster image"),
     firstAirDate: "2006", 
     lastAirDate: "2010",
     genre: "fantasy",
@@ -1648,7 +1654,7 @@ tags: [
     title: "Supergirl", 
     firstAirDate: "2015",
     lastAirDate: "2021",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BZGM4MzY3NzYtYjViZS00MmE4LTgxZmMtNTZkNDM5MDIwMDg1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BZGM4MzY3NzYtYjViZS00MmE4LTgxZmMtNTZkNDM5MDIwMDg1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     genre: "fantasy",
 tags: [
       "Action",
@@ -1662,7 +1668,7 @@ tags: [
   {
     id:"arrow", 
     title: "Arrow", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BNjRlNjNlY2YtYzQxNS00ZTUzLTkwMTQtMjM0YjZlOWQwZmFkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BNjRlNjNlY2YtYzQxNS00ZTUzLTkwMTQtMjM0YjZlOWQwZmFkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     firstAirDate: "2012",
     lastAirDate: "2020",
     genre: "fantasy",
@@ -1678,7 +1684,7 @@ tags: [
   {
     id:"lost", 
     title:"Lost",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BZmZhY2ViYzYtMTQ0NS00NDcyLWIxZTYtMGUyODE0NDA0NmNkXkEyXkFqcGc@._V1_.jpg", 
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BZmZhY2ViYzYtMTQ0NS00NDcyLWIxZTYtMGUyODE0NDA0NmNkXkEyXkFqcGc@._V1_.jpg", "Poster image"), 
     firstAirDate: "2004", 
     lastAirDate:"2010",
     genre: "fantasy",
@@ -1697,7 +1703,7 @@ tags: [
   {
     id:"once-upon-a-time", 
     title:"Once Upon A Time", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BZDgwNTcwYmMtNjVmNi00NDdkLTllY2MtYmQ4MTM3ZThjZTllXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BZDgwNTcwYmMtNjVmNi00NDdkLTllY2MtYmQ4MTM3ZThjZTllXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     firstAirDate: "2014", 
     lastAirDate:"2026",
     genre: "fantasy",
@@ -1710,7 +1716,7 @@ tags: [
   {
     id:"fringe", 
     title:"Fringe", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMWVlMmE1MmEtNjhjMC00MDdmLWIzZGMtNjc1YTZmNDc2MWExXkEyXkFqcGc@._V1_.jpg", "Poster image"),
     firstAirDate: "2008",
     lastAirDate: "2013",
     genre: "fantasy",
@@ -1724,7 +1730,7 @@ tags: [
   {
     id:"grimm", 
     title:"Grimm", 
-    posterUrl: "https://image.tmdb.org/t/p/original/iOptnt1QHi6bIHmOq6adnZTV0bU.jpg",
+    posterUrl: toImage("https://image.tmdb.org/t/p/original/iOptnt1QHi6bIHmOq6adnZTV0bU.jpg", "Poster image"),
     firstAirDate: "2011",
     lastAirDate: "2017",
     genre: "fantasy",
@@ -1755,7 +1761,7 @@ tags: [
     language: "en",
     country: "US",
     posterUrl:
-      "https://static1.srcdn.com/wordpress/wp-content/uploads/2022/11/The-Vampire-Diaries-New-Poster.jpg",
+      toImage("https://static1.srcdn.com/wordpress/wp-content/uploads/2022/11/The-Vampire-Diaries-New-Poster.jpg", "Poster image"),
     numberOfSeasons: 8,
     numberOfEpisodes: 171,
     mainCharacters: [
@@ -1764,8 +1770,8 @@ tags: [
         firstName: "Elena",
         lastName: "Gilbert",
         actor: "Nina Dobrev",
-        imageUrl: "https://i.redd.it/xb4t1scierv91.jpg",
-        posterUrl:  "https://preview.redd.it/almost-done-with-season-6-and-feel-like-elena-wasnt-even-a-v0-1o0lsxjttckd1.jpeg?auto=webp&s=5a34a469d2a7fe65d156da6ef5057b5a3c572ea2",
+        imageUrl: toImage("https://i.redd.it/xb4t1scierv91.jpg", "Character image"),
+        posterUrl:  toImage("https://preview.redd.it/almost-done-with-season-6-and-feel-like-elena-wasnt-even-a-v0-1o0lsxjttckd1.jpeg?auto=webp&s=5a34a469d2a7fe65d156da6ef5057b5a3c572ea2", "Poster image"),
         promo: true,
       },
       {
@@ -1773,8 +1779,8 @@ tags: [
         firstName: "Stefan",
         lastName: "Salvatore",
         actor: "Paul Wesley",
-        imageUrl: "https://static.wikia.nocookie.net/vampires/images/a/ae/I-would-die-for-stefan-salvatore-v0-ywjftkrjl2d81.jpg/revision/latest?cb=20240715135421",
-        posterUrl:  "https://www.tvline.com/tvline/interviews/vampire-diaries-caroline-stefan-elena-spoilers-season-6-581800/vampire-diaries-stefan.jpg",
+        imageUrl: toImage("https://static.wikia.nocookie.net/vampires/images/a/ae/I-would-die-for-stefan-salvatore-v0-ywjftkrjl2d81.jpg/revision/latest?cb=20240715135421", "Character image"),
+        posterUrl:  toImage("https://www.tvline.com/tvline/interviews/vampire-diaries-caroline-stefan-elena-spoilers-season-6-581800/vampire-diaries-stefan.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1782,8 +1788,8 @@ tags: [
         firstName: "Damon",
         lastName: "Salvatore",
         actor: "Ian Somerhalder",
-        imageUrl: "https://preview.redd.it/damons-redemption-v0-etkw930gn67g1.jpeg?width=1080&crop=smart&auto=webp&s=a1241d6b8c9d12b3249a9f1c165d706b1331b2b6",
-        posterUrl: "https://i.ebayimg.com/images/g/6PEAAOSwqu9VQM8W/s-l1200.jpg",
+        imageUrl: toImage("https://preview.redd.it/damons-redemption-v0-etkw930gn67g1.jpeg?width=1080&crop=smart&auto=webp&s=a1241d6b8c9d12b3249a9f1c165d706b1331b2b6", "Character image"),
+        posterUrl: toImage("https://i.ebayimg.com/images/g/6PEAAOSwqu9VQM8W/s-l1200.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1791,8 +1797,8 @@ tags: [
         firstName: "Jeremy",
         lastName: "Gilbert",
         actor: "Steven R. McQueen",
-        imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCzthpmTIrxXJRIJTv2DSXezIi_LwJY2c2eGSpMlOlx0GXShBlh0dhvCE&s=10",
-        posterUrl: "https://static1.purebreak.com.br/articles/9/16/67/9/@/83128-steven-r-mcqueen-o-jeremy-de-the-580x0-3.jpg",
+        imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCzthpmTIrxXJRIJTv2DSXezIi_LwJY2c2eGSpMlOlx0GXShBlh0dhvCE&s=10", "Character image"),
+        posterUrl: toImage("https://static1.purebreak.com.br/articles/9/16/67/9/@/83128-steven-r-mcqueen-o-jeremy-de-the-580x0-3.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1800,8 +1806,8 @@ tags: [
         firstName: "Bonnie",
         lastName: "Bennett",
         actor: "Kat Graham",
-        imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7DajCOgLu0_HzV59KjYJchxqjDU-GEHx5KKKBK8R2JRvuhmLy98SjB0U&s=10",
-        posterUrl: "https://static.wikia.nocookie.net/p__/images/a/a4/Bonnie_Bennett_Season_6.jpg/revision/latest?cb=20141101190715&path-prefix=",
+        imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7DajCOgLu0_HzV59KjYJchxqjDU-GEHx5KKKBK8R2JRvuhmLy98SjB0U&s=10", "Character image"),
+        posterUrl: toImage("https://static.wikia.nocookie.net/p__/images/a/a4/Bonnie_Bennett_Season_6.jpg/revision/latest?cb=20141101190715&path-prefix=", "Poster image"),
         promo: true,
       },
       {
@@ -1809,8 +1815,8 @@ tags: [
         firstName: "Caroline",
         lastName: "Forbes",
         actor: "Candice King",
-        imageUrl: "https://preview.redd.it/we-listen-and-we-dont-judge-caroline-forbes-edition-v0-kpmlbztqweae1.jpeg?width=640&crop=smart&auto=webp&s=983673ecf9946f39e8ce1e2c9012a0ac5cb39185",
-        posterUrl: "https://pbs.twimg.com/media/ELOnEprWoAE4eDd.jpg",
+        imageUrl: toImage("https://preview.redd.it/we-listen-and-we-dont-judge-caroline-forbes-edition-v0-kpmlbztqweae1.jpeg?width=640&crop=smart&auto=webp&s=983673ecf9946f39e8ce1e2c9012a0ac5cb39185", "Character image"),
+        posterUrl: toImage("https://pbs.twimg.com/media/ELOnEprWoAE4eDd.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1818,8 +1824,8 @@ tags: [
         firstName: "Tyler",
         lastName: "Lockwood",
         actor: "Michael Trevino",
-        imageUrl: "https://preview.redd.it/why-was-tyler-in-season-6-he-was-the-most-useless-character-v0-lxpikxnzezcb1.jpg?width=640&crop=smart&auto=webp&s=1fc92d228f83176d96b392ba24f321aa2ca3c536",
-        posterUrl: "https://static.wikia.nocookie.net/p__/images/f/f1/Tyler_Lockwood_Season_6.jpg/revision/latest?cb=20141101191844&path-prefix=",
+        imageUrl: toImage("https://preview.redd.it/why-was-tyler-in-season-6-he-was-the-most-useless-character-v0-lxpikxnzezcb1.jpg?width=640&crop=smart&auto=webp&s=1fc92d228f83176d96b392ba24f321aa2ca3c536", "Character image"),
+        posterUrl: toImage("https://static.wikia.nocookie.net/p__/images/f/f1/Tyler_Lockwood_Season_6.jpg/revision/latest?cb=20141101191844&path-prefix=", "Poster image"),
         promo: true,
       },
       {
@@ -1827,8 +1833,8 @@ tags: [
         firstName: "Alaric",
         lastName: "Saltzman",
         actor: "Matt Davis",
-        imageUrl: "https://i.pinimg.com/474x/2d/08/90/2d08907e9514e218fc2b76beaf51c5a3.jpg",
-        posterUrl: "https://i.redd.it/4ijaozomtbj61.jpg",
+        imageUrl: toImage("https://i.pinimg.com/474x/2d/08/90/2d08907e9514e218fc2b76beaf51c5a3.jpg", "Character image"),
+        posterUrl: toImage("https://i.redd.it/4ijaozomtbj61.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1836,8 +1842,8 @@ tags: [
         firstName: "Klaus",
         lastName: "Mikaelsson",
         actor: "Joseph Morgan",
-        imageUrl: "https://preview.redd.it/klaus-season-3-of-tvd-is-peak-male-attractiveness-for-me-v0-c58m67yv1zoe1.jpg?width=640&crop=smart&auto=webp&s=c4dc86c6807e1f0cceab3807dfcc8c47bca4524d",
-        posterUrl:  "https://i.pinimg.com/564x/86/e3/8b/86e38bcd137155b9325cdf41dc6a9f95.jpg",
+        imageUrl: toImage("https://preview.redd.it/klaus-season-3-of-tvd-is-peak-male-attractiveness-for-me-v0-c58m67yv1zoe1.jpg?width=640&crop=smart&auto=webp&s=c4dc86c6807e1f0cceab3807dfcc8c47bca4524d", "Character image"),
+        posterUrl:  toImage("https://i.pinimg.com/564x/86/e3/8b/86e38bcd137155b9325cdf41dc6a9f95.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1845,8 +1851,8 @@ tags: [
         firstName: "Lorenzo",
         lastName: "St. John",
         actor: "Michael Malarkey",
-        imageUrl: "https://pbs.twimg.com/media/Ejl0z78XcAMLStH.jpg",
-        posterUrl: "https://scontent.fbma6-1.fna.fbcdn.net/v/t39.30808-6/506449592_1373793850568105_681691114474787311_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=eIbqAMfXkPQQ7kNvwHcXgGk&_nc_oc=AdmRutM2dY4GYArzRxn3x5zu3VxzrD7eT1Rh0Nx-gfTXG4Inl1bB5SgMp7kuf31ptd4&_nc_zt=23&_nc_ht=scontent.fbma6-1.fna&_nc_gid=NOFFjaAgXe3AlVdoQ002fw&oh=00_AfqGhjFxLMZsqbZEHwS1CHQ1O_IMUwVAwaq8giL7arWL7Q&oe=6975B53A",
+        imageUrl: toImage("https://pbs.twimg.com/media/Ejl0z78XcAMLStH.jpg", "Character image"),
+        posterUrl: toImage("https://scontent.fbma6-1.fna.fbcdn.net/v/t39.30808-6/506449592_1373793850568105_681691114474787311_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=eIbqAMfXkPQQ7kNvwHcXgGk&_nc_oc=AdmRutM2dY4GYArzRxn3x5zu3VxzrD7eT1Rh0Nx-gfTXG4Inl1bB5SgMp7kuf31ptd4&_nc_zt=23&_nc_ht=scontent.fbma6-1.fna&_nc_gid=NOFFjaAgXe3AlVdoQ002fw&oh=00_AfqGhjFxLMZsqbZEHwS1CHQ1O_IMUwVAwaq8giL7arWL7Q&oe=6975B53A", "Poster image"),
         promo: true,
         nickname: ["Enzo"],
       },
@@ -1856,8 +1862,8 @@ tags: [
         firstName: "Matt",
         lastName: "Donovan",
         actor: "Zach Roerig",
-        imageUrl: "https://preview.redd.it/say-something-nice-about-matt-donovan-v0-c8iu99xfhrmd1.jpeg?auto=webp&s=91149b51cabf9db3aad5910ff02128f3cc32fe57",
-        posterUrl: "https://i.ebayimg.com/images/g/wxkAAOSwQUdkoddj/s-l1200.jpg",
+        imageUrl: toImage("https://preview.redd.it/say-something-nice-about-matt-donovan-v0-c8iu99xfhrmd1.jpeg?auto=webp&s=91149b51cabf9db3aad5910ff02128f3cc32fe57", "Character image"),
+        posterUrl: toImage("https://i.ebayimg.com/images/g/wxkAAOSwQUdkoddj/s-l1200.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1865,8 +1871,8 @@ tags: [
         firstName: "Jenna",
         lastName: "Sommers",
         actor: "Sara Canning",
-        imageUrl: "https://i.redd.it/6jrsxwkg2w4c1.jpeg",
-        posterUrl: "https://imagez.tmz.com/image/08/4by3/2022/01/28/08465c8a86bd440ab0b215b60e46a79b_xl.jpg",
+        imageUrl: toImage("https://i.redd.it/6jrsxwkg2w4c1.jpeg", "Character image"),
+        posterUrl: toImage("https://imagez.tmz.com/image/08/4by3/2022/01/28/08465c8a86bd440ab0b215b60e46a79b_xl.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -1875,7 +1881,7 @@ tags: [
         lastName: "Donovan",
         actor: "Kayla Ewell",
         imageUrl:
-          "https://i.pinimg.com/736x/a2/cf/ba/a2cfba76c8f8355849b6941ec60f4bd1.jpg",
+          toImage("https://i.pinimg.com/736x/a2/cf/ba/a2cfba76c8f8355849b6941ec60f4bd1.jpg", "Character image"),
         promo: false,
       },
     ],
@@ -1889,7 +1895,7 @@ tags: [
         finaleEpisode: "Founder's Day",
         title: "The Vampire Diaries, Season 1",
         posterUrl:
-          "https://assets.mycast.io/posters/the-vampire-diaries-fan-casting-poster-47929-large.jpg?1595364878",
+          toImage("https://assets.mycast.io/posters/the-vampire-diaries-fan-casting-poster-47929-large.jpg?1595364878", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1901,7 +1907,7 @@ tags: [
         finaleEpisode: "As I Lay Dying",
         title: "The Vampire Diaries, Season 2",
         posterUrl:
-          "https://irs.www.warnerbros.com/keyart-jpeg/vampire_diaries_season2_keyart.jpg",
+          toImage("https://irs.www.warnerbros.com/keyart-jpeg/vampire_diaries_season2_keyart.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1913,7 +1919,7 @@ tags: [
         finaleEpisode: "The Departed",
         title: "The Vampire Diaries, Season 3",
         posterUrl:
-          "https://i.ebayimg.com/images/g/7rEAAOSwaVBlpoa6/s-l1600.webp",
+          toImage("https://i.ebayimg.com/images/g/7rEAAOSwaVBlpoa6/s-l1600.webp", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1925,7 +1931,7 @@ tags: [
         finaleEpisode: "Graduation",
         title: "The Vampire Diaries, Season 4",
         posterUrl:
-          "https://th.bing.com/th/id/OIP.IWL4RTQpoksGNVFdhjklHgHaLM?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+          toImage("https://th.bing.com/th/id/OIP.IWL4RTQpoksGNVFdhjklHgHaLM?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1937,7 +1943,7 @@ tags: [
         finaleEpisode: "Home",
         title: "The Vampire Diaries, Season 5",
         posterUrl:
-          "https://imusic.b-cdn.net/images/item/original/408/5051892163408.jpg?vampire-diaries-s5-dvds-2014-the-vampire-diaries-season-5-dvd&class=scaled&v=1405954495",
+          toImage("https://imusic.b-cdn.net/images/item/original/408/5051892163408.jpg?vampire-diaries-s5-dvds-2014-the-vampire-diaries-season-5-dvd&class=scaled&v=1405954495", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1949,7 +1955,7 @@ tags: [
         finaleEpisode: "I'm Thinking of You All the While",
         title: "The Vampire Diaries, Season 6",
         posterUrl:
-          "https://i.pinimg.com/736x/4d/aa/ad/4daaadd22b32a65b4ab1d4308523b7ab.jpg",
+          toImage("https://i.pinimg.com/736x/4d/aa/ad/4daaadd22b32a65b4ab1d4308523b7ab.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1961,7 +1967,7 @@ tags: [
         finaleEpisode: "Gods and Monsters",
         title: "The Vampire Diaries, Season 7",
         posterUrl:
-          "https://i.pinimg.com/736x/3e/67/7e/3e677e4184179912bf4d07b7db8b7054.jpg",
+          toImage("https://i.pinimg.com/736x/3e/67/7e/3e677e4184179912bf4d07b7db8b7054.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -1973,7 +1979,7 @@ tags: [
         finaleEpisode: "I Was Feeling Epic",
         title: "The Vampire Diaries, Season 8",
         posterUrl:
-          "https://i.pinimg.com/736x/5f/de/49/5fde492015d389cf663a7a7c38b95f52.jpg",
+          toImage("https://i.pinimg.com/736x/5f/de/49/5fde492015d389cf663a7a7c38b95f52.jpg", "Poster image"),
         episodeCount: 16,
       },
     ],
@@ -2058,34 +2064,34 @@ tags: [
       { 
         id: "the-vampire-diaries-book",
         title: "The Vampire Diaries (Book Series)",
-        posterUrl: "https://cdn.shopify.com/s/files/1/0338/4872/1545/products/61pi-TJdTUL.jpg?v=1646235983",
+        posterUrl: toImage("https://cdn.shopify.com/s/files/1/0338/4872/1545/products/61pi-TJdTUL.jpg?v=1646235983", "Poster image"),
       },
       { 
         id: "the-vampire-diaries-a-darker-truth",
         title: "The Vampire Diaries: A Darker Truth",
-        posterUrl: "https://media.myshows.me/shows/normal/3/cf/3cf47a65016b392436a23dd290f32a73.jpg",
+        posterUrl: toImage("https://media.myshows.me/shows/normal/3/cf/3cf47a65016b392436a23dd290f32a73.jpg", "Poster image"),
       },
       { 
         id: "the-originals",
         title: "The Originals",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BNTQzMTExNzU0NV5BMl5BanBnXkFtZTgwMjgzNDIxMDE@._V1_.jpg",
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BNTQzMTExNzU0NV5BMl5BanBnXkFtZTgwMjgzNDIxMDE@._V1_.jpg", "Poster image"),
       },
       { 
         id: "the-originals-the-awakening",
         title: "The Originals: The Awakening",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BMTllMmNlZmYtZGJmNS00NGJjLWFkZTgtNjU5OTM4MDk3ZGRjXkEyXkFqcGc@._V1_.jpg",
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMTllMmNlZmYtZGJmNS00NGJjLWFkZTgtNjU5OTM4MDk3ZGRjXkEyXkFqcGc@._V1_.jpg", "Poster image"),
       },
       { 
         id: "legacies",
         title: "Legacies",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BZmMzYzYwMjItOWRiNi00NmU3LWI2ZjktOWFjYzI5ZmI4ZDI0XkEyXkFqcGc@._V1_.jpg",
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BZmMzYzYwMjItOWRiNi00NmU3LWI2ZjktOWFjYzI5ZmI4ZDI0XkEyXkFqcGc@._V1_.jpg", "Poster image"),
       },
     ],
   },
     {
     id: "wednesday",
     title: "Wednesday",
-    posterUrl: "https://media.s-bol.com/x56VGoEmY8O9/61MxzV/802x1200.jpg",
+    posterUrl: toImage("https://media.s-bol.com/x56VGoEmY8O9/61MxzV/802x1200.jpg", "Poster image"),
     country: "US",
     language: "En",
     firstAirDate: "November 23, 2022",
@@ -2108,8 +2114,8 @@ tags: [
         firstName: "Wednesday",
         lastName: "Addams",
         actor: "Jenna Ortega",
-        imageUrl: "https://assets.vogue.in/photos/63a539e408387311b87d6abe/2:3/w_2560%2Cc_limit/Wednesday%2520Addams%2520Vogue%2520India.jpg",
-        posterUrl: "https://i.pinimg.com/736x/32/52/5c/32525c5a02a623e84041ccd6d998b4d0.jpg",
+        imageUrl: toImage("https://assets.vogue.in/photos/63a539e408387311b87d6abe/2:3/w_2560%2Cc_limit/Wednesday%2520Addams%2520Vogue%2520India.jpg", "Character image"),
+        posterUrl: toImage("https://i.pinimg.com/736x/32/52/5c/32525c5a02a623e84041ccd6d998b4d0.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -2117,8 +2123,8 @@ tags: [
         firstName: "Enid",
         lastName: "Sinclair",
         actor: "Emma Myers",
-        imageUrl: "https://preview.redd.it/just-finished-binging-through-the-first-season-of-the-show-v0-b6bbjtqspnpf1.jpeg?width=640&crop=smart&auto=webp&s=255832cbd2a8d3f92d6d7eeeee80619a029057ab",
-        posterUrl: "https://cdn.polyspeak.ai/speakmaster/64ace6c40b68a9ff7f833124580e8d80.webp",
+        imageUrl: toImage("https://preview.redd.it/just-finished-binging-through-the-first-season-of-the-show-v0-b6bbjtqspnpf1.jpeg?width=640&crop=smart&auto=webp&s=255832cbd2a8d3f92d6d7eeeee80619a029057ab", "Character image"),
+        posterUrl: toImage("https://cdn.polyspeak.ai/speakmaster/64ace6c40b68a9ff7f833124580e8d80.webp", "Poster image"),
         promo: true,
       },
       {
@@ -2126,8 +2132,8 @@ tags: [
         firstName: "Tyler",
         lastName: "Galpin",
         actor: "Hunter Doohan",
-        imageUrl: "https://assets.mycast.io/actor_images/actor-tyler-galpin-wednesday-608847_large.jpg",
-        posterUrl:  "https://preview.redd.it/whos-a-worse-person-v0-s665t4wx2rpf1.jpg?width=1080&crop=smart&auto=webp&s=748e76b3bb781ec44ebb6a4a082033525a1e9ad6",
+        imageUrl: toImage("https://assets.mycast.io/actor_images/actor-tyler-galpin-wednesday-608847_large.jpg", "Character image"),
+        posterUrl:  toImage("https://preview.redd.it/whos-a-worse-person-v0-s665t4wx2rpf1.jpg?width=1080&crop=smart&auto=webp&s=748e76b3bb781ec44ebb6a4a082033525a1e9ad6", "Poster image"),
         promo: true,
       },
       {
@@ -2135,8 +2141,8 @@ tags: [
         firstName: "Xavier",
         lastName: "Thorpe",
         actor: "Percy Hynes White",
-        imageUrl: "https://i.redd.it/zlw7yhsbdt5b1.jpg",
-        posterUrl: "https://www.hindustantimes.com/ht-img/img/2025/08/06/1600x900/fdfddd_1754487194526_1754487207399.jpg",
+        imageUrl: toImage("https://i.redd.it/zlw7yhsbdt5b1.jpg", "Character image"),
+        posterUrl: toImage("https://www.hindustantimes.com/ht-img/img/2025/08/06/1600x900/fdfddd_1754487194526_1754487207399.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -2144,8 +2150,8 @@ tags: [
         firstName: "Larissa",
         lastName: "Weems",
         actor: "Gwendoline Christie",
-        imageUrl: "https://preview.redd.it/whats-your-favorite-principal-larissa-weems-quote-the-v0-ipfqiwe5ic6b1.jpg?width=640&crop=smart&auto=webp&s=248a66788704179a3f3360c0fdab247b2baa441e",
-        posterUrl: "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/08/mixcollage-14-aug-2025-04-12-pm-6162.jpg?q=70&fit=crop&w=1600&h=900&dpr=1",
+        imageUrl: toImage("https://preview.redd.it/whats-your-favorite-principal-larissa-weems-quote-the-v0-ipfqiwe5ic6b1.jpg?width=640&crop=smart&auto=webp&s=248a66788704179a3f3360c0fdab247b2baa441e", "Character image"),
+        posterUrl: toImage("https://static0.srcdn.com/wordpress/wp-content/uploads/2025/08/mixcollage-14-aug-2025-04-12-pm-6162.jpg?q=70&fit=crop&w=1600&h=900&dpr=1", "Poster image"),
         promo: true,
       },
       {
@@ -2153,8 +2159,8 @@ tags: [
         firstName: "Bianca",
         lastName: "Barclay",
         actor: "Joy Sunday",
-        imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHBBqLS-MlEgoYXk3dnU5QY6hfTx4Ti5dmP-2HE0QtHXIrP9v9GUH1Kkkz&s=10",
-        posterUrl: "https://i.pinimg.com/736x/9c/2a/30/9c2a30f658b1317b01a3a9f0f71409da.jpg",
+        imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHBBqLS-MlEgoYXk3dnU5QY6hfTx4Ti5dmP-2HE0QtHXIrP9v9GUH1Kkkz&s=10", "Character image"),
+        posterUrl: toImage("https://i.pinimg.com/736x/9c/2a/30/9c2a30f658b1317b01a3a9f0f71409da.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -2162,8 +2168,8 @@ tags: [
         firstName: "Ajax",
         lastName: "Petropolus",
         actor: "Georgie Farmer",
-        imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ2MOu0mYolDqRzVUysVUhPU1eQIOpTbp3E30QM_Fd6QXdT9pWB9HZAUsB&s=10",
-        posterUrl: "https://i.pinimg.com/736x/fc/97/02/fc9702e95d16953306666da99a0c04cf.jpg",
+        imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ2MOu0mYolDqRzVUysVUhPU1eQIOpTbp3E30QM_Fd6QXdT9pWB9HZAUsB&s=10", "Character image"),
+        posterUrl: toImage("https://i.pinimg.com/736x/fc/97/02/fc9702e95d16953306666da99a0c04cf.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -2171,8 +2177,8 @@ tags: [
         firstName: "Eugene",
         lastName: "Ottinger",
         actor: "Moosa Mostafa",
-        imageUrl: "https://i.pinimg.com/564x/2d/0f/e3/2d0fe3c9140fe0f7a1e898245fe27d54.jpg",
-        posterUrl: "https://i.pinimg.com/736x/bc/a7/2b/bca72b5e47174665c7a968e0c237afb0.jpg",
+        imageUrl: toImage("https://i.pinimg.com/564x/2d/0f/e3/2d0fe3c9140fe0f7a1e898245fe27d54.jpg", "Character image"),
+        posterUrl: toImage("https://i.pinimg.com/736x/bc/a7/2b/bca72b5e47174665c7a968e0c237afb0.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -2180,8 +2186,8 @@ tags: [
         firstName: "Marilyn",
         lastName: "Thornhill",
         actor: "Christina Ricci",
-        imageUrl: "https://i.pinimg.com/736x/8d/bb/36/8dbb36653e944db28db5056a76a0e80e.jpg",
-        posterUrl: "https://www.vanquishe.com/wp-content/uploads/2024/11/Marilyn-Thornhill-Wednesday-Brown-Jacket.webp",
+        imageUrl: toImage("https://i.pinimg.com/736x/8d/bb/36/8dbb36653e944db28db5056a76a0e80e.jpg", "Character image"),
+        posterUrl: toImage("https://www.vanquishe.com/wp-content/uploads/2024/11/Marilyn-Thornhill-Wednesday-Brown-Jacket.webp", "Poster image"),
         promo: true,
       },
       {
@@ -2189,8 +2195,8 @@ tags: [
         firstName: "Morticia",
         lastName: "Addams",
         actor: "Catherine Zeta-Jones",
-        imageUrl: "https://static.wikia.nocookie.net/timburton/images/9/91/Profile-Morticia_Addams.png/revision/latest/scale-to-width-down/1200?cb=20250913030526",
-        posterUrl: "https://hips.hearstapps.com/hmg-prod/images/wednesday-105-unit-04110rc-1670233231.jpg?crop=0.533xw:1.00xh;0.245xw,0&resize=980:*",
+        imageUrl: toImage("https://static.wikia.nocookie.net/timburton/images/9/91/Profile-Morticia_Addams.png/revision/latest/scale-to-width-down/1200?cb=20250913030526", "Character image"),
+        posterUrl: toImage("https://hips.hearstapps.com/hmg-prod/images/wednesday-105-unit-04110rc-1670233231.jpg?crop=0.533xw:1.00xh;0.245xw,0&resize=980:*", "Poster image"),
         promo: true,
       },
       {
@@ -2199,7 +2205,7 @@ tags: [
         lastName: "Addams",
         actor: "Luis Guzmán",
         imageUrl:
-          "https://thecelebjackets.com/wp-content/uploads/2025/08/Wednesday-S02-Gomez-Addams-Pinstriped-Blazer-1.png",
+          toImage("https://thecelebjackets.com/wp-content/uploads/2025/08/Wednesday-S02-Gomez-Addams-Pinstriped-Blazer-1.png", "Character image"),
         promo: true,
       },
       {
@@ -2207,8 +2213,8 @@ tags: [
         firstName: "Uncle",
         lastName: "Fester",
         actor: "Fred Armisen",
-        imageUrl: "https://static.wikia.nocookie.net/characters/images/8/85/Fester_Addams_%28Wednesday%29.jpg/revision/latest?cb=20230619033509",
-        posterUrl: "https://thecelebjackets.com/wp-content/uploads/2025/08/Wednesday-S02-Uncle-Fester-Light-Single-Breasted-Coat.png",
+        imageUrl: toImage("https://static.wikia.nocookie.net/characters/images/8/85/Fester_Addams_%28Wednesday%29.jpg/revision/latest?cb=20230619033509", "Character image"),
+        posterUrl: toImage("https://thecelebjackets.com/wp-content/uploads/2025/08/Wednesday-S02-Uncle-Fester-Light-Single-Breasted-Coat.png", "Poster image"),
         promo: true,
       },
     ],
@@ -2221,7 +2227,7 @@ tags: [
         finaleEpisode: "A Murder of Woes",
         title: "Wednesday, Season 1",
         posterUrl:
-          "https://realwomenofgaming.com/wp-content/uploads/2022/11/wednesday.jpg",
+          toImage("https://realwomenofgaming.com/wp-content/uploads/2022/11/wednesday.jpg", "Poster image"),
         episodeCount: 8,
       },
       {
@@ -2233,7 +2239,7 @@ tags: [
         finaleEpisode: "This Means Woe",
         title: "Wednesday, Season 2",
         posterUrl:
-          "https://static.wikia.nocookie.net/addamsfamily/images/0/0a/Wednesday_Season_2_Poster_001.jpg/revision/latest?cb=20250422205134",
+          toImage("https://static.wikia.nocookie.net/addamsfamily/images/0/0a/Wednesday_Season_2_Poster_001.jpg/revision/latest?cb=20250422205134", "Poster image"),
         episodeCount: 8,
       },
     ],
@@ -2279,14 +2285,14 @@ tags: [
     related: [
       {
         id: "the-addams-family",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BZmQyODM1NmEtZDgwZi00ZWU5LWI4MzItOWZjYzRhNjkwZTg3XkEyXkFqcGc@._V1_.jpg"
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BZmQyODM1NmEtZDgwZi00ZWU5LWI4MzItOWZjYzRhNjkwZTg3XkEyXkFqcGc@._V1_.jpg", "Poster image")
       }
     ],
   },
   {
     id:"andor", 
     title: "Andor", 
-    posterUrl: "https://static.wikia.nocookie.net/starwars/images/6/6e/AndorPosterFull.jpg/revision/latest?cb=20220802224227",
+    posterUrl: toImage("https://static.wikia.nocookie.net/starwars/images/6/6e/AndorPosterFull.jpg/revision/latest?cb=20220802224227", "Poster image"),
     firstAirDate: "2022", 
     lastAirDate: "2025",
     genre: "fantasy",
@@ -2303,7 +2309,7 @@ tags: [
   {
     id:"loki", 
     title: "Loki", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BYzA2YjM2ZWQtYTZhMS00OTI3LTlhYzQtZjBiZWZkMDdlNjA5XkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BYzA2YjM2ZWQtYTZhMS00OTI3LTlhYzQtZjBiZWZkMDdlNjA5XkEyXkFqcGc@._V1_.jpg", "Poster image"),
     firstAirDate:"2021", 
     lastAirDate: "2023",
     genre: "fantasy",
@@ -2319,7 +2325,7 @@ tags: [
    {
     id:"gotham", 
     title: "Gotham", 
-    posterUrl: "https://static.wikia.nocookie.net/marvel_dc/images/b/bc/Gotham_TV_Series_002.jpg/revision/latest?cb=20241117144251",
+    posterUrl: toImage("https://static.wikia.nocookie.net/marvel_dc/images/b/bc/Gotham_TV_Series_002.jpg/revision/latest?cb=20241117144251", "Poster image"),
     firstAirDate: "2014",
     lastAirDate: "2019",
     genre: "fantasy",
@@ -2349,7 +2355,7 @@ tags: [
     language: "en",
     country: "USA",
     posterUrl:
-      "https://m.media-amazon.com/images/M/MV5BMDk4MGVkNDAtZjQwZi00MDc3LWE4MmEtY2YyODQ2NDQyMjgxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      toImage("https://m.media-amazon.com/images/M/MV5BMDk4MGVkNDAtZjQwZi00MDc3LWE4MmEtY2YyODQ2NDQyMjgxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     numberOfSeasons: 7,
     numberOfEpisodes: 144,
     mainCharacters: [
@@ -2358,8 +2364,8 @@ tags: [
         firstName: "Buffy",
         lastName: "Summers",
         actor: "Sarah Michelle Gellar",
-        imageUrl: "https://upload.wikimedia.org/wikipedia/en/a/a2/S514_Buffy.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        posterUrl:  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWpnhodBoSHKqJzKto6MiAxKEOHv-HAjSz8jGrr-AUuZtRwOuf",
+        imageUrl: toImage("https://upload.wikimedia.org/wikipedia/en/a/a2/S514_Buffy.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", "Character image"),
+        posterUrl:  toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWpnhodBoSHKqJzKto6MiAxKEOHv-HAjSz8jGrr-AUuZtRwOuf", "Poster image"),
         promo: true,
       },
       {
@@ -2367,17 +2373,17 @@ tags: [
         firstName: "Xander",
         lastName: "Harris",
         actor: "Nichol Brendons",
-        imageUrl: "https://cdn.mos.cms.futurecdn.net/aveDNKPg7FbVWth6XwngdK.png",
-        posterUrl:  "https://m.media-amazon.com/images/M/MV5BMTM3NTA3MzM3N15BMl5BanBnXkFtZTYwMTY4NjEz._V1_.jpg",
+        imageUrl: toImage("https://cdn.mos.cms.futurecdn.net/aveDNKPg7FbVWth6XwngdK.png", "Character image"),
+        posterUrl:  toImage("https://m.media-amazon.com/images/M/MV5BMTM3NTA3MzM3N15BMl5BanBnXkFtZTYwMTY4NjEz._V1_.jpg", "Poster image"),
         promo: true,
       },
       {
         id: "willow-rosenberg",
         firstName: "Willow",
         lastName: "Rosenberg",
-        actor: "Alyson Hannigan",
-        imageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkDNvjXjrcM4F4YUpFM83fJqPaqUQKvKI0gkZs9Tyy6F1hzqhfxhwBhd8TaPPlw7p6UTKEboQgiGlS07lZf_Gz9gkBqRn_YJGE_5drga9U-6xkRXusN8VdZ2h_4ssc0CHPh1oFi5JjC-8Y/s1600/WillowFeatured.jpg",
-        posterUrl:  "https://ucarecdn.com/2df32aec-57cb-427d-b66c-f81cb957663f/-/crop/320x320/60,0/-/preview/-/progressive/yes/-/format/auto/",
+        actor: AlysonHannigan_Name,
+        imageUrl: toImage("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkDNvjXjrcM4F4YUpFM83fJqPaqUQKvKI0gkZs9Tyy6F1hzqhfxhwBhd8TaPPlw7p6UTKEboQgiGlS07lZf_Gz9gkBqRn_YJGE_5drga9U-6xkRXusN8VdZ2h_4ssc0CHPh1oFi5JjC-8Y/s1600/WillowFeatured.jpg", "Character image"),
+        posterUrl:  toImage("https://ucarecdn.com/2df32aec-57cb-427d-b66c-f81cb957663f/-/crop/320x320/60,0/-/preview/-/progressive/yes/-/format/auto/", "Poster image"),
         promo: true,
       },
       {
@@ -2385,16 +2391,16 @@ tags: [
         firstName: "Cordelia",
         lastName: Chase_Name,
         actor: "Charisma Carpenter",
-        imageUrl: "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/06/charisma-carpenter-as-cordelia-chase-smiling-widely-in-buffy-the-vampire-slayer.jpg?w=1600&h=900&fit=crop",
-        posterUrl:  "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRicE25m61JCW8sweAUIYkbEyXTL_sUzZtbkFMGquMqlQ9Rz67k",
+        imageUrl: toImage("https://static0.srcdn.com/wordpress/wp-content/uploads/2025/06/charisma-carpenter-as-cordelia-chase-smiling-widely-in-buffy-the-vampire-slayer.jpg?w=1600&h=900&fit=crop", "Character image"),
+        posterUrl:  toImage("https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRicE25m61JCW8sweAUIYkbEyXTL_sUzZtbkFMGquMqlQ9Rz67k", "Poster image"),
         promo: true,
       },
       {
         id: "angel",
         firstName: "Liam",
         actor: "David Boreanaz",
-        imageUrl: "https://static0.srcdn.com/wordpress/wp-content/uploads/David-Boreanz-as-Angel-in-Buffy-the-Vampire-Slayer.jpg",
-        posterUrl:  "https://static0.srcdn.com/wordpress/wp-content/uploads/2021/03/David-Boreanaz-as-Angel-in-BtVS-Angel.jpg?q=49&fit=contain&w=711&h=400&dpr=2",
+        imageUrl: toImage("https://static0.srcdn.com/wordpress/wp-content/uploads/David-Boreanz-as-Angel-in-Buffy-the-Vampire-Slayer.jpg", "Character image"),
+        posterUrl:  toImage("https://static0.srcdn.com/wordpress/wp-content/uploads/2021/03/David-Boreanaz-as-Angel-in-BtVS-Angel.jpg?q=49&fit=contain&w=711&h=400&dpr=2", "Poster image"),
         promo: true,
         nickname: ["Angel"],
         goesByNickname: true,
@@ -2404,8 +2410,8 @@ tags: [
         firstName: "Daniel",
         lastName: "Osbourne",
         actor: "Seth Green",
-        imageUrl: "https://i.redd.it/i-adore-oz-v0-3dy1acifkxsb1.jpg?width=1080&format=pjpg&auto=webp&s=52273151ab399c870292368ee5f3272c73a1b7e1",
-        posterUrl:  "https://static0.srcdn.com/wordpress/wp-content/uploads/2020/04/Oz-Buffy-the-Vampire-Slayer-Season-2.jpg",
+        imageUrl: toImage("https://i.redd.it/i-adore-oz-v0-3dy1acifkxsb1.jpg?width=1080&format=pjpg&auto=webp&s=52273151ab399c870292368ee5f3272c73a1b7e1", "Character image"),
+        posterUrl:  toImage("https://static0.srcdn.com/wordpress/wp-content/uploads/2020/04/Oz-Buffy-the-Vampire-Slayer-Season-2.jpg", "Poster image"),
         promo: true,
         nickname: ["Oz"],
         goesByNickname: true,
@@ -2415,8 +2421,8 @@ tags: [
         firstName: "Riley",
         lastName: "Finn",
         actor: "Marc Bluc",
-        imageUrl: "https://preview.redd.it/was-riley-really-that-terrible-v0-xt412s4bbmve1.png?width=640&crop=smart&auto=webp&s=d8d888c892b032a92cb04baa90f87012a86dcb0b",
-        posterUrl: "https://i.redd.it/h33g206yph5e1.png",
+        imageUrl: toImage("https://preview.redd.it/was-riley-really-that-terrible-v0-xt412s4bbmve1.png?width=640&crop=smart&auto=webp&s=d8d888c892b032a92cb04baa90f87012a86dcb0b", "Character image"),
+        posterUrl: toImage("https://i.redd.it/h33g206yph5e1.png", "Poster image"),
         promo: true,
       },
       {
@@ -2424,8 +2430,8 @@ tags: [
         firstName: "Anya",
         lastName: "Jenkins",
         actor: "Emma Caulfield",
-        imageUrl: "https://preview.redd.it/anya-jenkins-v0-mkxrqwdefekg1.jpg?width=600&format=pjpg&auto=webp&s=2a21516608a32005bdb4450db8a4271e6a2cafcf",
-        posterUrl:  "https://preview.redd.it/what-do-my-favorite-characters-say-about-me-v0-emm3rzulbitc1.jpg?width=225&format=pjpg&auto=webp&s=b190aa4ca090e0edad637d36ea1d61eaa8f536e3",
+        imageUrl: toImage("https://preview.redd.it/anya-jenkins-v0-mkxrqwdefekg1.jpg?width=600&format=pjpg&auto=webp&s=2a21516608a32005bdb4450db8a4271e6a2cafcf", "Character image"),
+        posterUrl:  toImage("https://preview.redd.it/what-do-my-favorite-characters-say-about-me-v0-emm3rzulbitc1.jpg?width=225&format=pjpg&auto=webp&s=b190aa4ca090e0edad637d36ea1d61eaa8f536e3", "Poster image"),
         promo: true,
       },
       {
@@ -2433,8 +2439,8 @@ tags: [
         firstName: "Dawn",
         lastName: "Summers",
         actor: "Michelle Trachtenberg",
-        imageUrl: "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/10/buffy-the-vampire-slayer-dawn.jpg",
-        posterUrl: "https://yellowroseroad.wordpress.com/wp-content/uploads/2021/05/dawnsummers.png",
+        imageUrl: toImage("https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/10/buffy-the-vampire-slayer-dawn.jpg", "Character image"),
+        posterUrl: toImage("https://yellowroseroad.wordpress.com/wp-content/uploads/2021/05/dawnsummers.png", "Poster image"),
         promo: true,
       },
       {
@@ -2442,8 +2448,8 @@ tags: [
         firstName: "Tara",
         lastName: "Maclay ",
         actor: "Amber Benson",
-        imageUrl: "https://miro.medium.com/1*6Ipj73CHBi9wmvuoNd0JJg.png",
-        posterUrl:  "https://oyster.ignimgs.com/mediawiki/apis.ign.com/buffy-the-vampire-slayer/1/13/Taramaclay.jpg",
+        imageUrl: toImage("https://miro.medium.com/1*6Ipj73CHBi9wmvuoNd0JJg.png", "Character image"),
+        posterUrl:  toImage("https://oyster.ignimgs.com/mediawiki/apis.ign.com/buffy-the-vampire-slayer/1/13/Taramaclay.jpg", "Poster image"),
         promo: true,
       },
       {
@@ -2451,8 +2457,8 @@ tags: [
         firstName: "William",
         lastName: "Pratt",
         actor: "James March ters",
-        imageUrl: "https://a1cf74336522e87f135f-2f21ace9a6cf0052456644b80fa06d4f.ssl.cf2.rackcdn.com/images/characters/large/800/Spike.Buffy-the-Vampire-Slayer.webp",
-        posterUrl: "https://oyster.ignimgs.com/mediawiki/apis.ign.com/buffy-the-vampire-slayer/7/7c/Spike.jpg",
+        imageUrl: toImage("https://a1cf74336522e87f135f-2f21ace9a6cf0052456644b80fa06d4f.ssl.cf2.rackcdn.com/images/characters/large/800/Spike.Buffy-the-Vampire-Slayer.webp", "Character image"),
+        posterUrl: toImage("https://oyster.ignimgs.com/mediawiki/apis.ign.com/buffy-the-vampire-slayer/7/7c/Spike.jpg", "Poster image"),
         promo: true,
         nickname: ["Spike"],
         goesByNickname: true,
@@ -2462,8 +2468,8 @@ tags: [
         firstName: "Rupert",
         lastName: "Giles",
         actor: "Anthony Stewart Head",
-        imageUrl: "https://m.media-amazon.com/images/M/MV5BNTk3YmY2M2QtYTkxZC00NWNlLWEyYWYtYWExYzdlMDRjMTE2XkEyXkFqcGc@._V1_.jpg",
-        posterUrl:  "https://oyster.ignimgs.com/mediawiki/apis.ign.com/buffy-the-vampire-slayer/d/da/Rupertgiles.jpg",
+        imageUrl: toImage("https://m.media-amazon.com/images/M/MV5BNTk3YmY2M2QtYTkxZC00NWNlLWEyYWYtYWExYzdlMDRjMTE2XkEyXkFqcGc@._V1_.jpg", "Character image"),
+        posterUrl:  toImage("https://oyster.ignimgs.com/mediawiki/apis.ign.com/buffy-the-vampire-slayer/d/da/Rupertgiles.jpg", "Poster image"),
         promo: true,
       },
     ],
@@ -2477,7 +2483,7 @@ tags: [
         finaleEpisode: "Prophecy Girl",
         title: "Buffy the Vampire Slayer, Season 1",
         posterUrl:
-          "https://i.pinimg.com/736x/2e/52/87/2e5287f1e49bcc080166493575950d30.jpg",
+          toImage("https://i.pinimg.com/736x/2e/52/87/2e5287f1e49bcc080166493575950d30.jpg", "Poster image"),
         episodeCount: 12,
       },
       {
@@ -2489,7 +2495,7 @@ tags: [
         finaleEpisode: "Becoming (Part 2)",
         title: "Buffy the Vampire Slayer, Season 2",
         posterUrl:
-          "https://preview.redd.it/i-cant-help-but-feel-like-this-season-is-why-twilight-exists-v0-445mkw3plwzd1.jpeg?width=1080&crop=smart&auto=webp&s=ea9cc04cfa461c53735917e9aeb971bac2a5f811",
+          toImage("https://preview.redd.it/i-cant-help-but-feel-like-this-season-is-why-twilight-exists-v0-445mkw3plwzd1.jpeg?width=1080&crop=smart&auto=webp&s=ea9cc04cfa461c53735917e9aeb971bac2a5f811", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -2501,7 +2507,7 @@ tags: [
         finaleEpisode: "Graduation Day (Part 2)",
         title: "Buffy the Vampire Slayer, Season 3",
         posterUrl:
-          "https://i.pinimg.com/736x/b1/e0/83/b1e083d2dc7ce032d53e0d39ddd7ace8.jpg",
+          toImage("https://i.pinimg.com/736x/b1/e0/83/b1e083d2dc7ce032d53e0d39ddd7ace8.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -2513,7 +2519,7 @@ tags: [
         finaleEpisode: "Restless",
         title: "Buffy the Vampire Slayer, Season 4",
         posterUrl:
-          "https://media.themoviedb.org/t/p/w440_and_h660_face/mwLPMMazdcnsMJ4dfEZFw3SjK7q.jpg",
+          toImage("https://media.themoviedb.org/t/p/w440_and_h660_face/mwLPMMazdcnsMJ4dfEZFw3SjK7q.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -2525,7 +2531,7 @@ tags: [
         finaleEpisode: "The Gift",
         title: "Buffy the Vampire Slayer, Season 5",
         posterUrl:
-          "https://media.themoviedb.org/t/p/w440_and_h660_face/kGpDRY64TgOYUh4YGcj574Ckvop.jpg",
+          toImage("https://media.themoviedb.org/t/p/w440_and_h660_face/kGpDRY64TgOYUh4YGcj574Ckvop.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -2537,7 +2543,7 @@ tags: [
         finaleEpisode: "Grave",
         title: "Buffy the Vampire Slayer, Season 6",
         posterUrl:
-          "https://media.themoviedb.org/t/p/w440_and_h660_face/aAJLnT7nSD5JaZcyUElyp4dYpmq.jpg",
+          toImage("https://media.themoviedb.org/t/p/w440_and_h660_face/aAJLnT7nSD5JaZcyUElyp4dYpmq.jpg", "Poster image"),
         episodeCount: 22,
       },
       {
@@ -2549,7 +2555,7 @@ tags: [
         finaleEpisode: "Chosen",
         title: "Buffy the Vampire Slayer, Season 7",
         posterUrl:
-          "https://media.themoviedb.org/t/p/w440_and_h660_face/lkJ4GivhY2IJRIeLPw8zavHNfCv.jpg",
+          toImage("https://media.themoviedb.org/t/p/w440_and_h660_face/lkJ4GivhY2IJRIeLPw8zavHNfCv.jpg", "Poster image"),
         episodeCount: 22,
       },
     ],
@@ -2619,22 +2625,22 @@ tags: [
       {
         id: "buffy-the-vampire-slayer-film", 
         title: "Buffy the Vampire Slayer (Film)",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BZDQ4MzNlMzAtZDMxMy00YzcwLWJiMTMtNDBmMWMyMTAwODM5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BZDQ4MzNlMzAtZDMxMy00YzcwLWJiMTMtNDBmMWMyMTAwODM5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image")
       },
       {
         id: "buffy-the-vampire-slayer-season-eight-comic-book", 
         title: "Buffy the Vampire Slayer: Season Eight (Comic Book)",
-        posterUrl: "https://m.media-amazon.com/images/I/61D+duAzolL._AC_UF1000,1000_QL80_.jpg"
+        posterUrl: toImage("https://m.media-amazon.com/images/I/61D+duAzolL._AC_UF1000,1000_QL80_.jpg", "Poster image")
       },
       {
         id: "angel", 
         title: "Angel",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BMjQzMTliMWYtNDQ3Ny00MTdmLWJjODQtNTk3NTcyZDMwMmMwXkEyXkFqcGc@._V1_.jpg"
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMjQzMTliMWYtNDQ3Ny00MTdmLWJjODQtNTk3NTcyZDMwMmMwXkEyXkFqcGc@._V1_.jpg", "Poster image")
       },
       {
         id: "buffy-the-vampire-slayer-new-sunnydale ", 
         title: "Buffy the Vampire Slayer: New Sunnydale",
-        posterUrl: "https://m.media-amazon.com/images/M/MV5BNTU3OWE1NDQtYWY5YS00ZWFhLWFkODQtYzg2ZWY5OGE1MzFlXkEyXkFqcGc@._V1_.jpg"
+        posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BNTU3OWE1NDQtYWY5YS00ZWFhLWFkODQtYzg2ZWY5OGE1MzFlXkEyXkFqcGc@._V1_.jpg", "Poster image")
       },
     ],
   },
@@ -2644,7 +2650,7 @@ tags: [
     title: "The Witcher", 
     firstAirDate: "2019",
     lastAirDate: "TBA",
-    posterUrl: "https://kureansiklopedi.com/_next/image?url=https%3A%2F%2Fcdn.t3pedia.org%2Fmedia%2Fuploads%2F2025%2F06%2F11%2FS9Q1PL4UCeJ23OI6x7aOWm0AYLe1YsP6.jpg&w=1280&q=75",
+    posterUrl: toImage("https://kureansiklopedi.com/_next/image?url=https%3A%2F%2Fcdn.t3pedia.org%2Fmedia%2Fuploads%2F2025%2F06%2F11%2FS9Q1PL4UCeJ23OI6x7aOWm0AYLe1YsP6.jpg&w=1280&q=75", "Poster image"),
     genre: "fantasy",
 tags: [	
       "Action", 
@@ -2657,7 +2663,7 @@ tags: [
     id:"spider-noir", 
     title: "Spider-Noir", 
     firstAirDate: "2026",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BYjU3NjEwNTItMzc1Mi00Y2QyLTljNDItOTQ4YjU4NjZjN2EyXkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BYjU3NjEwNTItMzc1Mi00Y2QyLTljNDItOTQ4YjU4NjZjN2EyXkEyXkFqcGc@._V1_.jpg", "Poster image"),
     genre: "fantasy",
 tags: [
       "Fantasy"
@@ -2667,7 +2673,7 @@ tags: [
     id:"it-welcome-to-derry",
     title:  "IT: Welcome to Derry", 
     firstAirDate: "2025",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BZWE0ZWM1MjUtNmYzYS00NzU3LTkxYmQtNmI3NTc0ZTY1NmVlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BZWE0ZWM1MjUtNmYzYS00NzU3LTkxYmQtNmI3NTc0ZTY1NmVlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     genre: "fantasy",
 tags: [
       "Fantasy"
@@ -2677,7 +2683,7 @@ tags: [
     id:"3-body-problem", 
     title: "3 Body Problem", 
     firstAirDate: "2024",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMDdkYWZiZWYtMzA0Yi00NzNlLThkODktY2Q3N2NjN2ExZmMwXkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMDdkYWZiZWYtMzA0Yi00NzNlLThkODktY2Q3N2NjN2ExZmMwXkEyXkFqcGc@._V1_.jpg", "Poster image"),
     genre: "fantasy",
 tags: [
       "Fantasy"
@@ -2688,7 +2694,7 @@ tags: [
     title: "True Blood", 
     firstAirDate: "2008", 
     lastAirDate: "2014",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BZGViZTA1ODktNmMyYy00YjBmLWFkMjgtMTYxNjgzMjEyODlkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BZGViZTA1ODktNmMyYy00YjBmLWFkMjgtMTYxNjgzMjEyODlkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     genre: "fantasy",
 tags: [
       "Fantasy"
@@ -2699,7 +2705,7 @@ tags: [
     title: "The Mandalorian", 
     firstAirDate: "2019", 
     lastAirDate: "2023",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BNjgxZGM0OWUtZGY1MS00MWRmLTk2N2ItYjQyZTI1OThlZDliXkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BNjgxZGM0OWUtZGY1MS00MWRmLTk2N2ItYjQyZTI1OThlZDliXkEyXkFqcGc@._V1_.jpg", "Poster image"),
     genre: "fantasy",
 tags: [
       "Fantasy"
@@ -2708,7 +2714,7 @@ tags: [
   {
     id:"lucifer",
     title: "Lucifer", 
-    posterUrl: "https://resizing.flixster.com/PYMILH2RwjmJ3uCZyBAEDihOIG4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjI3OTYxMS53ZWJw",
+    posterUrl: toImage("https://resizing.flixster.com/PYMILH2RwjmJ3uCZyBAEDihOIG4=/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjI3OTYxMS53ZWJw", "Poster image"),
     firstAirDate: "2016", 
     lastAirDate: "2021",
     genre: "fantasy",
@@ -2719,7 +2725,7 @@ tags: [
   {
     id:"hunter-x-hunter", 
     title: "Hunter X Hunter",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BNDBiMzMyMWItNDFkYy00MjBmLTk2ZDAtYmE2N2U4YzFlZDRmXkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BNDBiMzMyMWItNDFkYy00MjBmLTk2ZDAtYmE2N2U4YzFlZDRmXkEyXkFqcGc@._V1_.jpg", "Poster image"),
     firstAirDate: "2011", 
     lastAirDate: "2014",
     genre: "fantasy",
@@ -2733,7 +2739,7 @@ tags: [
     id:"stranger-things-tales-from-85", 
     title: "Stranger Things: Tales from '85", 
     firstAirDate: "2026",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMWU5NzgzY2QtNDVjZS00NDFkLThmMzctNTIzZmY5ZWYxZTE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMWU5NzgzY2QtNDVjZS00NDFkLThmMzctNTIzZmY5ZWYxZTE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     genre: "fantasy",
 tags: [
       "Fantasy"
@@ -2742,7 +2748,7 @@ tags: [
   {
     id:"fullmetal-alchemist-brotherhood", 
     title: "Fullmetal Alchemist: Brotherhood", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMzNiODA5NjYtYWExZS00OTc4LTg3N2ItYWYwYTUyYmM5MWViXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMzNiODA5NjYtYWExZS00OTc4LTg3N2ItYWYwYTUyYmM5MWViXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     firstAirDate: "2009", 
     lastAirDate: "2010",
     genre: "fantasy",
@@ -2755,7 +2761,7 @@ tags: [
   {
     id:"talamasca-the-secret-order", 
     title: "Talamasca: The Secret Order", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BN2NiMGI3ZDEtNWU3ZC00ZmFhLWJiNDgtOTNmM2FkNDFkMDljXkEyXkFqcGc@._V1_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BN2NiMGI3ZDEtNWU3ZC00ZmFhLWJiNDgtOTNmM2FkNDFkMDljXkEyXkFqcGc@._V1_.jpg", "Poster image"),
     firstAirDate: "2025", 
     lastAirDate: "2026",
     genre: "fantasy",
@@ -2772,7 +2778,7 @@ tags: [
     title: "Avatar: The Last Airbender", 
     firstAirDate: "2005",
     lastAirDate: "2008",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMDMwMThjYWYtY2Q2OS00OGM2LTlkODQtNDJlZTZmMjAyYmFhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMDMwMThjYWYtY2Q2OS00OGM2LTlkODQtNDJlZTZmMjAyYmFhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     genre: "fantasy",
 tags: [
       "Action-adventure",
@@ -2786,7 +2792,7 @@ tags: [
   {
     id:"demon-slayer", 
     title: "Demon Slayer: Kimetsu no Yaiba", 
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BMWU1OGEwNmQtNGM3MS00YTYyLThmYmMtN2FjYzQzNzNmNTE0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BMWU1OGEwNmQtNGM3MS00YTYyLThmYmMtN2FjYzQzNzNmNTE0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     firstAirDate:"2019", 
     lastAirDate: "2024",
     genre: "fantasy",
@@ -2799,7 +2805,7 @@ tags: [
   {
     id:"the-twilight-zone",
     title: "The Twilight Zone",
-    posterUrl: "https://m.media-amazon.com/images/M/MV5BYjkyZmRmYmMtYTg5Zi00MjA0LTliYmQtMDU0NzBiZDcxNzA0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    posterUrl: toImage("https://m.media-amazon.com/images/M/MV5BYjkyZmRmYmMtYTg5Zi00MjA0LTliYmQtMDU0NzBiZDcxNzA0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg", "Poster image"),
     firstAirDate: "1959", 
     lastAirDate: "1964",
     genre: "fantasy",

@@ -45,7 +45,7 @@ export type Show = {
   prodCompanies: string[] | string;
   network: string[] | string;
   related?: (Pick<Show, "id" | "posterUrl"> & { title?: string })[];
-  soundtrack: EpisodeSongInfo[];
+  soundtrack: Soundtrack[];
   genre: "drama" | "kids" | "crime" | "comedy" | "fantasy";
   relationships: Relationship[];
 };

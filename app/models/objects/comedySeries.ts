@@ -1,6 +1,7 @@
 import { Show } from "../types/structure/Show";
 import type { Image } from "../types/characters/Image";
 import { pilotLabel } from "./dramaSeries";
+import { AlysonHannigan_Name } from "../helpers/commonPeople";
 
 const toImage = (src: string, alt: string): Image => ({
     src,
@@ -605,7 +606,7 @@ tags: ["Teen Sitcom"]
             id: "lily-aldrin",
             firstName: "Lily",
             lastName:"Aldrin",
-            actor: "Alyson Hannigan",
+            actor: AlysonHannigan_Name,
         
     }, 
         {
