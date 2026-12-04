@@ -125,7 +125,9 @@ import {
   Lilly_Name,
   Duncan_Name,
   Rebecca_Name,
-  James_Name
+  James_Name,
+  Manning_Name,
+  Sinclair_Name
 } from "../helpers/commonPeople";
 import { generateLabel } from "@/app/functions/generateLabel";
 import { AmberVallone_FullName, AmberVallone_ID, AngelaChase_FullName, AngelaChase_ID, BrianKrakow_FullName, BrianKrakow_ID, BrianKrakow_LastName, CamilleCherski_FullName, CamilleCherski_ID, ChuckWood_FullName, ChuckWood_ID, DanielleChase_FirstName, DanielleChase_FullName, DanielleChase_ID, GrahamChase_FullName, GrahamChase_ID, JordanCatalano_FirstName, JordanCatalano_FullName, JordanCatalano_ID, JordanCatalano_LastName, KyleVinnovich_FullName, KyleVinnovich_ID, MrKatimski_FullName, MrKatimski_ID, mscl_Title, NeilChase_FullName, NeilChase_ID, PattyChase_FullName, PattyChase_ID, RayanneGraff_FirstName, RayanneGraff_FullName, RayanneGraff_ID, RayanneGraff_LastName, RickieVasquez_FullName, RickieVasquez_ID, SharonCherski_FullName, SharonCherski_ID, SharonCherski_LastName, VivianWood_FullName, VivianWood_ID } from "../helpers/drama/my-so-called-life";
@@ -144,9 +146,7 @@ import {
   VeronicaMars_Label, VeronicaMarsChar_ID, 
   Kane_Name, Mars_Name, 
   DickCasablancas_FullName, KendallCasablancas_ID, RichardCasablancas_ID, RichardCasablancas_FullName, 
-  vmS2Ep1, vmS2Ep2, 
-  vmS3Ep1, 
-  vmS4Ep8,
+  vmS2Ep1_Title, vmS2Ep2_Title, 
   AaronEcholls_FullName, TrinaEcholls_ID, TrinaEcholls_FullName, 
   WallaceFennel_ID, WallaceFennel_FullName, WallaceFennel_FirstName, WallaceFennel_LastName,
   LillyKane_ID, LillyKane_FullName, 
@@ -163,7 +163,20 @@ import {
   JakeKane_ID,
   JakeKane_FullName,
   CelesteKane_ID,
-  CelesteKane_FullName, } from "../helpers/drama/veronicamars";
+  CelesteKane_FullName,
+  vmS1Ep15_Title,
+  vmS3Ep1_Title,
+  vmS4Ep8_Title,
+  vmS2Ep22_Title,
+  vmS2Ep21_Title,
+  vmS4Ep2_ID,
+  vmS4_ID,
+  vmS2Ep12_Title,
+  vmS1Ep18_Title,
+  vmS1Ep22_Title,
+  vmS2Ep11_Title,
+  VeronicaMarsS2_ID,
+  vmS3Ep9_Title, } from "../helpers/drama/veronicamars";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -20489,7 +20502,7 @@ tags: ["Teen drama", "Drama"],
       {
         id: "holly-j-sinclair",
         firstName: "Holly Jeanette",
-        lastName: "Sinclair",
+        lastName: Sinclair_Name,
         actor: "Charlotte Arnold",
         imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XwFsgoBlLEClhg69yGir2CZvQBiQBqcIf1jj-CX5Cw_Oo15dcQ5lzv2j&s=10", "Character image"),
         promo: true,
@@ -24638,6 +24651,8 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
     plot: "A sharp, resilient teen works as a private investigator in a wealthy coastal town, juggling school with cases that uncover corruption, secrets, and the truth behind her own past.",
     genre: "drama",
     tags: ["Mystery", "Crime", "Teen drama", "Drama"],
+    pilot: pilotLabel,
+    finaleEpisode: vmS4Ep8_Title,
     firstAirDate: "September 22, 2004",
     lastAirDate: "July 19, 2019",
     status: "Ended",
@@ -24653,6 +24668,13 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         firstName: Veronica_Name,
         lastName: Mars_Name,
         gender: "F",
+        nickname: [
+            "V",
+            "Ronnie (by Logan and Dick)",
+            "V-Dog (by Vinnie Van Lowe)",
+            "Bobcat (by Logan Echolls)",
+        ],
+        birthday: "August, 1987",
         minorRelationships: [
              {
                 name: "Hunter Scott",
@@ -24752,6 +24774,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         imageUrl: toImage("https://media.wired.com/photos/59326d8d2a990b06268aa74e/3:2/w_2560%2Cc_limit/veronica-mars .png", "Character image"),
         posterUrl:  toImage("https://ew.com/thmb/fYiDkVePUpPW0JwilCBcdZI2nYI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/203551__veronica_l-1-3ac93ec3a8164744927bca295124d138.jpg", "Poster image"),
         promo: true,
+        everyEpisode: true,
       },
       {
         id: WallaceFennel_ID,
@@ -24854,10 +24877,29 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         promo: true,
       },
       {
-        id: "duncan-kane",
+        id: DuncanKane_ID,
         firstName: Duncan_Name,
         lastName: Kane_Name,
         gender: "M",
+        minorRelationships: [
+          // Family
+            {
+              name: "Lilly Kane Jr.",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: false,
+              gender: "F",
+            },
+
+          // Romances
+             {
+              name: "Meg " + Manning_Name,
+              type: "Romantic",
+              romantic: "Ex-Boyfriend/Ex-Girlfriend",
+              gender: "F"
+             }
+        ],
         residence: [
           {
             place: "Mollymook, Australia",
@@ -24883,6 +24925,8 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         imageUrl: toImage("https://www.tvguide.com/a/img/hub/2019/07/11/b7b2aff2-82c1-45eb-8adf-8a80278c4daf/duncan.png", "Character image"),
         posterUrl: toImage("https://baileydavidappelhans.wordpress.com/wp-content/uploads/2014/10/duncan-kane.jpg", "Poster image"),
         promo: true,
+        firstEpisode: pilotLabel,
+        lastEpisode: vmS2Ep22_Title,
       },
       {
         id: LoganEcholls_ID,
@@ -24892,6 +24936,13 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         status: "Deceased",
         causeOfDeath: "Explosion",
         dateOfDeath: "2019",
+        minorRelationships: [
+          {
+            name: "Madison " + Sinclair_Name,
+            type: "Romantic",
+            romantic: "Hook-Up", 
+          }
+        ],
         residence: [
           {
             place: "Neptune, California",
@@ -24932,12 +24983,54 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         imageUrl: toImage("https://ew.com/thmb/ezOpuCpLkRe8ih66L95XfiivaSI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/203551__logan_l-575927555e2340a7bb7ce34c5f1ba748.jpg", "Character image"),
         posterUrl:  toImage("https://www.cryptoseries.fr/media/k2/items/cache/6111134b69b9dcb9c953bb227317f7fc_XL.jpg", "Poster image"),
         promo: true,
+        firstAndLast: true,
       },
       {
         id: EliNavarro_ID,
         firstName: Eli_Name,
         lastName: EliNavarro_LastName,
         gender: "M",
+        nickname: ["Weevil"],
+        goesByNickname: true,
+        minorRelationships: [
+          {
+            name: "Leticia " + EliNavarro_LastName,
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Grandparent/Grandchild",
+            ifExtended: "Paternal",
+            extended: true,
+            older: true,
+            gender: "F",
+          },
+          {
+            name: "Chardo " + EliNavarro_LastName,
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Cousin",
+            ifExtended: "Paternal",
+            extended: true,
+          },
+          {
+            name: "Ofelia",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Cousin",
+          },
+          {
+            name: "Jade " + EliNavarro_LastName,
+            type: "Romantic",
+            romantic: "Wife/Husband",
+            family: "Spouse",
+            gender: "F",
+          },
+          {
+            name: "Valentina " + EliNavarro_LastName,
+            type: "Family",
+            romantic: "Wife/Husband",
+            gender: "F",
+          },
+        ],
         residence: [
           {
             place: "Neptune, California",
@@ -25028,6 +25121,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         imageUrl: toImage("https://static.wikia.nocookie.net/veronica-mars/images/4/47/ReKeith.png/revision/latest/smart/width/250/height/250?cb=20140420054713", "Character image"),
         posterUrl:  toImage("https://media1.popsugar-assets.com/files/thumbor/-Bwnl2wttjvUVNF364RlE6p2lQI=/fit-in/792x1151/filters:format_auto():upscale()/2014/03/06/907/n/1922283/15c8518efbe5c1bf_veronica-mars -photoshoots-veronica-mars -9575201-950-1381.jpg", "Poster image"),
         promo: true,
+        firstAndLast: true,
       },
       {
          id: DickCasablancas_ID,
@@ -25261,8 +25355,8 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             hasEnded: true
           },
         ],
-        firstEpisode: vmS2Ep1 ,
-        lastEpisode: vmS3Ep1,
+        firstEpisode: vmS2Ep1_Title ,
+        lastEpisode: vmS3Ep1_Title,
         gender: "F",
         actor: "Charisma Carpenter"
       },
@@ -25296,8 +25390,8 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             hasEnded: true,
           }
         ],
-        firstEpisode: vmS2Ep2 ,
-        lastEpisode: vmS4Ep8,
+        firstEpisode: vmS2Ep2_Title ,
+        lastEpisode: vmS4Ep8_Title,
         actor: "David Starzyk",
       },
       {
@@ -25322,8 +25416,8 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             hasEnded:false,
           },
         ],
-        firstEpisode: vmS2Ep1,
-        lastEpisode: vmS2Ep2,
+        firstEpisode: vmS2Ep1_Title,
+        lastEpisode: vmS2Ep2_Title,
         actor: "Jeffrey D. Sams"
 
        },
@@ -25504,6 +25598,17 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
              id: generateId("Veronica and Keith"),
              type: "Family",
              family: "Parent/Child",
+             imgUrl: {
+              src: "https://static.wikia.nocookie.net/veronicamars/images/1/13/Veronica-mars-season-4-episode-2-photos-4.jpg/revision/latest?cb=20190715130546",
+              alt: "Image of Veronica and Keith.",
+              pageId: [
+                VeronicaMarsChar_ID,
+                KeithMars_ID,
+                vmS4_ID,
+                vmS4Ep2_ID,
+              ]
+             },
+             shortDesc: "Veronica and Keith have a close relationship. From an early age, Veronica knew she wanted to be like her father, helping people and solving crimes. Although, he is proud of his daughter, Keith often worry that Veronica will get into trouble.",
              characters: [
                {
                  content: {
@@ -25522,11 +25627,13 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                  older: true
                },
              ],
+             card: true,
            },
            {
              id: generateId("Veronica and Lianne"),
              type: "Family",
              family: "Parent/Child",
+             shortDesc: "Veronica and Lianne have always had a dysfunctional relationship due to Lianne's alcoholism. During Veronica's childhood, Vereonica would half-keep an eye on her mother's drinking. After the murder of Lilly Kane, Lianne leaves Veronica and her father for unknown reasons, causing even more of a strain on their relationship.",
              characters: [
                {
                  content: {
@@ -25545,6 +25652,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                  older: true
                },
              ],
+             card: true,
            },
 
          // In Laws 
@@ -25647,6 +25755,24 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             id: generateId("Veronica and Wallace"),
             type: "Friendship",
             kindOfFriendship: "Best Friend",
+            description: [
+              "Wallace Fennel and Veronica Mars meet on his first day at Neptune High, when Veronica cuts him down from the flagpole that Weevil's gang taped him to. Everyone else just laughed, so Wallace decides Veronica is the friend worth having. He starts sitting with her at lunch, and they become close after she gets him out of trouble with the PCH bikers.",
+              "Wallace quickly becomes Veronica's go-to partner. He works as an office aide, so he can pull school records for her, write her tardy slips and pass along useful information. He also drives getaway cars, creates distractions and plants bugs. He usually helps simply because they're friends, though she sometimes sweetens the deal with something like test answers. He rarely asks why she needs anything, and he trusts her almost completely. He is also the one person Veronica really opens up to about her rape.",
+              "The friendship has its strains. At first Wallace's mother, Alicia, thinks Veronica is a bad influence. She warms up after Keith Mars evicts the Fennels' deadbeat tenant, and she and Keith even date for a while, which is awkward for the two kids at first, though they come to support it. The real crisis comes when Wallace learns that the man who raised him wasn't his biological father. On top of that, Veronica feuds with his girlfriend, Jackie Cook, and the two girls end up fighting at a school dance. Together these push Wallace to leave for Chicago to live with his birth father. He comes back to Neptune after being involved in a hit-and-run there, and when he's framed for it, he and Veronica work together to clear his name. That rebuilds their friendship.",
+              "The bond lasts well beyond high school. Wallace follows Veronica to Hearst College, though she later transfers to Stanford. He then returns to Neptune High as a physics teacher and basketball coach. He still helps her on cases, such as handing over a student's permanent file, and at their class reunion he stands up for her and Piz when Madison Sinclair plays the sex tape. Later he marries Shae and they have a son, Noah, and Veronica becomes Noah's unofficial \"Auntie.\"",
+              "Overall, Wallace is Veronica's most loyal ally and her closest confidant, and their friendship survives family upheavals, jealousy and a long separation.",
+            ],
+            shortDesc: "Wallace and Veronica become best friends after she cuts him down from the Neptune High flagpole on his first day, when everyone else only laughed. Wallace then becomes her most loyal sidekick: he uses his office-aide job to pull school records, drives getaway cars and helps with her investigations, nearly always without asking why. He is also the one person she confides in about her rape. Their friendship is tested by his mother's early disapproval, the revelation about his biological father and Veronica's feud with his girlfriend Jackie, which together drive him to Chicago for a while. He returns, and after she helps clear him of a hit-and-run he was framed for, they're closer than ever. The bond lasts into adulthood: he goes to Hearst with her, becomes a teacher and coach at Neptune High, defends her at their reunion, and later makes her the unofficial \"Auntie\" to his son, Noah. ",
+            started:  pilotLabel,
+            imgUrl:  {
+              src: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwVWhpgebDjA9aiySqeuuRoBPVnGqQNsB_sEI1qvkDuaolWAvd8fkvTqHOa8Jr7nyL4TfvNfdS_WD5HAi1_1_TfodaJwi-r3IDti0BFFGLOIf_1kPPPjyBRjxfBBJw6oj1ibMa4_54r9Zw/s1600/vm+2.12.jpg",
+              alt: "Veronica and Wallace high five",
+              pageId: [
+                VeronicaMarsChar_ID,
+                WallaceFennel_ID,
+                generateId(vmS2Ep12_Title)
+              ]
+            },
             characters: [
               {
                 content: {
@@ -25663,11 +25789,23 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                   },
               },
             ],
+            card: true
           },
           {
             id: generateId("Veronica and Lilly"),
             type: "Friendship",
             kindOfFriendship: "Best Friend",
+            imgUrl: {
+              src: "https://imgix.bustle.com/uploads/image/2019/7/24/ceb9a9b8-f43d-49a7-962c-0d98a58f0bf1-bd1af759-1489-4b37-a771-ef084f85be60.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
+              alt: "Image of Veronica and Lilly in a pool.",
+              pageId: [
+                VeronicaMarsChar_ID,
+                LillyKane_ID,
+                generateId(VeronicaMars_Label)
+              ],
+            },
+            shortDesc: "Veronica and Lilly were best friends up until' Lilly was murdered. The incident changed Veronica's life forever and she spent almost two years trying the solve the case.",
+            started: "Before junior year",
             characters: [
               {
                 content: {
@@ -25754,6 +25892,32 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               id: generateId("Veronica and Logan"),
               type: "Romantic",
               romantic: "Wife/Husband",
+              description: [
+                "Logan Echolls and Veronica Mars start out as friends in the same 09er clique, along with Lilly and Duncan Kane. Things turn sour when Veronica tells Lilly she caught Logan kissing another girl. Lilly dumps him, and Logan later convinces himself that if they'd still been together, he might have been with her and saved her the day she was killed. After Lilly's murder, Keith Mars publicly accuses Jake Kane, and Logan demands that Veronica disown her father. She refuses, so Logan turns the school against her. At an 09er party he leads the \"body shots\" on a drugged Veronica, and he also slips the same drug to Duncan, which leads to the night Veronica is raped.",
+                "By junior year they're open enemies, and Logan has become the cruel leader of the 09ers, acting out while he grieves Lilly and suffers his father's secret abuse. Things start to soften when Veronica gives him home-video footage for Lilly's memorial tribute. They warm up properly when Logan hires her to find out whether his mother, who has died by suicide, might still be alive. Soon after, a heated kiss starts a secret romance, which goes public when Logan tells his friends to accept Veronica or lose him. She forgives him for his part in the night of her rape. Then she finds hidden cameras in his pool house and learns his alibi for Lilly's murder was fake, and she gets him arrested. The real killer turns out to be his father, Aaron, who tries to kill Veronica.",
+                "Season two brings more upheaval. Logan is framed for a biker's murder, sinks back into violence and is dumped by Veronica, who briefly gets back together with Duncan. Logan has an affair with Kendall Casablancas and manipulates a false witness into recanting. Once he's cleared, he drunkenly tells Veronica their love is \"epic,\" but he wakes up with no memory of saying it and in bed with Kendall, which breaks her heart. Even so, he's the one who saves her when Cassidy Casablancas, her rapist and the bus-crash killer, attacks her. After Aaron is murdered, the two get back together.",
+                "At Hearst College they keep breaking up and making up. Logan rescues her from the campus rapist, then ends things because he's afraid for her safety. He takes revenge on her attacker and briefly wins her back, but she leaves him again when she finds out he slept with Madison Sinclair during their earlier split. He moves on to Parker Lee, but that ends too, since he can't deny he still loves Veronica. They finally reunite at their 2013 high school reunion and stay together. In 2019 Veronica accepts his proposal and Logan takes her surname, but he is killed by a pipe bomb shortly after their courthouse wedding.",
+              ],
+              shortDesc: "Logan and Veronica start as friends in the 09er clique but become bitter enemies after Lilly Kane's murder, when Logan turns the school against Veronica for standing by her father. He also has a hand in the party where she's drugged and raped. Their hostility slowly gives way to a passionate, on-and-off romance. The obstacles include her wrongly suspecting him of Lilly's murder (his father, Aaron, did it), his being framed for a biker's death, cheating on both sides, his overprotectiveness and repeated breakups at Hearst College. Through all of it, Logan keeps saving Veronica's life when it counts. They finally reunite for good at their 2013 high school reunion and marry in 2019, but Logan is killed by a pipe bomb shortly after the wedding, which ends their \"epic\" love story in tragedy.",
+              imgUrl: {
+                src: "https://i.pinimg.com/originals/08/29/f1/0829f1541313cd2d6b9ff42e39c21e01.png",
+                alt: "Close-up on Logan and Veronica after saying \"I Do\"",
+                pageId: [
+                  VeronicaMarsChar_ID,
+                  LoganEcholls_ID,
+                  vmS4_ID,
+                  generateId(vmS4Ep8_Title),
+                ]
+              },
+              started: [
+                vmS1Ep18_Title,
+                vmS3Ep1_Title,
+                "Veronica Mars: The Movie"
+              ],
+              ended: [
+                vmS1Ep22_Title,
+                vmS3Ep1_Title
+              ],
               characters: [
                 {
                   content: {
@@ -25770,11 +25934,37 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                   },
                 },
               ],
+              card: true
             },
             {
               id: generateId("Veronica and Duncan"),
               type: "Romantic",
               romantic: "Ex-Boyfriend/Ex-Girlfriend",
+              imgUrl: {
+                src: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvtFAVB2Tx9Np1Zv0Ddg8xpadmtj2PE0ORMC6TtXYr2NLWFhiIiehyphenhyphenNWNzRxqGhEll1q4yDoOnxOIb4V0W2F5eEF6VICRAf27gkr4bipLxAYjsk00SlFXcnMZRGQQXbHb7xTURT8QTRZOZ/s1600/vm+2.11.jpg",
+                alt: "Image of Duncan and Veronica",
+                pageId: [
+                  VeronicaMarsS2_ID,
+                  generateId(vmS2Ep11_Title),
+                  VeronicaMarsChar_ID,
+                  DuncanKane_ID
+                ]
+              },
+              description: [
+                "Here's a summary of Duncan and Veronica's relationship:",
+                "Duncan Kane and Veronica were a couple before Lilly's murder, but Duncan suddenly broke it off with no explanation, and afterwards he wouldn't even acknowledge her at school. It later comes out that his mother had told him Veronica was really Jake Kane's daughter, which would make her his half-sister. That claim turns out to be false. We also learn that he slept with Veronica at the 09er party while both of them had unknowingly been drugged with GHB.",
+                "In season two, once the incest worry is gone, they get back together after Duncan gives her a fortune cookie that reads \"True Love Stories Never Have Endings.\" This damages his friendship with Logan for a while. Logan still has feelings for Veronica and feels Duncan abandoned him over the summer, while Duncan resents Logan's anger and the fact that Logan's father killed Lilly. The two eventually make up. Duncan and Veronica's relationship ends when his ex-girlfriend Meg dies from a blood clot after the bus crash, leaving behind Duncan's baby daughter. To keep the baby away from Meg's abusive parents, Veronica helps Duncan carry out an elaborate plan to kidnap her. He names her Lilly and flees the country, and he's later seen in Australia talking to Clarence Wiedman just after Wiedman has killed Aaron Echolls.",
+                "Duncan is often seen as the school's \"golden boy,\" but his habit of avoiding anything painful works against him. He backs away from his visions of Lilly by going back on his medication. A dream sequence suggests he's drawn to Meg's innocence because she reminds him of who Veronica used to be, and that the hardened Veronica unsettles him. By college, Veronica refers to him only as an \"old friend.\"",
+              ],
+              shortDesc: "Duncan Kane and Veronica were high school sweethearts until Duncan abruptly dumped her, after his mother falsely told him Veronica was his half-sister. The two of them had also slept together at the 09er party while both were unknowingly drugged. Once that worry is cleared up in season two, they get back together, which briefly strains Duncan's friendship with Logan. The romance ends when Duncan's ex, Meg, dies after the bus crash and leaves behind his baby daughter. Veronica helps him kidnap the baby, whom he names Lilly, to keep her from Meg's abusive grandparents, and he flees to Australia. Kind but prone to avoiding anything painful, Duncan exits Veronica's life for good, and by college she thinks of him only as an \"old friend.\"",
+              started: [
+                "Before sophmore year",
+                vmS2Ep1_Title,
+              ],
+              ended: [
+                "September, sophmore year",
+                vmS2Ep11_Title
+              ],
               characters: [
                 {
                   content: {
@@ -25791,11 +25981,22 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                   },
                 },
               ],
+              card: true
             },
             {
               id: generateId("Veronica and Piz"),
               type: "Romantic",
               romantic: "Ex-Boyfriend/Ex-Girlfriend",
+              imgUrl: {
+                src: "https://lovelace-media.imgix.net/uploads/10/9db3f380-2fe1-0133-4758-0a2ca390b447.png",
+                alt: "Veronica and Piz kiss by her car",
+                pageId: [
+                  VeronicaMarsChar_ID,
+                  Piz_ID,
+                  generateId(VeronicaMars_Label + " the movie")
+                ]
+              },
+              shortDesc: "Veronica and Piz meet when he and Wallace become roommates. After Veronica and Logan break up, she and Piz start dating. However, when Logan contacts Veronica, years later, to investigate the murder of his girlfriend, Veronica realizes that she's still in love with Logan, which leads to the end of their relationship.",
               characters: [
                 {
                   content: {
@@ -25812,9 +26013,35 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                   },
                 },
               ],
+              card: true,
             },
 
       // Keith 
+        // Family
+          {
+            id: generateId("Keith and Logan"),
+            type: "Family",
+            typeOfFamily: "In-Law",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id:KeithMars_ID,
+                  label: KeithMars_FullName,
+                  gender: "M"
+                },
+                older: true
+              },
+              {
+                content: {
+                  id: LoganEcholls_ID,
+                  label: LoganEcholls_FullName,
+                  gender: "M"
+                },
+                older: false
+              },
+            ],
+          },
         // Romances
           {
             id: generateId("Keith and Liannne"),
@@ -25977,7 +26204,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               },
             ],
           },
-           {
+          {
             id: generateId("Duncan and Lilly"),
             type: "Family",
             typeOfFamily: "Biological",
@@ -25994,11 +26221,224 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                 content: {
                    id: LillyKane_ID, 
                    label: LillyKane_FullName,
+                   gender: "F",
+                  },
+              },
+            ],
+          },
+
+        // Friendships
+          {
+            id: generateId("Duncan and Logan"),
+            type: "Friendship",
+            kindOfFriendship: "Best Friend",
+            characters: [
+              {
+                content: {
+                   id: DuncanKane_ID, 
+                   label: DuncanKane_FullName,
+                   gender: "M",
+                  },
+              },
+              {
+                content: {
+                   id: LoganEcholls_ID, 
+                   label: LoganEcholls_FullName,
                    gender: "M",
                   },
               },
             ],
           },
+
+      // Logan 
+          // Family
+           {
+             id: generateId("Logan and Aaron"),
+             type: "Family",
+             typeOfFamily: "Biological",
+             family: "Parent/Child",
+             characters: [
+               {
+                 content: {
+                    id: LoganEcholls_ID, 
+                    label: LoganEcholls_FullName,
+                    gender: "M",
+                  },
+                 older: false
+               },
+               {
+                 content: {
+                    id: generateId(Aaron_Name, Echolls_Name), 
+                    label: AaronEcholls_FullName,
+                    gender: "M",
+                   },
+                 older: true
+               },
+             ],
+           },
+           {
+             id: generateId("Logan and Lynn"),
+             type: "Family",
+             typeOfFamily: "Biological",
+             family: "Parent/Child",
+             characters: [
+               {
+                 content: {
+                    id: LoganEcholls_ID, 
+                    label: LoganEcholls_FullName,
+                    gender: "M",
+                  },
+                 older: false
+               },
+               {
+                 content: {
+                    id: generateId(Lynn_Name, Echolls_Name), 
+                    label: LynnEcholls_FullName,
+                    gender: "F",
+                   },
+                 older: true
+               },
+             ],
+           },
+           {
+             id: generateId("Logan and Trina"),
+             type: "Family",
+             typeOfFamily: "Adoptive",
+             family: "Sibling",
+             characters: [
+               {
+                 content: {
+                    id: LoganEcholls_ID, 
+                    label: LoganEcholls_FullName,
+                    gender: "M",
+                  },
+               },
+               {
+                 content: {
+                    id: TrinaEcholls_ID, 
+                    label: TrinaEcholls_FullName,
+                    gender: "F",
+                   },
+               },
+             ],
+           },
+           {
+             id: generateId("Logan and Charlie"),
+             type: "Family",
+             typeOfFamily: "Half",
+             family: "Sibling",
+             characters: [
+               {
+                 content: {
+                    id: LoganEcholls_ID, 
+                    label: LoganEcholls_FullName,
+                    gender: "M",
+                  },
+               },
+               {
+                 content: {
+                    id: generateId(Charlie_Name, Stone_Name ), 
+                    label: Charlie_Name + " " + Stone_Name,
+                    gender: "M",
+                   },
+               },
+             ],
+           },
+        
+        // In Laws
+           {
+             id: generateId("Logan and Lianne"),
+             type: "Family",
+             typeOfFamily: "In-Law",
+             family: "Parent/Child",
+             characters: [
+               {
+                 content: {
+                    id: LoganEcholls_ID, 
+                    label: LoganEcholls_FullName,
+                    gender: "M",
+                  },
+                  older: false
+               },
+               {
+                 content: {
+                    id: LianneMars_ID, 
+                    label: LianneMars_FullName,
+                    gender: "F",
+                   },
+                   older: true
+               },
+             ],
+           },
+
+        // Friendships 
+           {
+             id: generateId("Logan and Dick"),
+             type: "Friendship",
+             kindOfFriendship: "Close",
+             characters: [
+               {
+                 content: {
+                    id: LoganEcholls_ID, 
+                    label: LoganEcholls_FullName,
+                    gender: "M",
+                  },
+               },
+               {
+                 content: {
+                    id: DickCasablancas_ID ,
+                    label: DickCasablancas_FullName,
+                    gender: "M",
+                   },
+               },
+             ],
+           },
+        
+        // Romances
+           {
+             id: generateId("Logan and Lilly"),
+             type: "Romantic",
+             romantic: "Ex-Boyfriend/Ex-Girlfriend",
+             characters: [
+               {
+                 content: {
+                    id: LoganEcholls_ID, 
+                    label: LoganEcholls_FullName,
+                    gender: "M",
+                  },
+               },
+               {
+                 content: {
+                    id: LillyKane_ID, 
+                    label: LillyKane_FullName,
+                    gender: "F",
+                   },
+               },
+             ],
+           },
+           {
+             id: generateId("Logan and Parker"),
+             type: "Romantic",
+             romantic: "Ex-Boyfriend/Ex-Girlfriend",
+             characters: [
+               {
+                 content: {
+                    id: LoganEcholls_ID, 
+                    label: LoganEcholls_FullName,
+                    gender: "M",
+                  },
+               },
+               {
+                 content: {
+                    id: ParkerLee_ID, 
+                    label: ParkerLee_FullName,
+                    gender: "F",
+                   },
+               },
+             ],
+           },
+           
+
       // The Casablancas 
       {
           id: generateId("Richard and Dick"),
@@ -26135,7 +26575,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             ]
           }
         ],
-        finaleEpisode: "Leave It to Beaver",
+        finaleEpisode: vmS1Ep22_Title,
         title: "Veronica March , Season 1",
         posterUrl:
           toImage("https://m.media-amazon.com/images/I/91l7YBEyqUL._AC_SL1500_.jpg", "Poster image"),
@@ -26310,10 +26750,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 2.70,
           },
           {
-            id: "ruskie business",
+            id: vmS1Ep15_Title,
             seasonNumber: 1,
             episodeNumber: 15,
-            episodeTitle: ["Ruskie Business"],
+            episodeTitle: [vmS1Ep15_Title],
             imageUrl: toImage("", "Character image"),
             director: "Guy Bee",
             writtenBy: "Phil Klemmer & John Enbom",
@@ -26346,10 +26786,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 2.78,
           },
           {
-            id: "weapons of class destruction",
+            id: vmS1Ep18_Title,
             seasonNumber: 1,
             episodeNumber: 18,
-            episodeTitle: ["Weapons of Class Destruction"],
+            episodeTitle: [vmS1Ep18_Title],
             imageUrl: toImage("", "Character image"),
             director: "John Kretchmer",
             writtenBy: "Jed Seidel",
@@ -26394,10 +26834,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 2.85,
           },
           {
-            id: "leave it to beaver",
+            id: vmS1Ep22_Title,
             seasonNumber: 1,
             episodeNumber: 22,
-            episodeTitle: ["Leave It to Beaver"],
+            episodeTitle: [vmS1Ep22_Title],
             imageUrl: toImage("", "Character image"),
             director: "Michael Fields",
             writtenBy: "Story by: Rob Thomas; Teleplay by: Rob Thomas & Diane Ruggiero",
@@ -26412,18 +26852,18 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         seasonNumber: 2,
         premiereDate:  "September 28, 2005" ,
         finaleDate:  "May 9, 2006" ,
-        premiereEpisode: vmS2Ep1 ,
-        finaleEpisode: "Not Pictured",
+        premiereEpisode: vmS2Ep1_Title ,
+        finaleEpisode: vmS2Ep22_Title,
         title: "Veronica March , Season 2",
         posterUrl:
           toImage("https://m.media-amazon.com/images/I/91XUGZT6ybL._AC_UF894,1000_QL80_.jpg", "Poster image"),
         episodeCount: 22,
         episodeBreakdown: [
           {
-            id: vmS2Ep1 ,
+            id: vmS2Ep1_Title ,
             seasonNumber: 2,
             episodeNumber: 1,
-            episodeTitle: [vmS2Ep1 ],
+            episodeTitle: [vmS2Ep1_Title ],
             imageUrl: toImage("", "Character image"),
             director: "John Kretchmer",
             writtenBy: "Rob Thomas",
@@ -26432,10 +26872,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 3.29,
           },
           {
-            id: vmS2Ep2 ,
+            id: vmS2Ep2_Title ,
             seasonNumber: 2,
             episodeNumber: 2,
-            episodeTitle: [vmS2Ep2 ],
+            episodeTitle: [vmS2Ep2_Title ],
             imageUrl: toImage("", "Character image"),
             director: "Nick Marck",
             writtenBy: "Diane Ruggiero",
@@ -26540,10 +26980,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 3.42,
           },
           {
-            id: "donut run",
+            id: vmS2Ep11_Title,
             seasonNumber: 2,
             episodeNumber: 11,
-            episodeTitle: ["Donut Run"],
+            episodeTitle: [vmS2Ep11_Title],
             imageUrl: toImage("", "Character image"),
             director: "Rob Thomas",
             writtenBy: "Rob Thomas",
@@ -26660,10 +27100,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 1.85,
           },
           {
-            id: "vmS2Ep2 1",
+            id: generateId(vmS2Ep21_Title),
             seasonNumber: 2,
             episodeNumber: 21,
-            episodeTitle: ["vmS2Ep2 1"],
+            episodeTitle: [vmS2Ep2_Title],
             imageUrl: toImage("", "Character image"),
             director: "Steve Gomer",
             writtenBy: "Diane Ruggiero",
@@ -26672,10 +27112,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 2.09,
           },
           {
-            id: "not pictured",
+            id: generateId(vmS2Ep22_Title),
             seasonNumber: 2,
             episodeNumber: 22,
-            episodeTitle: ["Not Pictured"],
+            episodeTitle: [vmS2Ep22_Title],
             imageUrl: toImage("", "Character image"),
             director: "John Kretchmer",
             writtenBy: "Story by: Rob Thomas; Teleplay by: Rob Thomas & John Enbom",
@@ -26686,11 +27126,11 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         ],
       },
       {
-        id: "veronica-mars -season-3",
+        id: "veronica-mars-season-3",
         seasonNumber: 3,
-        premiereDate:  "2006-10-03" ,
+        premiereDate:  "October 3, 2006" ,
         finaleDate:  "May 22, 2007" ,
-        premiereEpisode: vmS3Ep1,
+        premiereEpisode: vmS3Ep1_Title,
         finaleEpisode: "The Bitch Is Back",
         title: "Veronica March , Season 3",
         posterUrl:
@@ -26698,10 +27138,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         episodeCount: 20,
         episodeBreakdown: [
           {
-            id: vmS3Ep1,
+            id: generateId(vmS3Ep1_Title),
             seasonNumber: 3,
             episodeNumber: 1,
-            episodeTitle: [vmS3Ep1],
+            episodeTitle: [vmS3Ep1_Title],
             imageUrl: toImage("", "Character image"),
             director: "John Kretchmer",
             writtenBy: "Rob Thomas",
@@ -26794,10 +27234,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 2.57,
           },
           {
-            id: "spit & eggs",
+            id: vmS3Ep9_Title,
             seasonNumber: 3,
             episodeNumber: 9,
-            episodeTitle: ["Spit & Eggs"],
+            episodeTitle: [vmS3Ep9_Title],
             imageUrl: toImage("", "Character image"),
             director: "Rob Thomas",
             writtenBy: "Rob Thomas",
@@ -26944,7 +27384,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         seasonNumber: 4,
         premiereDate:  "July 19, 2019" ,
         premiereEpisode: "Spring Break Forever",
-        finaleEpisode: vmS4Ep8,
+        finaleEpisode: vmS4Ep8_Title,
         title: "Veronica March , Season 4",
         posterUrl:
           toImage("https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p185042_b_v8_ac.jpg", "Poster image"),
@@ -27028,10 +27468,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             releaseDate: "July 19, 2019",
           },
           {
-            id: "years-continents-bloodshed",
+            id: generateId(vmS4Ep8_Title),
             seasonNumber: 4,
             episodeNumber: 8,
-            episodeTitle: [vmS4Ep8],
+            episodeTitle: [vmS4Ep8_Title],
             imageUrl: toImage("", "Character image"),
             director: "Scott Winant",
             writtenBy: "Rob Thomas",

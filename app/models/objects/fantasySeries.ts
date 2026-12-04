@@ -2,7 +2,7 @@ import { got_ID, got_Title, gotS1_ID, gotS1Ep3_ID } from "../helpers/fantasy/got
 import { Image } from "../types/structure/Image";
 import { Show } from "../types/structure/Show";
 import { pilotLabel } from "./dramaSeries";
-import { AlysonHannigan_Name, Chase_Name } from "../helpers/commonPeople";
+import { AlysonHannigan_Name, Chase_Name, Sinclair_Name } from "../helpers/commonPeople";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -967,7 +967,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
       {
         id: "lucas-sinclair",
         firstName: "Lucas ",
-        lastName: "Sinclair",
+        lastName: Sinclair_Name,
         actor: "Caleb McLaughlin",
         imageUrl: toImage("https://i.pinimg.com/736x/a2/49/81/a24981fc75a8c9faccb4f762860454b6.jpg", "Character image"),
         posterUrl: toImage("https://pbs.twimg.com/media/G5C3RQUWcAE02DP?format=jpg&name=large", "Poster image"),
@@ -1088,7 +1088,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
       {
         id: "erica-sinclair",
         firstName: "Erica",
-        lastName: "Sinclair",
+        lastName: Sinclair_Name,
         actor: "Priah Ferguson",
         imageUrl: toImage("https://i.pinimg.com/736x/ab/07/28/ab072811bffbbca1d642d73164d46668.jpg", "Character image"),
         posterUrl: toImage("https://i.namu.wiki/i/KX35S683vYCvEYBsM1B9awIzFlSK-M4uHMyr0YvfRAbixwNdKQ5Avzfnnila_pvGhtRBr-tn35ZUWhnPmsSS4g.webp", "Poster image"),
@@ -2121,7 +2121,7 @@ tags: [
       {
         id: "enid-sinclair",
         firstName: "Enid",
-        lastName: "Sinclair",
+        lastName: Sinclair_Name,
         actor: "Emma Myers",
         imageUrl: toImage("https://preview.redd.it/just-finished-binging-through-the-first-season-of-the-show-v0-b6bbjtqspnpf1.jpeg?width=640&crop=smart&auto=webp&s=255832cbd2a8d3f92d6d7eeeee80619a029057ab", "Character image"),
         posterUrl: toImage("https://cdn.polyspeak.ai/speakmaster/64ace6c40b68a9ff7f833124580e8d80.webp", "Poster image"),

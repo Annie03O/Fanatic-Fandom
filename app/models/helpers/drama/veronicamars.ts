@@ -141,16 +141,26 @@ export var Kane_Name = "Kane";
         
 // Seasons
    // Season 1
-      export var vmS1Ep15 = "Ruskie Business"
- 
+      export var vmS1Ep15_Title = "Ruskie Business"
+      export var vmS1Ep18_Title = "Weapons of Class Destruction"
+      export var vmS1Ep22_Title = "Leave it to Beaver"
+
    // Season 2
-      export var vmS2Ep1 = "Normal is the Watchword";
-      export var vmS2Ep2 = "Driver Ed"
-      export var vmS2Ep21 = "Happy Go Lucky"
-    
+      export var vmS2Ep1_Title = "Normal is the Watchword";
+      export var vmS2Ep2_Title = "Driver Ed"
+      export var vmS2Ep11_Title = "Donut Run"
+      export var vmS2Ep12_Title = "Rashard and Wallace Go to White Castle"
+      export var vmS2Ep21_Title = "Happy Go Lucky"
+      export var vmS2Ep22_Title = "Not Pictured"
    // Season 3
-       export var vmS3Ep1 = "Welcome Wagon"
+       export var vmS3Ep1_Title = "Welcome Wagon"
+       export var vmS3Ep9_Title = "Spit & Eggs"
 
    // Season 4
+      export var vmS4_Label = VeronicaMars_Label + ", Season 1";
+      export var vmS4_ID = generateId(vmS4_Label)
 
-       export var vmS4Ep8 = "Years, Continents, Bloodshed"
+         // Ep 2
+          export var vmS4Ep2_Title = "Chino and the Man"
+          export var vmS4Ep2_ID = generateId(vmS4Ep2_Title);
+          export var vmS4Ep8_Title = "Years, Continents, Bloodshed"

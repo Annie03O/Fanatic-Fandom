@@ -50,6 +50,8 @@ export var AlysonHannigan_Name = "Alyson Hannigan"
    export var Lee_Name = "Lee"
    export var Wood_Name = "Wood";
    export var Stone_Name = "Stone";
+   export var Manning_Name = "Manning";
+   export var Sinclair_Name = "Sinclair";
 
 // First/Last names
     export var Chase_Name = "Chase"
