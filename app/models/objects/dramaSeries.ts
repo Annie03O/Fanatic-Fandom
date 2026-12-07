@@ -127,7 +127,10 @@ import {
   Rebecca_Name,
   James_Name,
   Manning_Name,
-  Sinclair_Name
+  Sinclair_Name,
+  Scott_Name,
+  Hannah_Name,
+  Tom_Name
 } from "../helpers/commonPeople";
 import { generateLabel } from "@/app/functions/generateLabel";
 import { AmberVallone_FullName, AmberVallone_ID, AngelaChase_FullName, AngelaChase_ID, BrianKrakow_FullName, BrianKrakow_ID, BrianKrakow_LastName, CamilleCherski_FullName, CamilleCherski_ID, ChuckWood_FullName, ChuckWood_ID, DanielleChase_FirstName, DanielleChase_FullName, DanielleChase_ID, GrahamChase_FullName, GrahamChase_ID, JordanCatalano_FirstName, JordanCatalano_FullName, JordanCatalano_ID, JordanCatalano_LastName, KyleVinnovich_FullName, KyleVinnovich_ID, MrKatimski_FullName, MrKatimski_ID, mscl_Title, NeilChase_FullName, NeilChase_ID, PattyChase_FullName, PattyChase_ID, RayanneGraff_FirstName, RayanneGraff_FullName, RayanneGraff_ID, RayanneGraff_LastName, RickieVasquez_FullName, RickieVasquez_ID, SharonCherski_FullName, SharonCherski_ID, SharonCherski_LastName, VivianWood_FullName, VivianWood_ID } from "../helpers/drama/my-so-called-life";
@@ -158,8 +161,8 @@ import {
   DuncanKane_FullName,
   JackieCook_FullName,
   BeaverCasablancas_FullName,
-  LianneMars_ID,
-  LianneMars_FullName,
+  LianneReynolds_ID,
+  LianneReynolds_FullName,
   JakeKane_ID,
   JakeKane_FullName,
   CelesteKane_ID,
@@ -176,7 +179,14 @@ import {
   vmS1Ep22_Title,
   vmS2Ep11_Title,
   VeronicaMarsS2_ID,
-  vmS3Ep9_Title, } from "../helpers/drama/veronicamars";
+  vmS3Ep9_Title,
+  VeronicaMarsS4_ID,
+  VeronicaMarsS1_ID,
+  VeronicaMarsS3_ID,
+  HannahGriffith_ID,
+  HannahGriffith_LastName,
+  vmS2Ep13_Title,
+  vmS2Ep16_Title, } from "../helpers/drama/veronicamars";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -2413,7 +2423,7 @@ export const dramaSeries: Show[] = [
 
               "When the SATs roll around, Steve is the only one unfazed as he's gone to expensive SAT courses, while everyone else is fretting and going crazy over the test. Andrea is especially freaked out and Steve offers that they can study together, much to Andrea's surprise as she considers herself on the outside and Steve is one of the 'cool, rich, popular' kids. Andrea comes over to Steve's house and his relaxed manner and direct approach helps her calm down. Steve starts flirting with Andrea, who at first thinks he's joking, but then he kisses her and, after a beat, Andrea grabs him and they make out. She suddenly realises what's happening and she halts the proceedings, haphazardly gathers her things, thanks Steve for his help and abruptly leaves. Steve laughs to himself at having gotten Andrea so discombobulated, seemingly having enjoyed their kiss. The next day at school they're both late and arrive outside the door at the same time, comically finishing each other's sentences as they concur how they wouldn't work at all as a couple. The teacher opens the door and asks if 'the two lovebirds' would like to actually attend the class, to which both Steve and Andrea hurriedly and embarrassed enter the class. Steve and Brandon help Jim Walsh coach a little league team, where the parents are stage parents, overindulging and babying their kids. Steve takes the same approach of the environment he knows, while Brandon has to make Steve see how damaging it is to the youngsters.",
 
-              "When the Spring Dance rolls around, Steve sets his sights on asking popular senior Darla Diller, but he is turned down as Darla says she doesn't 'do Vettes'. Afterwards, Steve asks Kelly, but is hurt when he meets her at the Peach Pit as she's just asked out Brandon, who is aware of Steve's lingering feelings for Kelly and uncomfortable with the situation. Steve is upset that he'll be going solo as the only one in the gang, but Kelly tells him to ask Donna, who doesn't have a date either. Steve isn't exactly thrilled by the idea, but goes ahead with it, emphasising that it's a group outing. Donna shows up in a big, impractically fluffy dress and Steve is bemused at her being his date, ultimately being very rude to her. Steve also brings a flask and gets increasingly drunk throughout the night. It transpires that it's not so much Donna that's got him lashing out as he later reveals to Brandon that it's his birthday. Brandon didn't know and asks why Steve didn't tell anyone so they could have celebrated. Steve reveals that the only person he told is Kelly, which is why he's this upset at her not even acknowledging it. Brandon gets Kelly, who's enjoying her place on her throne as 'Spring Princess' and tells her what's going on. Kelly agrees to talk to Steve and finds him in the hall. She apologises, but Steve, hurt and drunk, lashes out at Kelly and calls her a b**ch, making her cry. She insults him and leaves. Steve realises he's in the wrong, sobers up a bit and apologises to Kelly, who forgives him. She also points out that he owes Donna an apology and Steve promptly talks to Donna, apologising for his rudeness. The evening ends on a positive note as the group celebrate the night together.",
+              "When the Spring Dance rolls around, Steve sets his sights on asking popular senior Darla Diller, but he is turned down as Darla says she doesn't 'do Vettes'. Afterwards, Steve asks Kelly, but is hurt when he meets her at the Peach Pit as she's just asked out Brandon, who is aware of Steve's lingering feelings for Kelly and uncomfortable with the situation. Steve is upset that he'll be going solo as the only one in the gang, but Kelly tells him to ask Donna, who doesn't have a date either. Steve isn't exactly thrilled by the idea, but goes ahead with it, emphasising that it's a group outing. Donna shows up in a big, impractically fluffy dress and Steve is bemused at her being his date, ultimately being very rude to her. Steve also brings a flask and gets increasingly drunk throughout the night. It transpires that it's not so much Donna that's got him lashing out as he later reveals to Brandon that it's his birthday. Brandon didn't know and asks why Steve didn't tell anyone so they could have celebrated. Steve reveals that the only person he told is Kelly, which is why he's this upset at her not even acknowledging it. Brandon gets Kelly, who's enjoying her place on her throne as 'Spring Princess' and tells her what's going on. Kelly agrees to talk to Steve and finds him in the hall. She apologises, but Steve, hurt and drunk, lashes out at Kelly and calls her a bch, making her cry. She insults him and leaves. Steve realises he's in the wrong, sobers up a bit and apologises to Kelly, who forgives him. She also points out that he owes Donna an apology and Steve promptly talks to Donna, apologising for his rudeness. The evening ends on a positive note as the group celebrate the night together.",
 
               "When the Walshes are set to move back to Minneapolis, Steve is particularly hurt and lashes out at Brandon, feeling as though Brandon isn't trying hard enough to stay. Brandon doesn't understand Steve's anger with him until Brenda explains it. Steve, who already feels rejected by his neglectful parents, quickly feels rejected by Brandon, the only real friend Steve ever made. Brandon asks Steve to meet up on the beach and tries to mend fences, succeeding. Steve, along with the other friends, attends the Walshes' surprise farewell party at the Peach Pit and is ecstatic to learn that they're staying after all, sharing his relief with Dylan.",
             ],
@@ -2431,7 +2441,7 @@ export const dramaSeries: Show[] = [
 
               "When the SATs roll around, Steve is the only one unfazed as he's gone to expensive SAT courses, while everyone else is fretting and going crazy over the test. Andrea is especially freaked out and Steve offers that they can study together, much to Andrea's surprise as she considers herself on the outside and Steve is one of the 'cool, rich, popular' kids. Andrea comes over to Steve's house and his relaxed manner and direct approach helps her calm down. Steve starts flirting with Andrea, who at first thinks he's joking, but then he kisses her and, after a beat, Andrea grabs him and they make out. She suddenly realises what's happening and she halts the proceedings, haphazardly gathers her things, thanks Steve for his help and abruptly leaves. Steve laughs to himself at having gotten Andrea so discombobulated, seemingly having enjoyed their kiss. The next day at school they're both late and arrive outside the door at the same time, comically finishing each other's sentences as they concur how they wouldn't work at all as a couple. The teacher opens the door and asks if 'the two lovebirds' would like to actually attend the class, to which both Steve and Andrea hurriedly and embarrassed enter the class. Steve and Brandon help Jim Walsh coach a little league team, where the parents are stage parents, overindulging and babying their kids. Steve takes the same approach of the environment he knows, while Brandon has to make Steve see how damaging it is to the youngsters.",
 
-              "When the Spring Dance rolls around, Steve sets his sights on asking popular senior Darla Diller, but he is turned down as Darla says she doesn't 'do Vettes'. Afterwards, Steve asks Kelly, but is hurt when he meets her at the Peach Pit as she's just asked out Brandon, who is aware of Steve's lingering feelings for Kelly and uncomfortable with the situation. Steve is upset that he'll be going solo as the only one in the gang, but Kelly tells him to ask Donna, who doesn't have a date either. Steve isn't exactly thrilled by the idea, but goes ahead with it, emphasising that it's a group outing. Donna shows up in a big, impractically fluffy dress and Steve is bemused at her being his date, ultimately being very rude to her. Steve also brings a flask and gets increasingly drunk throughout the night. It transpires that it's not so much Donna that's got him lashing out as he later reveals to Brandon that it's his birthday. Brandon didn't know and asks why Steve didn't tell anyone so they could have celebrated. Steve reveals that the only person he told is Kelly, which is why he's this upset at her not even acknowledging it. Brandon gets Kelly, who's enjoying her place on her throne as 'Spring Princess' and tells her what's going on. Kelly agrees to talk to Steve and finds him in the hall. She apologises, but Steve, hurt and drunk, lashes out at Kelly and calls her a b**ch, making her cry. She insults him and leaves. Steve realises he's in the wrong, sobers up a bit and apologises to Kelly, who forgives him. She also points out that he owes Donna an apology and Steve promptly talks to Donna, apologising for his rudeness. The evening ends on a positive note as the group celebrate the night together.",              
+              "When the Spring Dance rolls around, Steve sets his sights on asking popular senior Darla Diller, but he is turned down as Darla says she doesn't 'do Vettes'. Afterwards, Steve asks Kelly, but is hurt when he meets her at the Peach Pit as she's just asked out Brandon, who is aware of Steve's lingering feelings for Kelly and uncomfortable with the situation. Steve is upset that he'll be going solo as the only one in the gang, but Kelly tells him to ask Donna, who doesn't have a date either. Steve isn't exactly thrilled by the idea, but goes ahead with it, emphasising that it's a group outing. Donna shows up in a big, impractically fluffy dress and Steve is bemused at her being his date, ultimately being very rude to her. Steve also brings a flask and gets increasingly drunk throughout the night. It transpires that it's not so much Donna that's got him lashing out as he later reveals to Brandon that it's his birthday. Brandon didn't know and asks why Steve didn't tell anyone so they could have celebrated. Steve reveals that the only person he told is Kelly, which is why he's this upset at her not even acknowledging it. Brandon gets Kelly, who's enjoying her place on her throne as 'Spring Princess' and tells her what's going on. Kelly agrees to talk to Steve and finds him in the hall. She apologises, but Steve, hurt and drunk, lashes out at Kelly and calls her a bch, making her cry. She insults him and leaves. Steve realises he's in the wrong, sobers up a bit and apologises to Kelly, who forgives him. She also points out that he owes Donna an apology and Steve promptly talks to Donna, apologising for his rudeness. The evening ends on a positive note as the group celebrate the night together.",              
               "When the Walshes are set to move back to Minneapolis, Steve is particularly hurt and lashes out at Brandon, feeling as though Brandon isn't trying hard enough to stay. Brandon doesn't understand Steve's anger with him until Brenda explains it. Steve, who already feels rejected by his neglectful parents, quickly feels rejected by Brandon, the only real friend Steve ever made. Brandon asks Steve to meet up on the beach and tries to mend fences, succeeding. Steve, along with the other friends, attends the Walshes' surprise farewell party at the Peach Pit and is ecstatic to learn that they're staying after all, sharing his relief with Dylan.",
             ],
           },
@@ -3284,7 +3294,7 @@ export const dramaSeries: Show[] = [
       },
       {
         id: "scott-scanlon",
-        firstName: "Scott",
+        firstName: Scott_Name,
         lastName: "Scanlon",
         imageUrl: toImage("https://m.media-amazon.com/images/M/MV5BNDQzOTJjZGYtZTM2ZS00YzFhLThmOWMtMTI1ZGQxMTFmZDJlXkEyXkFqcGc@._V1_.jpg", "Character image"),
         posterUrl: toImage("https://static.tvmaze.com/uploads/images/medium_portrait/112/281451.jpg", "Poster image"),
@@ -17277,7 +17287,7 @@ tags: ["Teen drama", "Drama"],
       {
         id: "lucas-scott",
         firstName: "Lucas ",
-        lastName: "Scott",
+        lastName: Scott_Name,
         actor: "Chad Michael Murray",
         imageUrl: toImage("https://static.wikia.nocookie.net/onetreehill/images/b/b1/Lucas009.jpg/revision/latest/scale-to-width-down/250?cb=20141208124254", "Character image"),
         posterUrl: toImage("https://i.ebayimg.com/images/g/3fMAAOSwQX1m8P5T/s-l1200.jpg", "Poster image"),
@@ -17286,7 +17296,7 @@ tags: ["Teen drama", "Drama"],
       {
         id: "nathan-scott",
         firstName: "Nathan",
-        lastName: "Scott",
+        lastName: Scott_Name,
         actor: "James Lafferty",
         imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStN3UTctkMHilmOUABkH47zpCL86VdYQ4_oU-WfckvI90m0h6KPS2dB3Vu&s=10", "Character image"),
         posterUrl:
@@ -17323,7 +17333,7 @@ tags: ["Teen drama", "Drama"],
       {
         id: "dan-scott",
         firstName: "Dan",
-        lastName: "Scott",
+        lastName: Scott_Name,
         actor: "Paul Johansson",
         imageUrl: toImage("https://m.media-amazon.com/images/M/MV5BMTQxNzIzMzI0MV5BMl5BanBnXkFtZTgwMzM3MzIyMjE@._V1_.jpg", "Character image"),
         posterUrl:  toImage("https://i.pinimg.com/236x/e8/b0/c5/e8b0c5648b528cd544a7c1cb7cd9249b.jpg", "Poster image"),
@@ -17341,7 +17351,7 @@ tags: ["Teen drama", "Drama"],
       {
         id: "keith-scott",
         firstName: "Keith",
-        lastName: "Scott",
+        lastName: Scott_Name,
         actor: "Craig Sheffer",
         imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ29isR_EASQNX-Q8WMcIWu9kQS7zgcZphuKMxk7iTMBuPn3O-XNOh1orAP&s=10", "Character image"),
         posterUrl: toImage("https://i.pinimg.com/736x/f8/52/b3/f852b32b3896428d17143c1374bb46f7.jpg", "Poster image"),
@@ -17350,7 +17360,7 @@ tags: ["Teen drama", "Drama"],
       {
         id: "deb-scott",
         firstName: "Deb",
-        lastName: "Scott",
+        lastName: Scott_Name,
         actor: "Barbara Alyn Woods",
         imageUrl: toImage("https://serieously.ouest-france.fr/app/uploads/2024/09/barbara-alyn-woods-deborah-scott.jpg?width=768&height=432&fit=cover", "Character image"),
         posterUrl: toImage("https://i.pinimg.com/736x/91/78/e4/9178e416d7192bb9c9e7626506d3800b.jpg", "Poster image"),
@@ -24668,6 +24678,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         firstName: Veronica_Name,
         lastName: Mars_Name,
         gender: "F",
+        personality: "Veronica Mars is sharp, sarcastic and fiercely independent, a former popular girl who became an outcast after Lilly's murder and her own rape and turned the experience into armor. She's a brilliant, relentless investigator who will bend or break rules, lie, pose as someone else, bug offices and blackmail people to get at the truth. Her loyalty runs deep: she'll go to war for friends like Wallace, Mac and Weevil, and for anyone she sees being bullied or wronged. That same intensity makes her stubborn, quick to suspect people and slow to forgive. Her trust issues lead her to accuse people she loves, and she pushes away the ones closest to her, especially Logan. Under the cynicism and quick wit, she's still deeply hurt by her mother's abandonment and the betrayals she's lived through. Her bond with her father, Keith, is her steadiest relationship and the source of her moral compass, even when they clash. She's tough, clever and often reckless, and her strong sense of justice keeps driving her back into danger.",
         nickname: [
             "V",
             "Ronnie (by Logan and Dick)",
@@ -24688,6 +24699,35 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               "A case about a blackmail video leads Veronica back to Shelly Pomroy's party. A classmate, Tad, says Logan supplied the drug that night, and that it was GHB. Veronica reconstructs the night piece by piece. The drug passed from Luke to Dick Casablancas. Dick's brother Beaver couldn't go through with assaulting her. Duncan admits he slept with her that night, which he says was consensual, and he left her afterwards in shame because he thought they were half-siblings. Logan confesses that he gave Duncan the drugged drink to help him relax, not knowing what would follow. Veronica also finds a hidden camera in Logan's bedroom and leaves, and when she gets home Lianne is there.",
               "Beaver reveals that Logan secretly drove back from Mexico to see Lilly the weekend she died. That makes Logan a suspect, and he is briefly arrested. He breaks up with Veronica, then tells her about a letter he left in Lilly's car. Separately, Keith wins the $50,000 reward for finding Duncan on condition that Veronica give up any claim to the Kane fortune. A DNA test then proves Keith is her real father. Searching Lilly's room with Duncan's help, Veronica finds hidden videotapes showing Lilly was having an affair with Aaron Echolls. She realizes Aaron killed Lilly when she refused to give the tapes back. Duncan found the body afterwards, which is why his parents believed he did it and covered it up. Aaron ambushes Veronica in her car, locks her in a refrigerator and sets it on fire. Keith rescues her, and Aaron is caught. Veronica sends Lianne away after learning she never stayed sober, and Lianne takes the settlement check with her. Veronica dreams a final goodbye to Lilly, then wakes to a knock at the door and tells the unseen visitor she was hoping it would be them.",
             ],
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "Veronica spends this stretch juggling paid cases, her friends' problems, and her slow investigation into the bus crash that killed several classmates and left Meg Manning in a coma. Early on she secretly takes cases behind Keith's back to save money for college, including following a woman's boyfriend who turns out to be faithful but lying about his wealth. Meanwhile, Keith runs for sheriff against Lamb and loses by a narrow margin. Veronica's relationship with Duncan deepens, and she works cases for Jackie and others while Wallace deals with his newly revealed father, Nathan, and at one point leaves town with him. A tape of a voicemail from the bus captures an explosion, which proves the crash was sabotage.",
+              "Several cases tie back to the past. A dying Abel Koontz asks Veronica to find his daughter Amelia. She tracks her down, only to find her dead in a motel icebox, and then tells Koontz a comforting lie that Amelia is happily traveling. Through Meg's files, Veronica and Duncan discover that Meg had reported child abuse. That leads them to Meg's little sister Grace, locked in a hidden room by her parents. Veronica also helps Logan disprove a supposed witness to Felix Toombs's murder, which drags her into the Fitzpatrick crime family's territory. Other investigations uncover a grieving boy tormenting the parents of Marcos, a crash victim who was sent to conversion therapy, and an old prom-night secret: Trina Echolls is the daughter of the school's lunch lady and the principal.",
+              "Meg wakes up pregnant with Duncan's child and fears her parents will place the baby somewhere she'll be abused. After Meg dies in childbirth, Veronica and Duncan stage a public breakup and an elaborate escape. Lamb unknowingly smuggles Duncan across the Mexican border in his trunk, and Duncan leaves the country with the baby, whom he renames Lilly. Keith works out what Veronica did but covers for her anyway. Around the same time, Veronica helps Wallace clear himself in a hit-and-run committed by a former teammate, and she serves as jury foreman in an assault case.",
+              "Smaller cases fill the middle of the run: a stolen carnival cash box that Weevil turns out to have taken, partly to frame Thumper; an LGBT student blackmail scheme; a runaway bride; and a date-rape charge against her ex Troy, which she disproves by finding the real culprit's other victim. Weevil, meanwhile, is set on revenge for Felix. Veronica finds a witness willing to testify, but Weevil's plan has already gone through, and Thumper dies when Logan sets off the demolition of the condemned stadium.",
+              "As graduation approaches, Veronica works the bus crash in earnest. Suspicion falls on Dick's family and their insurance policies, on Kendall, on the Fitzpatricks, on the janitor Lucky, and eventually on Woody Goodman, who it turns out molested boys on his Little League team. Aaron Echolls is acquitted of Lilly's murder. In the finale, Veronica spots Beaver in Woody's team photo and realizes he's the killer. He blew up the bus to silence Marcos and Peter, framed and then murdered Curly Moran, and raped Veronica on the night she was drugged. On the hotel roof he holds her at gunpoint and blows up a plane he claims Keith is on. Logan arrives and talks Veronica out of shooting Beaver, and Beaver jumps to his death. Keith turns out to be alive, Veronica and Logan get back together, and Keith misses their trip to New York after Kendall offers him a business deal.",
+            ]
+          },
+          {
+            seasonNumber: 3,
+            summary: [
+              "Veronica starts at Hearst College still dating Logan. She sets a record in her criminology class right away, solving an assigned mystery in six minutes. Her first case comes when Piz, Wallace's new roommate, has everything stolen. She traces the thefts to a fake \"Welcome Wagon\" girl and her husband, who was using the kids in a mentoring program as his crew. The bigger story begins when Mac's roommate, Parker, is raped and has her head shaved, one of a string of attacks on campus. While Veronica investigates, she also takes on smaller jobs. Her exposé on a sorority uncovers a marijuana grow that turns out to be for the den mother's cancer. She finds a football player's missing playbook. She gets Weevil a campus maintenance job by holding something over Dean O'Dell. She also learns that a man posing as Logan's half-brother is really a reporter, and she proves that Claire, one of the supposed victims, faked her rape.",
+              "Her relationship with Logan goes up and down through the first stretch. They fight over his gambling and his overprotectiveness and keep making up. Professor Landry takes her under his wing, but his teaching assistant, Tim Foyle, has her falsely accused of plagiarism to push her toward discovering that Landry is having an affair with the dean's wife, Mindy O'Dell. When Mercer Hayes is arrested for the rapes, Logan gives him an alibi: the two were in Tijuana that night, where Mercer set a room on fire with girls inside. Veronica herself is then drugged and has part of her head shaved. Next, a feminist group, Lilith House, is suspected of faking rapes and shaving Chip Diller's head to get the fraternities shut down. Veronica finds that a sorority girl tried to kill herself after the Pi Sigs mistreated her. Logan breaks up with her. At a Pi Sig party, she swaps places with the rapist's intended victim and catches Mercer, but the RA, Moe, drugs her, and both men are arrested in the end.",
+              "After a brief reunion with Logan, Veronica finds out from Madison that Logan slept with Madison while they were broken up. She tells Logan she'll never forgive him, and she spends a while consumed by jealousy. Her cases in this stretch include stolen lab monkeys, a lovesick student and a sex worker who conned him, and a pregnant student who was slipped an abortion pill by her own roommate. Meanwhile Dean O'Dell has been shot dead. A basketball coach's death sends his son Josh to jail. Josh breaks out, and Veronica is wrongly arrested for helping him. She ends up giving Josh a fake ID, and a DVD reveals the coach planned his own death so his family would get the insurance money. On the same day, Sheriff Lamb is killed, and Keith becomes interim sheriff. Landry is arrested for the dean's murder, but Veronica works out that Tim killed the dean to frame Landry for denying him a job opportunity.",
+              "Veronica then helps a Middle Eastern family whose restaurant was vandalized, which also exposes their daughter's secret relationship. She realizes Piz has feelings for her, and they kiss at Parker's birthday party just as the elevator doors open on Logan. She and Piz get closer while recovering a rock star's missing tapes and helping a former child soldier reunite with his father. She passes her PI exam and is accepted into the FBI internship, and Piz comes to terms with her leaving for it.",
+              "In the final stretch, Weevil is framed for a fake-ID scheme. Veronica proves her criminology classmate Jenny and her friends were behind it, though Weevil keeps one of their ID machines for himself. Then a sex tape of Veronica and Piz starts circulating, and Logan beats Piz up, wrongly assuming he made it. Veronica cuts Logan off and traces the tape to the Castle, a secret society that has been recruiting Wallace. She sneaks into the Kane mansion and steals Jake Kane's hard drive, which holds decades of blackmail material recorded during Castle initiations. Keith suspects her of the break-in. She returns the drive to Jake on the condition that he keeps her role from Keith, which costs Keith the sheriff's election. The season ends with Veronica voting for her father and walking away in the rain, with much left unresolved.",
+            ]
+          },
+          {
+            seasonNumber: 4,
+            summary: [
+              "Veronica and Keith are working as private investigators in Neptune, a popular spring break destination. Early on, Veronica turns down Logan's marriage proposal. When a beachside motel is bombed, Congressman Daniel Maloof hires the Marses, because his brother's fiancée was among those killed. The dead motel owner's daughter, Matty Ross, starts investigating on her own, and Veronica eventually takes her under her wing. Veronica also becomes friends with nightclub owner Nicole Malloy and sometimes consults Penn Epner, an injured true-crime fan, and his club of amateur sleuths.",
+              "Their investigation points to a local ex-con, who apparently kills himself before he can be arrested, but three more bombs go off over the following days. The Marses discover that Clyde Pickett, fixer for developer Richard \"Big Dick\" Casablancas, has hired local kids, organized by Weevil, to mug spring breakers and drive away tourists so Casablancas can buy beachfront land cheaply. Veronica's ex, Leo D'Amato, now an FBI agent, comes to town to work the case, and flirting with him makes her realize how much Logan matters to her. She loses Nicole's friendship after admitting she suspected her and bugged her office, and she decides to accept Logan's proposal.",
+              "The Marses conclude that Casablancas was behind the motel bombing but a copycat set the later bombs. Two assassins kill Casablancas after Clyde tips them off. The Marses arrest Penn, who then hires them to prove his innocence. The evidence briefly points to another amateur sleuth, Don, until Matty notices it's been tampered with: Penn was the copycat all along, bombing for glory and attention. The Marses figure out where the next bomb is, and Keith defuses it with seconds to spare, but Penn gloats to Veronica as he's arrested.",
+              "Veronica and Logan marry that day. A few hours later, Veronica's car explodes and kills Logan. It was one last bomb Penn had planted earlier. A year later, with Neptune fully gentrified and spring break tourism gone, Veronica leaves town to work cases on the road.",
+            ]
           }
         ],
         minorRelationships: [
@@ -24805,6 +24845,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         id: WallaceFennel_ID,
         firstName: WallaceFennel_FirstName,
         lastName: WallaceFennel_LastName,
+        personality: "Wallace Fennel is warm, good-natured and loyal, the steady best friend who balances out Veronica's cynicism. He's easygoing and funny, and he usually goes along with her schemes without asking many questions. He'll drive the getaway car, pull school records or play a part in one of her setups simply because he trusts her. He has a strong conscience: guilt over the Chicago hit-and-run drove him home to Neptune, and he risked being shunned to tell the truth about it. He isn't perfect. He makes mistakes like cheating on an exam, but he owns them and tries to do better, even giving up basketball to focus on his studies. He's a talented, competitive athlete and a romantic at heart, which shows in how long he carries a torch for Jackie. He's also the person Veronica can be most vulnerable with. As an adult, he settles into a stable life as a teacher, coach, husband and father, and he stays Veronica's most dependable friend.",
         gender: "M",
         characterArc: [
           {
@@ -24815,7 +24856,31 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               "Wallace grumbles about the panic the E-String Strangler is causing in town. He joins Veronica and Mac when they crash Madison Sinclair's 09er birthday party, where Mac meets her biological sister. His tip about a school locker that hands out fake IDs for $250 helps Veronica catch the student who framed her. He goes with her when she tracks Duncan to the Tritons' club, and he's the one who rescues her after she's abducted and locked in her own trunk. On other cases he explains Bone Hamilton's criminal reputation, helps link Sam Bloom's son, Benjamin, to the missing Yolanda, takes Carrie Bishop's file for the Mr. Rooks case, and tracks a possible secret admirer of Meg's.",
               "As Wallace becomes a basketball star, his new popularity pulls him away from Veronica for a while, and he ditches her at lunch, though she later joins him and his new friends. He gets caught up in the mascot war with rival Pan High. When Polly, Neptune's parrot mascot, is stolen, a masked kidnapper threatens to kill her unless Wallace sits out the game. The real culprit turns out to be his own teammate, Jack, who wanted to take Wallace's starting spot and win money by betting against Neptune. Wallace also helps Veronica's investigation into Lilly's murder by delivering a bugged \"gift\" to Clarence Wiedman's assistant. His friendship with Veronica gets awkward when Keith starts dating his mother, Alicia, and Wallace refuses to accept the relationship. He still helps with the school bomb-threat case. He adds to the suspicion around classmates Ben and Norris, and he pulls Norris's file, which shows a clean record after Norris was bullied in junior high.",
             ]
-          }
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "Wallace starts the season in trouble when he and Meg fail drug tests. He and Veronica stay up all night looking into the other students who were framed, and a clean result on a second test rules out the idea that his food was spiked. He falls for Jackie Cook, a new student, almost immediately. He helps her solve a hit-and-run on her father's car and wins a kiss. Their early romance is rocky: Jackie gets jealous when he drops everything to help Veronica, and he brushes off Veronica's report that she saw Jackie with another man. Then Nathan Woods tells Wallace he's his father. Alicia says Nathan betrayed her and that Hank Fennel is Wallace's legal father, while Nathan hands Wallace years of letters he wrote him. The conflict at home grows. Wallace also turns on both Veronica and Jackie after Jackie's psychic-show stunt and refuses to take Jackie to homecoming. After the dance he leaves town with Nathan.",
+              "Wallace comes back on New Year's Eve and spends it with Veronica. She later finds out he lied about why he left Chicago: his teammate Rashard hit a homeless man and drove off, and Rashard's agent stopped Wallace from reporting it. When the victim turns out to be paralyzed, Wallace talks to a reporter. Rashard responds by blaming the hit-and-run on Wallace. With Cliff's help, Wallace turns himself in, and he and Veronica plan to confront Rashard. Rashard's uncle Monte threatens Wallace, and Rashard's fraternity brothers lock him in a closet. The scheme still works. Jackie secretly helps, a deputy takes Monte's phone, and Nathan uses it to find the missing witness who saw Rashard driving, which brings Monte's schemes down. Wallace stays friendly with Jackie but tells her he's seeing someone.",
+              "Wallace and Jackie grow closer as Jackie becomes a target at school because of her father. Wallace misses her in the dunk tank on purpose. He visits Hearst College with Veronica and gets accepted. At the Sadie Hawkins dance he kisses Jackie and she rejects him. He then breaks up with his girlfriend, Jane, because he still has feelings for Jackie, but Jackie keeps him at a distance to protect her reputation. Eventually she admits she has a crush on him and says she's been accepted to the Sorbonne, so they start a relationship despite having only a few weeks left. They spend the night of the Alterna-Prom together. When Lucky opens fire at school with blanks, Wallace is \"shot.\"",
+              "After his last exam, Jackie leaves for France, and Wallace flies to Paris to find her. Veronica learns that Jackie never got into the Sorbonne and has moved back to Brooklyn, and she arranges for Jackie to meet Wallace during his layover at JFK. There Jackie tells him the truth: she has a two-year-old son, whom she left with her mother when she came to Neptune to reconnect with her father, and she has gone back to New York to raise him and work as a waitress.",
+            ]
+          },
+          {
+            seasonNumber: 3,
+            summary: [
+              "Wallace starts at Hearst rooming with Stosh \"Piz\" Piznarski. When everything Piz owns is stolen, Wallace brings Veronica in to help, and the three of them quickly become part of the same circle with Mac and Parker. In a sociology study modeled on the Stanford prison experiment, Wallace is a guard and Logan is a prisoner. The guards use sleep deprivation and verbal abuse, then let the prisoners \"escape\" and set the clocks back 18 minutes so the prisoners think the experiment has already ended, which wins the study for the guards. Wallace also helps Veronica with the campus rape investigation. He's the one who notices that Pi Sigma held a party on the night of every attack, and he helps her work out that the Roman numerals in the Easter egg are a date.",
+              "Wallace struggles academically. He's failing mechanical engineering, the subject he wanted to major in, so he pays a \"tutor\" for a study guide and then for the answers, and he gets caught cheating on the exam. Rather than drop the class, he quits basketball to focus on studying for it. He's among the friends Veronica recruits to watch the Pi Sig party. When a drink there tests positive for GHB, he and Logan rush to the apartment of the girl whose name is on the cup, but it turns out to be the wrong girl.",
+              "Wallace keeps an eye on the people around Veronica. He tells her he saw Logan having lunch with Parker, and at Parker's party he tells her Piz really does have a crush on her. Keith catches him and Piz in a bar with the high-quality fake IDs Veronica made for them, then sends them back with obviously fake ones to test his deputies. Wallace also goes with Veronica to talk to an engineering professor who vouches for Weevil in the fake-ID case, and the group helps him with his final class project.",
+              "In the final stretch, Wallace realizes someone has been following him: a recruiter for the Castle, a secret society. When Veronica catches him using the contact method she's been watching, he wants out, but he agrees to stay in to help her investigate. He notices that the equipment used to film his initiation looks like what was used to film Veronica and Piz. In the next stage, he's stripped to his underwear, fitted with a shock collar and asked personal questions, and he gets shocked for another recruit's lie. When the members find Veronica's spy pen in his clothes, they throw him out, but by then he has identified another recruit, which leads Veronica to the Kane mansion.",
+            ]
+          },
+          // {
+          //   seasonNumber: 4,
+          //   summary: [
+
+          //   ]
+          // }
         ],
         minorRelationships: [
           // Family
@@ -24857,7 +24922,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               name: "Shae " + WallaceFennel_LastName,
               type: "Romantic",
               romantic: "Wife/Husband",
-              gender: "F"
+              gender: "F",
             },
             {
               name: "Jane Kuhne",
@@ -24908,14 +24973,17 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
           }
         ],
         actor: "Percy Daggs III",
+        firstAndLast: true,
         imageUrl: toImage("https://assets.mycast.io/characters/wallace-fennel-7194028-normal.jpg", "Character image"),
         posterUrl: toImage("https://static.tvmaze.com/uploads/images/medium_portrait/3/9303.jpg", "Poster image"),
         promo: true,
+        episodeCount: 69
       },
       {
         id: DuncanKane_ID,
         firstName: Duncan_Name,
         lastName: Kane_Name,
+        personality: "Duncan Kane is the gentle, privileged \"golden boy\" of Neptune High, kind and well-mannered with a real sense of honor. Under the polished surface he's emotionally fragile and withdrawn. He's weighed down by depression, epilepsy and the pressure of his demanding parents, especially his father, Jake. His biggest flaw is that he avoids anything painful. Instead of telling Veronica why he broke up with her, he simply cut her off. When visions of Lilly unsettle him, he goes back on his medication rather than facing them. He can be passive and hard to read, yet he's also capable of sudden bursts of anger and impulsive, dramatic decisions, like kidnapping his daughter and fleeing the country. His love for the people closest to him runs deep. He never really gets over Veronica, he's devoted to protecting baby Lilly, and he eventually arranges Aaron Echolls's death to avenge his sister. In the end he's a sympathetic but somewhat tragic figure, a boy with good intentions who keeps choosing escape over confrontation.",
         gender: "M",
         characterArc: [
           {
@@ -24928,6 +24996,14 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               "At Logan's poker game, Weevil's $5,000 in winnings disappears, and Weevil takes Duncan's laptop as collateral. Duncan tells Veronica the computer holds private details about their relationship, and he accuses Logan of the theft. At a second game, Veronica reveals that Duncan only faked being drunk to win the money, and that the real thief was Sean. When a classmate blames the secret Triton society for framing Veronica, she tracks Duncan to a club. He passes along a \"Great Triton\" demand that turns out to be a karaoke prank. Through a hidden bug, Veronica also hears Duncan admit that he has no memory of the days before Lilly's death. She steals his medical records and learns he takes medication for a form of epilepsy that can cause violent seizures and blackouts. The records also show that Abel Koontz saw the same doctor as the Kanes. Duncan still helps her with other cases, including finding the student who actually slept with Mr. Rooks.",
               "Duncan organizes the school's 1980s dance and turns out to be Meg's secret admirer. Veronica figures this out but quietly steps aside so he can approach Meg. Meanwhile, the case against him grows. Logan says Duncan once nearly killed Jake during a seizure, and Keith recalls the Kanes washing Duncan's soccer uniform right after the murder. When Duncan realizes Veronica suspects him of killing Lilly, he explodes with anger and walks out. Soon afterwards he withdraws $10,000 and vanishes. The Kanes offer a $50,000 reward for information. Clues show he bought a cheap car, which turns up abandoned in Tijuana, and he may be using an Argentinian alias, Roberto Nalbandian.",
               "Keith finds a bearded Duncan in Havana. Duncan insists he didn't kill Lilly, and Keith brings him home. A classmate tells Veronica she saw the two of them having sex at Shelly Pomroy's party. Duncan denies raping her. He says he comforted her while she was drugged and that what happened was consensual, but that he was ashamed because he believed they were half-siblings. At Logan's party, he storms out and smashes his own car, and Meg accuses him of still loving Veronica. Logan later admits he gave Duncan the drugged drink that night to help him loosen up. After a newspaper article claims Koontz is innocent, Duncan demands the truth from his parents. They tell him they once came home to find him covered in blood and holding Lilly's body. Then he catches Veronica searching Lilly's room, and together they find videotapes of Lilly's affair with Aaron Echolls. Veronica concludes that Aaron killed Lilly and that Duncan only found her afterwards, which is why his parents wrongly believed he did it. Before she leaves with the tapes, she tells him they aren't related after all.",
+            ]
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "Duncan begins the season with Veronica, the two of them shaken by the bus crash that left Meg in a coma. Veronica blames herself for Meg being on the bus, and she and Duncan fight but quickly make up. He clashes with Logan, who later moves into his hotel suite, though the two eventually patch things up. When Veronica brings up Meg, it keeps causing tension between them. After Meg's sister Lizzie asks him to clean private files off Meg's laptop, Veronica has Mac copy everything for him. In those files Duncan finds emails showing Meg had reported an abused child. He and Veronica break into the Manning house using a hidden key Meg had told him about, find evidence that leads to Grace locked in a hidden room, and get arrested by Lamb, who lets them go once he sees what the Mannings were doing. During the break-in, Duncan quietly pockets a letter from Meg.",
+              "Dreams about Meg haunt Duncan, and he eventually reads the letter, which tells him Meg is pregnant with his child. He keeps it from Veronica until she finds out on her own. He also turns down Kendall's repeated attempts to seduce him. Veronica learns he never told his parents they were dating when Celeste overhears her insulting her. Once Meg wakes up, Veronica sneaks Duncan into the hospital. Meg tells them her parents plan to give the baby to a religious adoption agency and use Duncan's medical history to shut him out, and that she's afraid the child will be abused. Meg dies, but the baby survives.",
+              "Duncan and Veronica then stage a public breakup, helped along by Kendall appearing to come out of his shower. Duncan kidnaps his daughter, Faith, and the authorities chase false leads: a boat he bought, a traced phone call, and sightings of Celeste's assistant Astrid, who looks like Veronica. In reality, Duncan is hiding in Neptune. Lamb unknowingly smuggles him into Mexico in his own trunk, where Vinnie Van Lowe and Astrid meet him with the baby, whom he renames Lilly after his sister. Keith works out Veronica's role but covers for her when the FBI searches their apartment. In the end, after Aaron Echolls is acquitted of Lilly's murder, Clarence Wiedman shoots Aaron dead. Duncan arranged the killing, and he's revealed to be living in Australia with his daughter.",
             ]
           }
         ],
@@ -24983,6 +25059,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         firstName: Logan_Name,
         lastName: Echolls_Name,
         gender: "M",
+        personality: "Logan Echolls is volatile, sharp-tongued and self-destructive, a rich kid whose cocky \"bad boy\" act hides deep pain. He grew up with an abusive father, lost his mother to suicide and his girlfriend Lilly to murder, and he copes with sarcasm, drinking, recklessness and lashing out, which is why Veronica once called him Neptune's \"obligatory psychotic jackass.\" He can be cruel and impulsive. He turned the school against Veronica, ran a homeless fight ring and was quick to use his fists. Underneath, though, he's intensely loyal and passionate, and he loves with everything he has. Once he lets someone in, especially Veronica, he'll protect them at any cost, repeatedly risking himself to save her life. His biggest struggles are jealousy, his temper and his tendency to sabotage his own happiness. Over time he grows into a more mature, steady man who finally matches his devotion with self-control. His relationship with Veronica is the \"epic\" love story of his life, and it makes his death on their wedding day especially tragic.",
         status: "Deceased",
         causeOfDeath: "Explosion",
         dateOfDeath: "2019",
@@ -24998,15 +25075,33 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               "When Veronica learns that Logan had GHB at Shelly Pomroy's party, the night she was raped, she avoids him. He comes to apologize, and she tells him what happened. He denies being the rapist, and she says she'll punish whoever did it, even if it's him. Later she apologizes and tells him about Duncan. The two of them walk into a surprise party Aaron has thrown for Logan's birthday, though Aaron hadn't even known the date, and now the whole school knows they're dating. Logan defends Veronica in front of everyone, and Duncan walks out. Logan then admits he was the one who slipped Duncan the drugged drink that night, hoping to help him relax. Veronica also finds a hidden camera setup in his room and leaves without him.",
               "Cassidy \"Beaver\" Casablancas reveals that Logan left a surfing trip in Mexico to see Lilly the weekend she died, and a shot glass he bought her there is in the police evidence. Veronica's suspicion leads to Logan's arrest. Once he's released, he furiously breaks up with her. He explains that he knew the relationship with Lilly was over, so he left her a farewell letter in her car along with the shot glass. That story sends Veronica to search Lilly's room, where she finds tapes proving that Aaron was Lilly's lover and her killer. Meanwhile, a drunk Logan stands on a bridge railing as Weevil and the PCH bikers close in on him.",
             ]
-          }
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "Logan's season starts with a flashback to the night after season one ended. He shows up at Veronica's door, beaten by the PCH bikers, and tells her he woke up holding a knife next to a stabbed gang member, Felix Toombs. Veronica believes he didn't do it. He's arrested and soon released, and the two of them date over the summer, even though the bikers shoot out the windows of his car. Veronica eventually ends it, and when Logan gets angry, Keith throws him out. In the present, Logan is secretly sleeping with Kendall Casablancas, his friends Dick and Beaver's stepmother. Beaver finds photos that expose the affair, which leads to a confrontation with Dick. Logan also clashes with Duncan and flirts with Jackie at homecoming.",
+              "Logan is re-arrested for Felix's murder and briefly shares a cell with his father, Aaron, who is awaiting trial for killing Lilly. He makes bail, which angers Weevil's gang, and comes home to find the Echolls house on fire. Buying Weevil's grandmother's house and evicting her makes the feud even worse. He moves into Duncan's suite and asks Veronica to look into Dr. Griffith, the man claiming to have seen the murder. Logan insists Griffith isn't the man he saw on the bridge that night. He saves Veronica at gunpoint when a man attacks her in the Fitzpatricks' bar. Masked bikers torture him with Russian roulette, but he convinces them he doesn't remember the murder. After he and his friends tape Weevil to the school flagpole, Weevil admits he no longer thinks Logan killed Felix, and the two agree to keep pretending to be enemies. Logan also ends things with Kendall after she presses him for money. He buys the stolen Lilly–Aaron sex tapes and erases them in tears so the footage can't get out.",
+              "At the winter carnival, Logan falls for Hannah and then discovers she's Dr. Griffith's daughter. Their relationship grows as Logan shows her proof of her father's cocaine habit and his ties to the Fitzpatricks. Griffith eventually offers to drop his testimony if Logan breaks up with Hannah. Logan takes the deal, and afterward he tells Veronica he thinks he's done something horrible. He dumps Hannah, later admits he first asked her out to pressure her father, and they make up, but Griffith sends her to boarding school in Vermont. Logan helps Veronica find the real witness to Felix's murder, a seafood truck driver. Without knowing it, he also triggers the stadium demolition that kills Thumper, who has been cuffed inside.",
+              "In the final stretch, Logan tearfully tells Veronica he loves her at the Alterna-Prom. When she leaves before they can kiss, he spends the night with Kendall, and Veronica walks in on them the next morning. He gives Veronica a crucial lead connecting the janitor Lucky's Little League team to the bus crash, and he testifies powerfully against Aaron, who is still acquitted. In the finale, Logan reads the warning text Veronica forwarded him and races to the hotel roof. He helps her get Beaver's gun away and talks her out of shooting him, and Beaver jumps to his death. Afterward Logan and Veronica get back together.",
+            ]
+          },
+          {
+            seasonNumber: 3,
+            summary: [
+              "Logan starts the season at Hearst, still dating Veronica and still protective of the people around him. He tases a guy who beat up Dick and comforts Dick when he breaks down over Beaver's suicide. He's a prisoner in a sociology study modeled on the Stanford prison experiment, where the guards trick the prisoners into thinking they've escaped. Afterward he pays off a bet by streaking through class. His relationship with Veronica is up and down. They fight when she tracks his phone and finds him gambling, then make up. While Veronica helps him check his accountant's work, she finds his family has been sending money every month to a supposed half-brother, Charlie Stone. Logan bonds with \"Charlie\" over surfing and punches him when he turns out to be a reporter writing a story about him.",
+              "Tension grows during the campus rape investigation. When Mercer is arrested, Logan insists he's innocent because the two of them were together that night, but he won't say what they were doing. He begs Veronica to drop the rapist case, and when she won't, he hires a bodyguard for her. That leads to a fight, and then to their first \"I love you.\" Soon after, he abruptly breaks up with her. During the hunt at the Pi Sig party, he and Wallace rush to the wrong girl's apartment. Once Mercer and Moe are arrested, Logan deliberately gets himself arrested so he'll be locked in the same cell with them. Veronica takes him back, but Madison later reveals that she and Logan slept together during their breakup. Veronica tells him she'll never forgive him, and the relationship ends.",
+              "Logan falls apart for a while: he skips class and leaves his hotel room a mess. Dick sets him up on a double date that leaves him babysitting an eleven-year-old, Heather, and the two become real friends. She even calls in a radio request dedicating a song to Veronica on his behalf. Logan and Veronica manage to be civil again, and he visits her when she's in jail. On Valentine's Day he joins Mac, Bronson and Parker for a scavenger hunt and connects with Parker, and the two start dating. He throws her a romantic birthday party, where he walks in on Veronica and Piz kissing in the elevator. He gets Mac's help on a business school report, which falls flat with the professor. He meets Parker's uptight parents, and the summer surfing trip he planned with Dick falls through when Dick's father objects.",
+              "At the end of the season, Dick shows Logan a sex tape of Veronica and Piz. Logan wrongly assumes Piz made it and beats him up, then reluctantly brings Veronica a copy. Parker realizes the attack shows he's still in love with Veronica and tearfully breaks up with him. Veronica yells at him for hurting Piz and cuts him out of her life, and she refuses his apology. Moments later Gorya Sorokin brags to Veronica about the secret society videotaping her, and Logan attacks him, ignoring her warning that Gorya is dangerous to cross.",
+            ]
+          },
+          // {
+          //   seasonNumber: 4,
+          //   summary: [
+          //     "Logan is Veronica's longtime boyfriend, and early in the season she turns down his marriage proposal. After Leo D'Amato comes to town and flirts with her, Veronica realizes how much Logan means to her, and she decides to accept his proposal. They get married on the day Penn is arrested. A few hours later, Veronica's car explodes and kills Logan. It was one last bomb that Penn had planted earlier."
+          //   ]
+          // }
         ],
         minorRelationships: [
-          {
-            name: "Hannah Griffith",
-            type: "Romantic",
-            romantic: "Ex-Boyfriend/Ex-Girlfriend",
-            gender: "F"
-          },
           {
             name: "Madison " + Sinclair_Name,
             type: "Romantic",
@@ -25060,6 +25155,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         firstName: Eli_Name,
         lastName: EliNavarro_LastName,
         gender: "M",
+        personality: "Eli \"Weevil\" Navarro is tough, street-smart and fiercely protective, the leader of the PCH biker gang who carries himself with intimidating swagger. He can be dangerous and willing to break the law. He deals in revenge and threats, and when he feels betrayed he takes justice into his own hands, as when he engineered Thumper's death to avenge Felix. Underneath, he has a strong code of loyalty and honor. He's devoted to his grandmother and his family, deeply loyal to his friends, and genuinely heartbroken over losing Lilly, whom he secretly loved. His relationship with Veronica moves between wary respect, friendship and mutual favors. He's one of her most useful allies, though he often resents being treated as a suspect. He's also smarter and more capable than people give him credit for, as his detective work and his efforts to go straight at Hearst show. All the same, his past and his temper keep pulling him back toward trouble.",
         nickname: ["Weevil"],
         goesByNickname: true,
         characterArc: [
@@ -25072,6 +25168,23 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               "Weevil wins $5,000 from Logan in an all-in hand, but the cash disappears from Logan's money box. Furious, he demands $1,000 from each of the other players and takes Duncan's laptop as collateral, and he won't give it back when Veronica asks. He suggests Logan may have hidden the money himself, and Sean tries to pin the theft on Weevil. At a second game, Veronica shows that Sean stole the cash by hiding it in his beer bottles, and Weevil leads Sean away, presumably to punish him. Later Weevil brings Veronica and Logan a freshman whose bridge footage caught a body falling at 4:37 PM, the likely moment of Lynn Echolls's jump.",
               "While Veronica tutors him in math, Weevil tells her the rumor that Duncan ran off because she accused him of killing Lilly. Soon afterwards he's caught breaking into the Kane house and found in Lilly's bedroom. He says he went to take back a ring he'd given her, and Veronica strikes a deal with Celeste that gets the charges dropped. Leo then tells Veronica that Weevil had actually been stalking Lilly, and Keith confirms he knew, but an airtight alibi ruled Weevil out. Pressed by Veronica, Weevil admits he was really after Lilly's \"secret message pen.\" He hands it over, but it's empty, and he avoids saying whether there was a message in it when he found it.",
               "Weevil tells Veronica that Duncan bought a cheap car just before he disappeared. He also lends her his gang to tape Tad to the school flagpole so she can confront him about the drugging at Shelly Pomroy's party.",
+            ]
+          },
+          {
+            seasonNumber: 2,
+            summary: [ 
+              "Weevil's season starts with the fallout from season one. After Logan kicked him in the face, Weevil's gang beat Logan, and Logan woke up next to Felix Toombs, a gang member who had been stabbed. Over the summer the PCH bikers keep after Logan, at one point shooting out his car windows. During the field trip, Weevil argues with Veronica about the stabbing at a rest stop. When the bus leaves without her, he gives her a ride on his motorcycle, and that's how they both find out the bus has gone off a cliff. Veronica later ties Weevil to Curly Moran's death through an earring left at the scene. He admits that an anonymous caller told him Curly caused the crash, and the call turns out to have come from a party at the Echolls house.",
+              "Tensions with Logan get worse after Logan makes bail and buys Weevil's grandmother's house and evicts her. Weevil starts to suspect that some of his own gang are going behind his back, especially after a biker admits he lied about seeing Logan stab Felix. After a public feud with Logan, which ends with Weevil duct-taped to the school flagpole, he privately admits he no longer believes Logan is the killer. The two agree to stay enemies in public while they quietly work together. Molly Fitzpatrick tells Weevil she was dating Felix, and with Veronica's help, Weevil and Logan get footage of Liam Fitzpatrick passing drugs to Thumper in the church confessional. When Weevil confronts Thumper, he learns the whole gang now works for the Fitzpatricks. They mutiny, beat Weevil and push him out, and Thumper threatens to release a video of Weevil attacking Curly Moran.",
+              "Weevil fights back. He steals the winter carnival cash box, keeps $3,000 and plants the rest in Thumper's locker to frame him. Veronica figures it out. Determined to prove Thumper killed Felix, Weevil bugs a toy truck he gives Molly, which records Liam's furious reaction when she brings up Felix's death. When Sheriff Lamb dismisses the recording, Weevil goes ahead with his own plan and ignores Veronica's pleas to wait. He knocks Thumper out and steals his drug money, which leads the Fitzpatricks to believe Thumper cheated them. They cuff Thumper inside the condemned stadium, where he is implied to die in the demolition. Afterward Weevil goes to confession.",
+              "Veronica briefly suspects Weevil of the bus bombing after finding The Anarchist's Cookbook from his locker. Later he uses the list of numbers from Thumper's locker, which turns out to be the Fitzpatricks' wealthy clients, to stop them from torturing a former PCHer, but he refuses to lead the gang again. With Veronica too busy to help, Mac tutors him through his finals, and he passes. Two children who saw him attack Thumper identify him, though, and Sheriff Lamb arrests him for Thumper's murder at graduation, just before he can get his diploma.",
+            ]
+          },
+          {
+            seasonNumber: 3,
+            summary: [
+              "Weevil's season starts with a setback. He gets a job as Keith's assistant, but when he hits a suspect, Keith loses the client and feels he has to fire him. Veronica breaks the news to Weevil and then gets him work fixing Dean O'Dell's car. Their friendship takes another hit when she uses him as a case study in her criminology class. The class enjoys it, and afterward she tells him she's dating Logan, which he takes badly. When masked men rob Mercer's party, Veronica accuses Weevil and Sheriff Lamb arrests him. She then visits him in jail and follows up on a pizza that was delivered to his house, which leads her to the real robber, a volunteer police officer, and clears Weevil.",
+              "Working around campus, Weevil keeps turning up with useful information. He invites Keith to look around the dean's office after O'Dell's death, and Keith finds an unopened 40-year-old bottle of scotch there that makes him suspect murder. Weevil tells Veronica the dean's office was egged on the same night as the Hearst Lampoon offices, and she passes that on to Keith. When Veronica looks into Coach Barry's death, Weevil sets up a meeting with the PCHers, whose new leader says they wouldn't kill anyone over a car as bad as the coach's.",
+              "Weevil's luck turns again near the end of the year. He gets hurt but can't get proper benefits, and then several students name him as the person who gave them fake debit cards, and he's jailed. He believes he was targeted because Veronica made him the subject of her class presentation. He makes bail, but the evidence keeps piling up: a student ID printing machine turns up in the locker next to his, and his fingerprints are all over the evidence. Veronica helps him retrace his steps and works out that her classmate Jenny and Jenny's friends made the fake IDs and framed him. When Veronica sends him to find the group's hidden third ID machine, he finds it but tells her he didn't, and keeps it for himself.",
             ]
           }
         ],
@@ -25103,8 +25216,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
           {
             name: "Jade " + EliNavarro_LastName,
             type: "Romantic",
-            romantic: "Wife/Husband",
-            family: "Spouse",
+            romantic: "Ex-Wife/Ex-Husband",
             gender: "F",
           },
           {
@@ -25145,7 +25257,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         ],
         actor: "Francis Capra",
         imageUrl: toImage("https://i.pinimg.com/474x/16/ec/86/16ec86f96fd9daeb17cdef404835188f.jpg", "Character image"),
-        posterUrl:  toImage("https://a1cf74336522e87f135f-2f21ace9a6cf0052456644b80fa06d4f.ssl.cf2.rackcdn.com/images/characters/large/800/Eli-Navarro.veronica-mars .webp", "Poster image"),
+        posterUrl:  toImage("https://i.redd.it/cdsz26b7grxg1.jpeg", "Poster image"),
         promo: true,
       },
       {
@@ -25153,6 +25265,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         firstName: Keith_Name,
         lastName: Mars_Name,
         gender: "M",
+        personality: "Keith Mars is warm, witty and deeply principled, a devoted single father whose love for Veronica is the center of his life. A former sheriff who lost his job for daring to accuse the powerful Kane family, he's a sharp, patient investigator with strong integrity, and he refuses to take the easy or corrupt route even when it costs him. His humor is dry and playful, and he has an easy charm. He can also be stern and protective, often worrying about the danger Veronica keeps putting herself in and clashing with her when she goes behind his back. He's human and imperfect: he gets romantically tangled up with the wrong people, and his anger occasionally gets the better of him. When it truly counts, though, he always puts Veronica first, even risking his career and reputation to protect her. He's her moral anchor and safe harbor, and his father-daughter bond with her is the most stable, loving relationship in the series.",
         characterArc: [
           {
             seasonNumber: 1,
@@ -25163,6 +25276,30 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               "Lynn Echolls hires Keith to find out who is threatening her husband, Aaron. Keith traces the threats to an affair Aaron had at a Halloween party, then to a fired caterer's assistant. At Aaron's Christmas party he tackles the woman just after she stabs Aaron. Lamb and the mayor bring him back to the sheriff's department to catch the E-String Strangler, a killer from one of his old cases, and he loves being back. He clashes with Lamb, and with Deputy Leo he eventually catches the real killer: the guitar-shop clerk who had mocked them. He finds rap mogul Bone Hamilton's missing daughter, Yolanda, and exposes her brother's staged kidnapping; Yolanda had simply run off to marry the son of Bone's rival. While working an insurance fraud case, he spots men tailing him and works out that Veronica's client \"Katerina\" is a criminal's wife hunting a witness under protection. He stops Veronica in time and helps arrest the couple.",
               "Keith and Veronica learn they have reached about the same point in the Lilly investigation. Keith thinks Jake called security chief Clarence Wiedman after finding Lilly's body. He also shares a key memory: during his first interview with the Kanes, they were doing laundry themselves despite having two full-time housekeepers, and Duncan's soccer uniform was in the dryer. He begins dating Alicia, which strains things between Veronica and Wallace. When Duncan vanishes, Keith goes after the $50,000 reward and tracks him to Havana. He brings Duncan home and threatens Wiedman. He also argues with Alicia after Wiedman tells her that Wallace bugged his office. In Las Vegas he finds Cheyenne, the sex worker who was with Koontz when Lilly was killed. When he gets home, Lianne is back.",
               "Keith breaks up with Alicia to give his marriage another chance. He sues the Kanes for the reward, and they agree to pay on condition that Veronica give up any claim to their estate. Once she signs, he shows her the DNA test proving he is her father. When Aaron Echolls locks Veronica in a refrigerator and sets it on fire, Keith pulls her out and is badly burned. He wakes up in the hospital to find Alicia beside him.",
+            ]
+          },
+          {
+            seasonNumber: 2,
+            summary: [
+              "Over the season, Keith goes from a local celebrity with a book about the Lilly Kane case to Veronica's closest partner in solving the bus crash. Woody Goodman encourages him to run for sheriff, and he decides to after watching Lamb refuse to reopen Ed Doyle's case. On a trip to Chicago with Alicia, a police officer named Nathan Woods starts harassing her. Keith steps in and digs into Alicia's past, and Nathan turns out to be Wallace's father. Keith's lead in the race slips after Lamb uses the Doyle DUI against him in a debate. When Veronica plays him the voicemail with the sound of the bus exploding, he refuses to use it for his campaign and hands it to Lamb instead. He loses the election 51% to 49%.",
+              "After the loss, Keith is angry that Veronica has been keeping things from him, and she tells him about Curly Moran and her bus crash suspicions. He warns Aaron Echolls to stay away from her, then breaks into the warehouse where the wreckage is stored and finds a dead rat taped under the bus. Later, by stealing the interrogation tapes, he works out that the rat's smell is what drove the 09ers off the bus. He also learns Woody had told Gia not to take the bus before Dick ever hired the limo. Along the way he handles smaller cases. He shows that someone inside the Oliveres family left one of the reminders of Marcos, and he advises them to settle. He traces the stolen Lilly Kane sex tapes to Logan, who bought them to destroy them, and to Leo, who sold them and then resigns. He also uncovers a scheme in which students paid for anxiety diagnoses to get better grades.",
+              "When Lamb names Terrence Cook as the bus crash suspect, Keith takes Terrence's case despite his gambling and game-fixing past. Casino security footage proves Terrence's innocence, and a mechanic's testimony suggests the explosives found in his garage were planted. Lamb brushes all of it aside, and the case stalls when Ms. Dumas's father shoots Terrence. Meanwhile Keith keeps finding things that don't add up about Woody: secret footage from Woody's house, an unconscious woman in his hotel room, and a frame-up that Keith fights by publicly opposing Woody's incorporation plan, which then fails. He also looks into Kendall, who stands to collect insurance if Dick and Beaver both die, and he escapes a fight with Liam Fitzpatrick carrying her hard drive.",
+              "In the final stretch, Keith hacks Woody's email, finds proof that Woody is a molester and confronts him. At Aaron Echolls's trial, he damages his own credibility by grabbing the defense attorney. Lamb waves off the theory that Woody caused the crash, and Woody leaves town. Keith teams up with Vinnie to collect the reward Meg's father has offered and tracks Woody down. Woody denies causing the bus crash. Beaver later claims Keith was on the plane he blew up, but Keith was never aboard. The season ends with Keith missing the New York trip with Veronica because Kendall offers him a business deal.",
+            ]
+          },
+          {
+            seasonNumber: 3,
+            summary: [
+              "Keith's season opens with a case that goes badly wrong. While bringing in the bail jumper Cormac Fitzpatrick, he ends up at Kendall Casablancas's hideout and finds out that she and Cormac are lovers. Cormac kills Kendall and leaves Keith for dead in the desert. Keith escapes on foot, and when Cormac follows him, Cormac steps into a bear trap and his brother Liam shoots him. Back home, Keith breaks down in front of Veronica and admits he made a mistake. He explains that Kendall had given him a valuable painting hidden in a case that was supposed to hold money, and that Liam killed Cormac out of anger when it turned out there was no cash. At Veronica's urging he hires Weevil as his assistant. Weevil proves surprisingly good at the work, but Keith has to fire him after he hits a suspect.",
+              "Keith's personal life gets messier. An old acquaintance, Harmony Chase, hires him to check whether her husband is cheating. He tells her the husband was faithful, even though he caught him kissing another woman, and the two of them start flirting. At first Keith turns down her offer to sleep together, but after a car accident leaves him shaken he goes back to her. The affair puts him at odds with Veronica, who attacks his character over it. Vinnie Van Lowe also gets hold of photos of them and blackmails Keith for $4,000. Keith eventually ends things with Harmony. Meanwhile, Dean O'Dell and his wife Mindy hire him to find her ex-husband so he can donate bone marrow to their dying son. When the ex-husband vanishes, Keith comes under suspicion and learns O'Dell lied about where the family went. Keith also helps Veronica find a missing trustee, Selma Rose, whose husband had been blackmailing her over an affair.",
+              "Dean O'Dell then hires Keith to follow Mindy, and Keith reports that she's having an affair with Professor Hank Landry. That same night Keith arrests Mercer and Moe for the campus rapes, and the next morning the dean is found shot dead. Mindy hires Keith to look into the death, and an unopened bottle of expensive scotch convinces him it wasn't suicide. Suspicion moves between Mindy and Landry as Keith uncovers that Mindy was at the scene that night and that the dean had planned to send their son to a disciplinary school. Keith also looks into Coach Barry's death and finds that the coach had a terminal illness and that his wife had recently taken out a large insurance policy on him. When Sheriff Lamb dies after being beaten, Keith becomes acting sheriff. He arrests Landry, who is released when his alibi holds up, and then finds him on Mindy's boat in Mexico. Mindy has gone overboard, and Landry is tried for manslaughter. After Veronica proves Tim Foyle was the dean's killer, she and Keith celebrate over dinner.",
+              "As sheriff, Keith reconnects with Leo D'Amato and brings him back as a deputy. He deals with a wave of robberies tied to the Fitzpatricks, and some people grow unhappy with how he's handling them. Vinnie unexpectedly runs against him in the special election and attacks him in campaign ads. Then the Kane mansion is broken into. Keith spots Veronica on a neighbor's surveillance camera and is sure she did it. When Jake Kane and a prosecutor plan to charge her, Keith wipes the surveillance DVD with a magnet to protect her. The newspaper reports that he's been charged with evidence tampering, which likely costs him the election, and the season ends with Veronica voting for him anyway.",
+            ]
+          },
+          {
+            seasonNumber: 4,
+            summary: [
+              "Keith works as a private investigator with Veronica in Neptune. When the beachside motel is bombed, Congressman Daniel Maloof hires the two of them to investigate. Their work first points to a local ex-con, who apparently kills himself before he can be arrested. They then uncover a scheme by Richard Casablancas's fixer, Clyde Pickett, to drive away tourists with muggings carried out by local kids that Weevil organized. Eventually they conclude that Casablancas was responsible for the motel bombing but that a copycat set the later bombs. They arrest Penn Epner, who then hires them to prove his innocence. When the evidence turns out to have been tampered with, they realize Penn was the copycat all along. The Marses work out where the next bomb is, and Keith defuses it with only seconds to spare."
             ]
           }
         ],
@@ -25214,8 +25351,22 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
           }
         ],
         actor: "Enrico Colantoni",
-        imageUrl: toImage("https://static.wikia.nocookie.net/veronica-mars/images/4/47/ReKeith.png/revision/latest/smart/width/250/height/250?cb=20140420054713", "Character image"),
-        posterUrl:  toImage("https://media1.popsugar-assets.com/files/thumbor/-Bwnl2wttjvUVNF364RlE6p2lQI=/fit-in/792x1151/filters:format_auto():upscale()/2014/03/06/907/n/1922283/15c8518efbe5c1bf_veronica-mars -photoshoots-veronica-mars -9575201-950-1381.jpg", "Poster image"),
+        imageUrl: {
+          src: "https://static.wikia.nocookie.net/veronicamars/images/4/47/ReKeith.png/revision/latest?cb=20140420054713", 
+          alt: "Character image",
+          pageId: [
+            VeronicaMarsS1_ID,
+            KeithMars_ID,
+          ]
+        },
+        posterUrl:  {
+          src: "https://media1.popsugar-assets.com/files/thumbor/-Bwnl2wttjvUVNF364RlE6p2lQI=/fit-in/792x1151/filters:format_auto():upscale()/2014/03/06/907/n/1922283/15c8518efbe5c1bf_veronica-mars-photoshoots-veronica-mars-9575201-950-1381.jpg",
+          alt:  "Poster image",
+          pageId: [
+            VeronicaMarsS2_ID,
+            KeithMars_ID
+          ]
+        },
         promo: true,
         firstAndLast: true,
       },
@@ -25436,6 +25587,35 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
     ],
     recurring: [
       {
+        id: LillyKane_ID,
+        firstName: Lilly_Name,
+        lastName: Kane_Name,
+        status: "Deceased",
+        causeOfDeath: "Blow to the head",
+        gender: "F",
+        dateOfDeath: "2003",
+        residence: [
+          {
+            place: "Neptune, California",
+            wasBornHere: true,
+            hasEnded: true,
+            ended: "2003",
+          }
+        ],
+        birthday: "1987",
+        education: [
+          {
+            place: "Neptune High",
+            started: "2001",
+            hasEnded: true,
+            ended: "2003"
+          },
+        ],
+        firstEpisode: pilotLabel,
+        lastEpisode: vmS2Ep22_Title,
+        actor: "Amanda Seyfried",
+      },
+      {
         id: generateId(Kendall_Name + " " + Casablancas_Name),
         firstName: Kendall_Name,
         lastName: Casablancas_Name,
@@ -25637,7 +25817,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
       },
      {
         id: generateId("Tom Griffith"),
-        firstName: "Tom",
+        firstName: Tom_Name,
         lastName: "Griffith"
       },
       {
@@ -25685,6 +25865,98 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
         firstName: "Marcia",
         lastName: "Langdon"
       },
+      {
+        id: LianneReynolds_ID,
+        firstName: "Lianne",
+        lastName: "Reynolds",
+        gender: "F", 
+        minorRelationships: [
+          // Family
+             {
+               name: "Tanner " + Scott_Name,
+               type: "Romantic",
+               romantic: "Wife/Husband",
+               gender: "M",
+               family: "Spouse",
+             },
+             {
+               name: "Hunter " + Scott_Name,
+               type: "Family",
+               typeOfFamily: "Biological",
+               gender: "M",
+               family: "Parent/Child",
+               older: false,
+             },
+             {
+               name: "Aurora " + Scott_Name,
+               type: "Family",
+               typeOfFamily: "Step",
+               gender: "F",
+               family: "Parent/Child",
+               older: false,
+             },
+             {
+               name: "Madiline Reynolds",
+               type: "Family",
+               typeOfFamily: "Biological",
+               gender: "F",
+               family: "Parent/Child",
+               older: true,
+             },
+            
+          // Friends
+            {
+              name: "Mary Mooney",
+              type: "Friendship",
+              kindOfFriendship: "Normal",            
+            },
+        ],
+        education: [
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "Mid 70s",
+            ended: "Late 70s"
+          }
+        ]
+      },
+      {
+        id: HannahGriffith_ID,
+        firstName: Hannah_Name,
+        lastName: HannahGriffith_LastName,
+        gender: "F",
+        birthday: "1990",
+        minorRelationships: [
+          {
+            name: Tom_Name + " " + HannahGriffith_LastName,
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            older: true,
+            gender: "M",
+          },
+          {
+            name: "Stefanie Denenberg",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            older: true,
+            gender: "F",
+          },
+        ],
+        education: [
+          {
+            place: "Neptune High",
+            hasEnded: true,
+            started: "Approx. 2005",
+            ended: "Approx. 2011"
+          },
+        ],
+        firstEpisode: vmS2Ep13_Title,
+        lastEpisode: vmS2Ep16_Title,
+        actor: "Jesse Schram",
+      },
+      
     ],
     relationships: [
       // Veronica 
@@ -25693,6 +25965,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
            {
              id: generateId("Veronica and Keith"),
              type: "Family",
+             typeOfFamily: "Biological",
              family: "Parent/Child",
              imgUrl: {
               src: "https://static.wikia.nocookie.net/veronicamars/images/1/13/Veronica-mars-season-4-episode-2-photos-4.jpg/revision/latest?cb=20190715130546",
@@ -25918,6 +26191,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                   },
               },
             ],
+            card: true
           },
           {
             id: generateId("Veronica and Eli"),
@@ -26143,6 +26417,8 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             id: generateId("Keith and Liannne"),
             type: "Romantic",
             romantic: "Ex-Wife/Ex-Husband",
+
+            shortDesc: "Lianne and Keith met sometime after he moved to Neptune. The two fell in love, got married and eventually had Veronica. However, due to Lianne's alcoholism, the marriage eventually fell apart and she left Keith to take care of Veronica by himself.",
             characters: [
               {
                 content: {
@@ -26153,14 +26429,59 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
               },
               {
                 content: {
-                  id: LianneMars_ID,
-                  label: LianneMars_FullName,
+                  id: LianneReynolds_ID,
+                  label: LianneReynolds_FullName,
                   gender: "F"
                 },
               },
             ],
+            card: true,
           },
       // Wallace
+        // Romances
+          {
+            id: generateId("Wallace and Jackie"),
+            type: "Romantic",
+            imgUrl: {
+              src: "https://i.redd.it/nayttplu0j8f1.jpg",
+              alt: "Wallace and Jackie standing by the lockers.",
+              pageId: [
+                VeronicaMarsS2_ID,
+                WallaceFennel_ID,
+                JackieCook_ID,
+              ]
+            },
+            description: [
+              "Wallace and Jackie have an on-again, off-again romance that runs from her arrival in Neptune to their goodbye at the airport.",
+              "Early attraction. Wallace likes Jackie Cook as soon as she shows up as a new student. He wins her over by solving a hit-and-run on her father's car (the driver was a reporter posing as a student), and she thanks him with a kiss. Things get complicated quickly, though. Veronica is irritated by Jackie at a double date, and Jackie is seen at the coffee shop with another man she never mentions. She also gets jealous when Wallace drops their trig session to help Veronica. When Veronica brings up the other man, Wallace shrugs it off.",
+              "Falling apart. Jackie's psychic-show stunt humiliates Veronica, and Wallace tells Jackie he won't take her to homecoming. Soon after, he leaves Neptune with his father, Nathan.",
+              "Reconnecting. When Wallace comes back, Jackie is first seen flirting with Rashard, but she turns out to be helping Wallace and Veronica's plan against him. Wallace is friendly with her but says he's seeing someone else. At the winter carnival, Jackie volunteers for the dunk tank so students can take out their anger about her father on her, and Wallace misses on purpose.",
+              "Rejection and pursuit. The two grow closer in study hall, and Wallace kisses her at the Sadie Hawkins dance. Jackie rejects him. His girlfriend, Jane, forgives him, but he breaks up with her anyway because he still has feelings for Jackie. Jackie turns him down again to protect her reputation. He keeps trying, and at Java the Hut she finally admits she has a crush on him. She also says she's going to the Sorbonne in Paris, so they only have a few weeks, and they start dating anyway.",
+              "A short relationship. They go to the Alterna-Prom together and get a room. During Lucky's attack at school, Lucky points his gun at Jackie and then \"shoots\" Wallace, but the gun only has blanks. After finals, Jackie leaves.",
+              "The truth. Wallace flies to Paris to find her. Veronica learns that Jackie never got into the Sorbonne and arranges for them to meet during his layover at JFK. There Jackie tells him she has a two-year-old son. She had left him with her mother in Brooklyn while she came to Neptune to reconnect with her father, and she has gone back to New York to waitress and take care of him.",
+              "Overall, Wallace stays loyal even when Jackie pushes him away or keeps things from him, and her secrecy follows a pattern that ends with her biggest secret coming out.",
+            ],
+            shortDesc: "Wallace falls for Jackie as soon as she arrives in Neptune, but her secrets and her conflicts with Veronica keep pushing them apart, and they break up before homecoming. When he comes back, they slowly reconnect. She rejects him more than once to protect her reputation, then finally admits she likes him, and they date for the few weeks before she leaves for \"Paris.\" Wallace goes after her and learns the truth: she never got into the Sorbonne. She went back to New York to raise her two-year-old son, whom she had kept secret the whole time.",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            characters: [
+              {
+                content: {
+                   id: WallaceFennel_ID, 
+                   label: WallaceFennel_FullName,
+                   gender: "M",
+                  },
+              },
+              {
+                content: {
+                   id: JackieCook_ID, 
+                   label: JackieCook_FullName,
+                   gender: "F",
+                  },
+              },
+            ],
+            card: true
+          },
+
         // Friendships
          {
             id: generateId("Wallace and Logan"),
@@ -26458,8 +26779,8 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                },
                {
                  content: {
-                    id: LianneMars_ID, 
-                    label: LianneMars_FullName,
+                    id: LianneReynolds_ID, 
+                    label: LianneReynolds_FullName,
                     gender: "F",
                    },
                    older: true
@@ -26513,9 +26834,53 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
              ],
            },
            {
+            id: generateId("Logan and Hannah"),
+            type: "Romantic",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            gender: "F",
+            imgUrl: {
+              src: "https://static.wikia.nocookie.net/veronicamars/images/2/25/2x13LoganHannah.jpg/revision/latest?cb=20140331204732",
+              alt: "Logan and Hannah at a carnival.",
+              pageId: [
+                VeronicaMarsS2_ID,
+                LoganEcholls_ID,
+                HannahGriffith_ID,
+                generateId(vmS2Ep13_Title)
+              ]
+            },
+            shortDesc: "Logan meets Hannah at the winter carnival and falls for her, then learns she's the daughter of Dr. Griffith, the supposed witness to the Felix Toombs murder. As they grow closer, he shows her proof of her father's cocaine habit and his ties to the Fitzpatricks. Griffith offers to drop his testimony if Logan breaks up with her, and Logan takes the deal and dumps her, later admitting he first asked her out to pressure her father. They make up, but Griffith sends Hannah to boarding school in Vermont, which ends the relationship for good.",
+            card: true,
+            characters: [
+              {
+                content: {
+                  id: LoganEcholls_ID,
+                  label: LoganEcholls_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: generateId("Hannah Griffith"),
+                  label: "Hannah Griffith",
+                  gender: "F"
+                }
+              }
+            ]
+          },
+           {
              id: generateId("Logan and Parker"),
              type: "Romantic",
              romantic: "Ex-Boyfriend/Ex-Girlfriend",
+             shortDesc: "Logan and Parker start dating after his breakup with Veronica, when the two of them connect during a Valentine's Day scavenger hunt with Mac and Bronson. He throws Parker a romantic birthday party, but that night he walks in on Veronica and Piz kissing in the elevator, a sign he hasn't moved on. They stay together long enough for him to meet her uptight parents. Then Logan beats up Piz over the sex tape, wrongly believing Piz made it. Parker realizes he's still in love with Veronica and tearfully ends the relationship.",
+             imgUrl: {
+              src: "https://media1.popsugar-assets.com/files/thumbor/pTqSDvqC0zl09NPibUYyVyCZwVA=/2000x1334/top/filters:format_auto():quality(85):extract_cover()/2019/07/21/098/n/1922283/tmp_jruNYU_1ded6fb947ed3543_TCDVEMA_EC126.jpg",
+              alt: "Image of Parker and Logan having dinner.",
+              pageId: [ 
+                VeronicaMarsS3_ID,
+                LoganEcholls_ID,
+                ParkerLee_ID
+              ]
+             },
              characters: [
                {
                  content: {
@@ -26532,6 +26897,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
                    },
                },
              ],
+             card: true,
            },
            
 
@@ -26654,6 +27020,28 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
           ],
         },
 
+      // Lianne
+         {
+          id: generateId("Jake and Lianne"),
+          type: "Romantic",
+          romantic: "Ex-Boyfriend/Ex-Girlfriend",
+          characters: [
+            {
+              content: {
+                id: LianneReynolds_ID,
+                label: LianneReynolds_FullName,
+                gender: "F"
+              }
+            },
+            {
+              content: {
+                id: JakeKane_ID,
+                label: JakeKane_FullName,
+                gender: "M"
+              }
+            }
+          ]
+         }
     ],
     seasons: [
       {
@@ -26672,7 +27060,7 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
           }
         ],
         finaleEpisode: vmS1Ep22_Title,
-        title: "Veronica March , Season 1",
+        title: "Veronica Mars , Season 1",
         posterUrl:
           toImage("https://m.media-amazon.com/images/I/91l7YBEyqUL._AC_SL1500_.jpg", "Poster image"),
         episodeCount: 22,
@@ -27100,10 +27488,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 2.12,
           },
           {
-            id: "ain't no magic mountain high enough",
+            id: vmS2Ep13_Title,
             seasonNumber: 2,
             episodeNumber: 13,
-            episodeTitle: ["Ain't No Magic Mountain High Enough"],
+            episodeTitle: [vmS2Ep13_Title],
             imageUrl: toImage("", "Character image"),
             director: "Guy Bee",
             writtenBy: "Diane Ruggiero",
@@ -27136,10 +27524,10 @@ tags: ["Comedy-drama", "Teen drama", "Family"],
             usViewers: 2.34,
           },
           {
-            id: "the rapes of graff",
+            id: vmS2Ep16_Title,
             seasonNumber: 2,
             episodeNumber: 16,
-            episodeTitle: ["The Rapes of Graff"],
+            episodeTitle: [vmS2Ep16_Title],
             imageUrl: toImage("", "Character image"),
             director: "Michael Fields",
             writtenBy: "John Enbom",
@@ -28367,7 +28755,7 @@ tags: ["drama", "netflix", "boarding-school", "Romance"],
       },
       {
         id: "hannah-baker",
-        firstName: "Hannah",
+        firstName: Hannah_Name,
         lastName: "Baker",
         actor: "Katherine Langford",
         imageUrl: toImage("https://upload.wikimedia.org/wikipedia/en/7/77/Katherine_Langford_as_Hannah_Baker.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", "Character image"),
@@ -29773,7 +30161,7 @@ tags: ["drama", "School", "Reboot"],
         id: "heartbreak-high-season-1",
         seasonNumber: 1,
         premiereDate:  "September 14, 2022" ,
-        premiereEpisode: "Map B**ch",
+        premiereEpisode: "Map Bch",
         finaleEpisode: "Three of Swords",
         title: "Heartbreak High, Season 1",
         posterUrl:

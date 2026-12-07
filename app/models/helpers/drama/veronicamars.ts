@@ -1,5 +1,5 @@
 import { generateId } from "@/app/functions/generateID";
-import { Aaron_Name, Celeste_Name, Cindy_Name, Cook_Name, Eli_Name, Jake_Name, Keith_Name, Kendall_Name, Lee_Name, Lilly_Name, Logan_Name, Lynn_Name, Parker_Name, Richard_Name, Trina_Name, Veronica_Name } from "../commonPeople";
+import { Aaron_Name, Celeste_Name, Cindy_Name, Cook_Name, Eli_Name, Hannah_Name, Jake_Name, Keith_Name, Kendall_Name, Lee_Name, Lilly_Name, Logan_Name, Lynn_Name, Parker_Name, Richard_Name, Trina_Name, Veronica_Name } from "../commonPeople";
 import { generateLabel } from "@/app/functions/generateLabel";
 
 export var Mars_Name = "Mars";
@@ -68,11 +68,11 @@ export var Kane_Name = "Kane";
        export var BeaverCasablancas_FullName = generateLabel(BeaverCasablancas_FirstName, Casablancas_Name);
        export var BeaverCasablancas_ID = generateId(BeaverCasablancas_FullName!);
     
-    // Jack 
+    // Jackie 
        export var JackieCook_FirstName = "Jackie";
        export var JackieCook_LastName = Cook_Name;
-       export var JackieCook_FullName = generateLabel(DuncanKane_FirstName, Cook_Name);
-       export var JackieCook_ID = generateId(DuncanKane_FullName!);
+       export var JackieCook_FullName = generateLabel(JackieCook_FirstName, Cook_Name);
+       export var JackieCook_ID = generateId(JackieCook_FullName!);
 
     // Mac
        export var MacMackenzie_LastName = "MacKenzie";
@@ -136,8 +136,14 @@ export var Kane_Name = "Kane";
        export var KendallCasablancas_ID = generateId(KendallCasablancas_FullName!);
 
    // Lianne
-      export var LianneMars_FullName = "Lianne " + Mars_Name;
-      export var LianneMars_ID = generateId(LianneMars_FullName!);
+      export var LianneReynolds_FullName = "Lianne " + "Reynolds";
+      export var LianneReynolds_ID = generateId(LianneReynolds_FullName!);
+
+   // Hannah
+      export var HannahGriffith_LastName =  "Griffith";
+      export var HannahGriffith_FullName = Hannah_Name + " " + HannahGriffith_LastName;
+      export var HannahGriffith_ID = generateId(HannahGriffith_FullName!);
+
         
 // Seasons
    // Season 1
@@ -150,6 +156,8 @@ export var Kane_Name = "Kane";
       export var vmS2Ep2_Title = "Driver Ed"
       export var vmS2Ep11_Title = "Donut Run"
       export var vmS2Ep12_Title = "Rashard and Wallace Go to White Castle"
+      export var vmS2Ep13_Title = "Ain't No Magic Mountain High Enough"
+      export var vmS2Ep16_Title = "The Rapes of Graff"
       export var vmS2Ep21_Title = "Happy Go Lucky"
       export var vmS2Ep22_Title = "Not Pictured"
    // Season 3

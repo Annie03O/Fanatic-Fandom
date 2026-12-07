@@ -70,7 +70,7 @@ export function convertToCharacterInfobox(show: Show, character: Character) {
   
   type Family = "Parent/Child" | "Sibling" | "Cousin" | "Grandparent/Grandchild" | "Pibling/Nibling" | "Spouse";
 
-  type TypeOfFamily = "Biological" | "Adoptive" | "Step" | "In-Law" | "God" | "Half";
+  type TypeOfFamily = "Biological" | "Adoptive" | "Step" | "In-Law" | "God" | "Half" | "Foster";
   
   const familyRank: Record<Family, number> = {
     "Parent/Child": 1, 
@@ -85,9 +85,10 @@ export function convertToCharacterInfobox(show: Show, character: Character) {
     "Biological": 0,
     "Half": 1,
     "Adoptive": 2,
-    "Step": 3,
-    "In-Law": 4,
-    "God": 5
+    "Foster": 3,
+    "Step": 4,
+    "In-Law": 5,
+    "God": 6
   }
 
   const rankOfType = (r: Relationship) => 

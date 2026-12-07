@@ -1,6 +1,6 @@
 import { Show } from "../types/structure/Show";
 import type { Image } from "../types/characters/Image";
-import { Charlie_Name, Duncan_Name, Lilly_Name } from "../helpers/commonPeople";
+import { Charlie_Name, Duncan_Name, Lilly_Name, Tom_Name } from "../helpers/commonPeople";
 
 const toImage = (src: string, alt: string): Image => ({
     src,
@@ -1176,7 +1176,7 @@ tags:  [ "Kids",
           },
           {
             id: "tom-lauder", 
-            firstName: "Tom", 
+            firstName: Tom_Name, 
             lastName: "Lauder", 
             actor:	"Jack Christou",
             imageUrl: toImage("https://tiermaker.com/images/chart/chart/penny-on-mars-characters--528230/tomjpg.png", "Character image"),

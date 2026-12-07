@@ -1,7 +1,8 @@
 import { MiniCharacter, Relationship } from "@/app/models/types/structure/Relationship";
 
 export const generateLabel = (i: Relationship, gender: boolean | "F"  | "M" | "Non-Binary", mini: MiniCharacter): string => {
-
+  console.log("Generating...", i);
+  
   console.log(mini);
   
   
@@ -67,18 +68,28 @@ export const generateLabel = (i: Relationship, gender: boolean | "F"  | "M" | "N
     }
     if (i.family === "Parent/Child") {
       const parent =
-        gender === "F" ? "Mother" : gender === "M" ? "Father" : "Parent/Child";
+        gender === "F" ? "Mother" : gender === "M" ? "Father" : "Parent";
+
+      const child =
+        gender === "F" ? "Daughter" : gender === "M" ? "Son" : "Parent";
+
+      const base = 
+        mini.older === true ? parent 
+        : mini.older === false ? child
+        : "Parent/Child"
+      
+
 
         if (i.typeOfFamily) {
-          if (i.typeOfFamily === "Biological" && i.adopted)  return `Birth ${parent}`
-          if (i.typeOfFamily === "Step")  return `Step ${parent}`
-          if (i.typeOfFamily === "Adoptive") return `Adoptive ${parent}`
-          if (i.typeOfFamily === "God") return `God ${parent}`
-          if (i.typeOfFamily ===  "In-Law") return `${parent} In Law`
+          if (i.typeOfFamily === "Biological" && i.adopted)  return `Birth ${base}`
+          if (i.typeOfFamily === "Step")  return `Step ${base}`
+          if (i.typeOfFamily === "Adoptive") return `Adoptive ${base}`
+          if (i.typeOfFamily === "God") return `God ${base}`
+          if (i.typeOfFamily ===  "In-Law") return `${base} In Law`
         }
      
     
-      return parent;
+      return base;
     }
 
     if (i.family === "Grandparent/Grandchild") {

@@ -2,7 +2,7 @@ import { got_ID, got_Title, gotS1_ID, gotS1Ep3_ID } from "../helpers/fantasy/got
 import { Image } from "../types/structure/Image";
 import { Show } from "../types/structure/Show";
 import { pilotLabel } from "./dramaSeries";
-import { AlysonHannigan_Name, Chase_Name, Sinclair_Name } from "../helpers/commonPeople";
+import { AlysonHannigan_Name, Chase_Name, Scott_Name, Sinclair_Name } from "../helpers/commonPeople";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -622,7 +622,7 @@ tags: ["Supernatural", "Teen drama", "Mystery", "Thriller"],
     mainCharacters: [
       {
         id: "scott-mccall",
-        firstName: "Scott",
+        firstName: Scott_Name,
         lastName: "McCall",
         actor: "Tyler Posey",
         imageUrl:

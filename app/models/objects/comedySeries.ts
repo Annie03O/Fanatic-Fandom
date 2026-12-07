@@ -1,7 +1,7 @@
 import { Show } from "../types/structure/Show";
 import type { Image } from "../types/characters/Image";
 import { pilotLabel } from "./dramaSeries";
-import { AlysonHannigan_Name } from "../helpers/commonPeople";
+import { AlysonHannigan_Name, Scott_Name } from "../helpers/commonPeople";
 
 const toImage = (src: string, alt: string): Image => ({
     src,
@@ -29,7 +29,7 @@ export const comedySeries:Show[] = [
             {
                 id: "michael-scott",
                 firstName: "Michael",
-                lastName: "Scott",
+                lastName: Scott_Name,
                 imageUrl: toImage("https://i.pinimg.com/736x/d6/3d/ee/d63dee84adc4695b6aaa46ccc4882b06.jpg", "Character image"),
                 posterUrl: toImage("https://i.pinimg.com/736x/93/17/b0/9317b05b14943cba1685eb90dadccdd0.jpg", "Poster image"),
                 actor:	"Steve Carell",

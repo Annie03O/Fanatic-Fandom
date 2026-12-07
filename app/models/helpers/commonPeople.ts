@@ -15,7 +15,8 @@ export var AlysonHannigan_Name = "Alyson Hannigan"
     // Girl
         export var Anna_Name = "Anna";
         export var Celeste_Name = "Celeste";
-        export var Cindy_Name = "Cindy"
+        export var Cindy_Name = "Cindy";
+        export var Hannah_Name = "Hannah";
         export var Jackie_Name = "Jackie";
         export var Julie_Name = "Julie";
         export var Lilly_Name = "Lilly";
@@ -38,6 +39,7 @@ export var AlysonHannigan_Name = "Alyson Hannigan"
         export var Richard_Name = "Richard"
         export var Seth_Name = "Seth";
         export var Terrence_Name = "Terrence"
+        export var Tom_Name = "Tom";
 
     // Unisex
         export var Alex_Name = "Alex"
@@ -56,8 +58,9 @@ export var AlysonHannigan_Name = "Alyson Hannigan"
 // First/Last names
     export var Chase_Name = "Chase"
     export var Cook_Name = "Cook"
+    export var Duncan_Name = "Duncan";
     export var Graham_Name = "Graham";
     export var James_Name = "James";
     export var Lynn_Name = "Lynn";
     export var Taylor_Name = "Taylor";
-    export var Duncan_Name = "Duncan";
+    export var Scott_Name = "Scott"
