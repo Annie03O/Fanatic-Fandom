@@ -2,7 +2,7 @@ import { got_ID, got_Title, gotS1_ID, gotS1Ep3_ID } from "../helpers/fantasy/got
 import { Image } from "../types/structure/Image";
 import { Show } from "../types/structure/Show";
 import { pilotLabel } from "./dramaSeries";
-import { AlysonHannigan_Name, Chase_Name, Scott_Name, Sinclair_Name } from "../helpers/commonPeople";
+import { AlysonHannigan_Name, Chase_Name, Jenna_Name, Karen_Name, Scott_Name, Sinclair_Name } from "../helpers/commonPeople";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -1004,7 +1004,7 @@ tags: ["drama", "fantasy", "netflix", "teens", "mystery"],
       },
       {
         id: "karen-wheeler",
-        firstName: "Karen",
+        firstName: Karen_Name,
         lastName: "Wheeler",
         actor: "Cara Buono",
         imageUrl: toImage("https://static.wikia.nocookie.net/strangerthings8338/images/0/05/Karen_s5.png/revision/latest/smart/width/300/height/300?cb=20251128114405", "Character image"), 
@@ -1868,7 +1868,7 @@ tags: [
       },
       {
         id: "jenna-sommers",
-        firstName: "Jenna",
+        firstName: Jenna_Name,
         lastName: "Sommers",
         actor: "Sara Canning",
         imageUrl: toImage("https://i.redd.it/6jrsxwkg2w4c1.jpeg", "Character image"),

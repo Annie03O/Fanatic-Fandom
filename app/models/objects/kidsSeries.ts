@@ -1,6 +1,6 @@
 import { Show } from "../types/structure/Show";
 import type { Image } from "../types/characters/Image";
-import { Charlie_Name, Duncan_Name, Lilly_Name, Tom_Name } from "../helpers/commonPeople";
+import { Charlie_Name, Duncan_Name, Joey_Name, Karen_Name, Lilly_Name, Tom_Name } from "../helpers/commonPeople";
 
 const toImage = (src: string, alt: string): Image => ({
     src,
@@ -1534,12 +1534,12 @@ tags:  [ "Kids", "Comedy", "Family", ],
             actor: "Joey Bragg",
             imageUrl: toImage("https://static.wikia.nocookie.net/livandmaddie/images/e/e9/Joeys2.jpg/revision/latest?cb=20140908111703", "Character image"),
             promo: true,
-            nickname: ["Joey"],
+            nickname: [Joey_Name],
             goesByNickname: true,
           },
           {
             id: "karen-rooney",
-            firstName: "Karen",
+            firstName: Karen_Name,
             lastName: "Rooney",
             actor: "Kali Rocha",
             imageUrl: toImage("https://static.wikia.nocookie.net/livandmaddie/images/4/4f/Karen.jpg/revision/latest?cb=20130817024054", "Character image"),

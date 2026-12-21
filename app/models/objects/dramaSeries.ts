@@ -130,7 +130,20 @@ import {
   Sinclair_Name,
   Scott_Name,
   Hannah_Name,
-  Tom_Name
+  Tom_Name,
+  Sanders_Name,
+  Sara_Name,
+  Lindsay_Name,
+  Sam_Name,
+  Daniel_Name,
+  Miller_Name,
+  Nick_Name,
+  Kelly_Name,
+  Jeff_Name,
+  Ben_Name,
+  Joey_Name,
+  Jenna_Name,
+  Karen_Name
 } from "../helpers/commonPeople";
 import { generateLabel } from "@/app/functions/generateLabel";
 import { AmberVallone_FullName, AmberVallone_ID, AngelaChase_FullName, AngelaChase_ID, BrianKrakow_FullName, BrianKrakow_ID, BrianKrakow_LastName, CamilleCherski_FullName, CamilleCherski_ID, ChuckWood_FullName, ChuckWood_ID, DanielleChase_FirstName, DanielleChase_FullName, DanielleChase_ID, GrahamChase_FullName, GrahamChase_ID, JordanCatalano_FirstName, JordanCatalano_FullName, JordanCatalano_ID, JordanCatalano_LastName, KyleVinnovich_FullName, KyleVinnovich_ID, MrKatimski_FullName, MrKatimski_ID, mscl_Title, NeilChase_FullName, NeilChase_ID, PattyChase_FullName, PattyChase_ID, RayanneGraff_FirstName, RayanneGraff_FullName, RayanneGraff_ID, RayanneGraff_LastName, RickieVasquez_FullName, RickieVasquez_ID, SharonCherski_FullName, SharonCherski_ID, SharonCherski_LastName, VivianWood_FullName, VivianWood_ID } from "../helpers/drama/my-so-called-life";
@@ -187,6 +200,7 @@ import {
   HannahGriffith_LastName,
   vmS2Ep13_Title,
   vmS2Ep16_Title, } from "../helpers/drama/veronicamars";
+import { AlanWhite_ID, BenFredricks_ID, BillHaverchuck_FullName, BillHaverchuck_ID, CindySanders_ID, DanielDesario_ID, fng_Title, GordonCrisp_ID, HaroldWeir_FullName, HaroldWeir_ID, HarrisTrinsky_ID, JeanWeir_FullName, JeanWeir_ID, JeffRosso_ID, KenMiller_FullName, KenMiller_ID, KimKelly_FullName, KimKelly_ID, LindsayWeir_FullName, LindsayWeir_ID, MillieKentner_FullName, MillieKentner_ID, NealSchweiber_FullName, NealSchweiber_ID, NickAndopolis_FullName, NickAndopolis_ID, SamWeir_FullName, SamWeir_ID, Weir_Name, VickiAppleby_ID, MaureenSampson_ID, ToddSchellinger_ID, AmyAndrews_ID, HectorLacovara_ID, CookieKelly_ID, MrAndopolis_ID, VicSchweiber_ID, LydiaSchweiber_ID, GloriaHaverchuck_ID, Eli_ID, Sara_ID, Sean_ID, Joel_ID, CindySanders_FullName, MaureenSampson_FullName, GordonCrisp_FullName, DanielDesario_FullName, HarrisTrinsky_FullName, VicSchweiber_FullName, LydiaSchweiber_FullName, VickiAppleby_FullName, AmyAndrews_FullName, MrAndopolis_FullName, GloriaHaverchuck_FullName, BenFredricks_FullName, CookieKelly_FullName } from "../helpers/drama/freaksandgeeks";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -1294,7 +1308,7 @@ export const dramaSeries: Show[] = [
       },
       {
         id: "kelly-taylor",
-        firstName: "Kelly",
+        firstName: Kelly_Name,
         lastName: "Taylor",
         imageUrl: toImage("https://upload.wikimedia.org/wikipedia/en/thumb/9/96/Kelly90210S3.jpg/250px-Kelly90210S3.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail", "Character image"),
         posterUrl:
@@ -2364,10 +2378,10 @@ export const dramaSeries: Show[] = [
       {
         id: "steve-sanders",
         firstName: "Steve",
-        lastName: "Sanders",
+        lastName: Sanders_Name,
         birthday: "May 15, 1975, Beverly Hills",
         nickname: [
-          "Sanders",
+          Sanders_Name,
           "Gorgeous",
           "Steve-o",
           "Stevie"
@@ -4969,7 +4983,7 @@ export const dramaSeries: Show[] = [
                 artist: "THE SUPREMES",
               },
               {
-                title: "joey",	
+                title: Joey_Name,	
                 artist: "CONCRETE BLONDE",
               },
               {
@@ -10119,7 +10133,7 @@ tags: [
       {
         id: generateId(`${Alex_Name} Kelly`),
         firstName: Alex_Name,
-        lastName:  "Kelly",
+        lastName:  Kelly_Name,
         gender: "F",
         residence: [
           {
@@ -11772,7 +11786,7 @@ tags: [
                         alt: "Marissa and Alex kissing.",
                         pageId: [
                           MarissaCooper_ID,
-                          generateId(Alex_Name + " " + "Kelly")
+                          generateId(Alex_Name + " " + Kelly_Name)
                         ],
                       },
                       shortDesc: "Marissa begins a relationship with Alex Kelly, an emancipated, bisexual girl, who works at The Bait Shop. Soon the two move in together. But their relationship doesn't last long.",
@@ -11792,8 +11806,8 @@ tags: [
                         },
                         { 
                           content: {
-                            id: generateId(Alex_Name + " " + "Kelly"),
-                            label: Alex_Name + " " + "Kelly",
+                            id: generateId(Alex_Name + " " + Kelly_Name),
+                            label: Alex_Name + " " + Kelly_Name,
                             gender: "F"
                           }                        
                         },
@@ -17341,7 +17355,7 @@ tags: ["Teen drama", "Drama"],
       },
       {
         id: "karen-roe",
-        firstName: "Karen",
+        firstName: Karen_Name,
         lastName: "Roe",
         actor: "Moira Kelly",
         imageUrl: toImage("https://www.looper.com/img/gallery/the-untold-truth-of-one-tree-hill/moira-kelly-was-pregnant-in-a-surprising-season-1656421901.jpg", "Character image"),
@@ -17876,7 +17890,7 @@ tags: ["Teen drama", "Drama"],
       },
       {
         id: "joey-potter",
-        firstName: "Joey",
+        firstName: Joey_Name,
         lastName: "Potter",
         actor: "Katie Holmes",
         imageUrl:
@@ -19360,7 +19374,7 @@ tags: ["Thriller", "Teen drama"],
       },
       {
         id: "sara-elite",
-        firstName: "Sara",
+        firstName: Sara_Name,
         actor: "Carmen Arrufat ",
         imageUrl: toImage("https://instagram.fbma6-1.fna.fbcdn.net/v/t51.82787-15/654720695_18120343828540003_6789926809270925278_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&ig_cache_key=MzQxMzQ2OTQ3MTg5MDQzMDk1MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuOTYwLnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=4VFtNNiBUQ8Q7kNvwH4a6eS&_nc_oc=AdpWiZYEYl2OMSCjqXPrRUrGbmNS6xpsR0WYUyiViYZ6hG6OyBUEKW50kVY5fVD6XdQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fbma6-1.fna&_nc_gid=kAeEsc4RNuFnR1jUCnXjNw&_nc_ss=7a22e&oh=00_AQEp8d_MrKiqfD4gKgGx1xQktdKDxJD2HMYBRUZ624yONA&oe=6A90AA36", "Character image"),
         promo: true,
@@ -20324,7 +20338,7 @@ tags: ["Teen drama", "Drama"],
         imageUrl: toImage("/images/Degrassi/Joey.jpg", "Character image"),
         promo: false,
         generation: 1,
-        nickname: ["Joey"],
+        nickname: [Joey_Name],
         classOf: "Other",
       },
       {
@@ -20531,7 +20545,7 @@ tags: ["Teen drama", "Drama"],
       },
       {
         id: "kelly-hoona",
-        firstName: "Kelly",
+        firstName: Kelly_Name,
         lastName: "Hoona",
         actor: "Evan Williams",
         imageUrl: toImage("https://static.wikia.nocookie.net/degrassi/images/d/d3/Uptown8.jpg/revision/latest?cb=20111124040657", "Character image"),
@@ -20666,7 +20680,7 @@ tags: ["Teen drama", "Drama"],
       },
       {
         id: "jenna-middleton",
-        firstName: "Jenna",
+        firstName: Jenna_Name,
         lastName: "Middleton",
         actor: "Jessica Tyler",
         imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyioxrjNueC-yBa_x4UC-QQBPiRmcoxnRaB8ahXXVeZUmzatlUGq_4Oa8&s=10", "Character image"),
@@ -21315,7 +21329,7 @@ tags: ["Teen drama", "Drama"],
       },
       {
         id: "joey-jeremiah",
-        firstName: "Joey",
+        firstName: Joey_Name,
         lastName: "Jeremiah",
         actor: "Pat Mtroianni",
         imageUrl:
@@ -22357,7 +22371,7 @@ tags: ["Supernatural", "Teen drama", "Romance", "Drama"],
       },
       {
         id: "jenna-sommers",
-        firstName: "Jenna",
+        firstName: Jenna_Name,
         lastName: "Sommers",
         actor: "Sara Canning",
         imageUrl: toImage("https://i.redd.it/6jrsxwkg2w4c1.jpeg", "Character image"),
@@ -24274,98 +24288,1165 @@ tags: ["Drama", "Sports", "Teen drama"],
     numberOfEpisodes: 18,
     mainCharacters: [
       {
-        id: "lindsay-weir",
-        firstName: "Lindsay",
-        lastName: "Weir",
+        id: LindsayWeir_ID,
+        firstName: Lindsay_Name,
+        lastName: Weir_Name,
         actor: "Linda Cardellini",
         imageUrl: toImage("https://m.media-amazon.com/images/M/MV5BZTVmMDVhMzItYjgzMS00ZjU1LTg5OGEtYjhiNDU4OTE0MzdhXkEyXkFqcGc@._V1_.jpg", "Character image"),
         posterUrl:  toImage("https://www.rollingstone.com/wp-content/uploads/2019/05/lindsey-weir-deadhead-freaks-and-geeks.jpg", "Poster image"),
         promo: true,
       },
       {
-        id: "sam-weir",
-        firstName: "Sam",
-        lastName: "Weir",
+        id: SamWeir_ID,
+        firstName: Sam_Name,
+        lastName: Weir_Name,
         actor: "John Francis Daley",
+        minorRelationships: [
+          {
+            name: MaureenSampson_FullName,
+            type: "Romantic",
+            romantic: "Crush",
+          }
+        ],
         imageUrl: toImage("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVlEhOAqJfDKg1BgRxZqWLygVZWbClOx5tvM54-E3e63dHKfUaUd8ujdZT-110ehii6vowNrzHViChQonK5m9hxnJj3aKjmhs9vJSLJn0H88ntntg1DfGscjxb1DMqcq_KwMWndQ/w1200-h630-p-k-no-nu/freaks-looks4.jpg", "Character image"),
         posterUrl:  toImage("https://preview.redd.it/ive-never-seen-freaks-and-geeks-before-but-baby-sweets-is-v0-8welnki2vnef1.jpeg?auto=webp&s=9aeedefba8d09e52b1d25fe3da89a7ed3035c788", "Poster image"),
         promo: true,
       },
       {
-        id: "daniel-desario",
-        firstName: "Daniel",
+        id: DanielDesario_ID,
+        firstName: Daniel_Name,
         lastName: "Desario",
+        minorRelationships: [
+          // Family
+             {
+               name: "Mrs. Desario",
+               type: "Family",
+               typeOfFamily: "Biological",
+               family: "Parent/Child",
+               gender: "F",
+               older: true
+             },
+             {
+               name: Joey_Name + " Desario",
+               type: "Family",
+               typeOfFamily: "Biological",
+               family: "Sibling",
+               gender: "M",
+             },
+
+          // Romances 
+             {
+               name: generateLabel(Jenna_Name, "Zank"),
+               type: "Romantic",
+               romantic: "Ex-Boyfriend/Ex-Girlfriend",
+               gender: "F",
+             },
+             {
+               name: generateLabel(Karen_Name, "Scarfoli"),
+               type: "Romantic",
+               romantic: "Fling",
+               gender: "F",
+             },
+
+        ],
         actor: "James Franco",
         imageUrl: toImage("https://pbs.twimg.com/media/CMBn7ZkWsAAIstT.jpg", "Character image"),
         posterUrl: toImage("https://i.pinimg.com/736x/10/2a/fe/102afe8b7ac03cb144244226c77f56a8.jpg", "Poster image"),
         promo: true,
       },
       {
-        id: "neal-schweiber",
+        id: NealSchweiber_ID,
         firstName: "Neal",
         lastName: "Schweiber",
+        minorRelationships: [
+          // Family
+             {
+              name: "Barry Schweiber",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Sibling",
+              older: true,
+              gender: "M"
+             },
+
+          // Romances
+             {
+              name: LindsayWeir_FullName,
+              type: "Romantic",
+              romantic: "Crush"
+             },
+             {
+              name: MaureenSampson_FullName,
+              type: "Romantic",
+              romantic: "Crush"
+             },
+             {
+              name: VickiAppleby_FullName,
+              type: "Romantic",
+              romantic: "Crush"
+             },
+
+
+        ],
         actor: "Samm Levine",
         imageUrl: toImage("https://pagesix.com/wp-content/uploads/sites/3/2019/09/tsdfran_ec023.jpg?quality=75&strip=all&w=1200", "Character image"),
         posterUrl:  toImage("https://static.wikia.nocookie.net/freaksandgeeks/images/a/a0/Neal-Schweiber-imdb-62.jpg/revision/latest?cb=20150130071809", "Poster image"),
         promo: true,
       },
       {
-        id: "ken-miller",
+        id: KenMiller_ID,
         firstName: "Ken",
-        lastName: "Miller",
+        lastName: Miller_Name,
         actor: "Seth Rogen",
         imageUrl: toImage("https://planetclaire.tv/wp-content/uploads/2015/04/freaks-and-geeks-ken-miller.jpg", "Character image"),
         posterUrl:  toImage("https://pbs.twimg.com/media/GYWBZWuXEAMwPgw?format=jpg&name=large", "Poster image"),
         promo: true,
       },
       {
-        id: "nick-andopolis",
-        firstName: "Nick",
+        id: NickAndopolis_ID,
+        firstName: Nick_Name,
         lastName: "Andopolis",
-        actor: "Jon Segel",
+        minorRelationships: [
+          {
+            name: "Heidi Hendersen",
+            type: "Romantic",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            gender: "F"
+          },
+        ],
+        actor: "Jason Segel",
         imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThvK4DykQBENgbPhBPh-deR-XoMyyKfJCzuQ-kZGmlMzAb9fcu1dipLeqL&s=10", "Character image"),
         posterUrl: toImage("https://preview.redd.it/who-do-i-look-like-i-always-wondered-v0-wf8z2texjz7f1.jpeg?width=426&format=pjpg&auto=webp&s=604d14661f58f4ad4264905c008401c30d4b6f20", "Poster image"),
         promo: true,
       },
       {
-        id: "bill-haverchuck",
+        id: BillHaverchuck_ID,
         firstName: "Bill",
         lastName: "Haverchuck",
+        minorRelationships: [
+          // Family
+            {
+              name: "Unnamed",
+              type: "Family",
+              typeOfFamily: "Biological",
+              family: "Parent/Child",
+              older: true,
+              gender: "M"
+            },
+
+          // Romantic
+            {
+              name: "Miss Foote",
+              type: "Romantic",
+              romantic: "Crush",
+            },
+            {
+              name: "Melissa Karpinski",
+              type: "Romantic",
+              romantic: "Crush",
+            },
+        ],
         actor: "Martin Starr",
         imageUrl: toImage("https://preview.redd.it/this-is-one-of-the-best-characters-in-television-history-v0-qeq42pg6yapb1.jpg?auto=webp&s=c5a63dde16125d1ef59fe0fa04a152db8cde5e13", "Character image"),
         posterUrl:  toImage("https://static.wikia.nocookie.net/freaksandgeeks/images/6/6d/Bill-Haverchuck-imdb-61.jpg/revision/latest?cb=20150128065541", "Poster image"),
         promo: true,
       },
       {
-        id: "jean-weir",
+        id: JeanWeir_ID,
         firstName: "Jean",
-        lastName: "Weir",
+        lastName: Weir_Name,
         actor: "Becky Ann Baker",
         imageUrl: toImage("https://preview.redd.it/tv-show-scenes-the-hit-you-in-the-feels-for-you-for-me-the-v0-1vbw6xvoe89h1.png?width=940&format=png&auto=webp&s=9d0123846443754ca6662402bf371c72b9be80c8", "Character image"),
         posterUrl: toImage("https://preview.redd.it/becky-ann-baker-loreen-aka-jean-weir-freaks-and-geeks-v0-6t51mn57k4af1.jpeg?auto=webp&s=fb67a77db4e7fb16a51796187d13140fa20bbc10", "Poster image"),
         promo: true,
       },
       {
-        id: "harold-weir",
+        id: HaroldWeir_ID,
         firstName: "Harold",
-        lastName: "Weir",
+        lastName: Weir_Name,
         actor: "Joe Flaherty",
         imageUrl: toImage("https://planetclaire.tv/wp-content/uploads/2015/04/freaks-and-geeks-mr-weir.jpg", "Character image"),
         posterUrl:  toImage("https://npr.brightspotcdn.com/dims4/default/1cf5fb1/2147483647/strip/true/crop/480x720+0+0/resize/1760x2640!/format/webp/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fsites%2Fwesa%2Ffiles%2F201603%2Fflaherty.jpg", "Poster image"),
         promo: true,
       },
       {
-        id: "kim-kelly",
+        id: KimKelly_ID,
         firstName: "Kim",
-        lastName: "Kelly",
+        lastName: Kelly_Name,
         actor: "Busy Philipps",
         imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZ_GQhbtWL6XbYsCwHGZKinKysladebJse82jm4slEsdFza-PXBZaIQ_-&s=10", "Character image"),
         posterUrl:  toImage("https://hips.hearstapps.com/elleuk.cdnds.net/15/37/2048x2730/2048x2730-e32db-assets-elleuk-com-gallery-2953-1394193218-busy-philipps-audrey-liddell-dawsons-creek-getty-jpg.jpg", "Poster image"),
+        minorRelationships: [
+          {
+            name: "Chip " + Kelly_Name,
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Sibling",
+            gender: "M", 
+            older: true,
+          },
+          {
+            name: "Unnamed",
+            type: "Family",
+            typeOfFamily: "Step",
+            family: "Parent/Child",
+            gender: "M", 
+            older: true,
+          },
+          {
+            name: "Kathy",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Pibling/Nibling",
+            gender: "F", 
+            extended: true,
+            ifExtended: "Maternal",
+            older: true,
+          },
+        ],
         promo: true,
       },
     ],
-    seasons: [
+    relationships: [
+      // Lindsey
+        // Family
+          {
+            id: generateId("Lindsey and Jean"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: LindsayWeir_ID,
+                  label: LindsayWeir_FullName,
+                  gender: "F"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: JeanWeir_ID,
+                  label: JeanWeir_FullName,
+                  gender: "F"
+                },
+                older: true
+              },
+            ]
+          },
+          {
+            id: generateId("Lindsey and Harold"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: LindsayWeir_ID,
+                  label: LindsayWeir_FullName,
+                  gender: "F"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: HaroldWeir_ID,
+                  label: HaroldWeir_FullName,
+                  gender: "M"
+                },
+                older: true
+              },
+            ]
+          },
+          {
+            id: generateId("Lindsey and Sam"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Sibling",
+            characters: [
+              {
+                content: {
+                  id: LindsayWeir_ID,
+                  label: LindsayWeir_FullName,
+                  gender: "F"
+                },
+                older: true
+              },
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+                older: false
+              },
+            ]
+          }, 
+
+      // Romances 
+         {
+            id: generateId("Lindsey and Nick"),
+            type: "Romantic",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            characters: [
+              {
+                content: {
+                  id: LindsayWeir_ID,
+                  label: LindsayWeir_FullName,
+                  gender: "F"
+                },
+              },
+              {
+                content: {
+                  id: NickAndopolis_ID,
+                  label: NickAndopolis_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Lindsey and Daniel"),
+            type: "Romantic",
+            romantic: "Crush",
+            characters: [
+              {
+                content: {
+                  id: LindsayWeir_ID,
+                  label: LindsayWeir_FullName,
+                  gender: "F"
+                },
+              },
+              {
+                content: {
+                  id: DanielDesario_ID,
+                  label: DanielAttias_Name,
+                  gender: "M"
+                },
+              },
+            ]
+          }, 
+
+        // Friends 
+          {
+            id: generateId("Lindsay and Kim"),
+            type: "Friendship",
+            kindOfFriendship: "Best Friend",
+            characters: [
+              {
+                content: {
+                  id: LindsayWeir_ID,
+                  label: LindsayWeir_FullName,
+                  gender: "F"
+                },
+              },
+              {
+                content: {
+                  id: KimKelly_ID,
+                  label: KimKelly_FullName,
+                  gender: "F"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Lindsay and Millie"),
+            type: "Friendship",
+            kindOfFriendship: "Close",
+            characters: [
+              {
+                content: {
+                  id: LindsayWeir_ID,
+                  label: LindsayWeir_FullName,
+                  gender: "F"
+                },
+              },
+              {
+                content: {
+                  id: MillieKentner_ID,
+                  label: MillieKentner_FullName,
+                  gender: "F"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Lindsay and Ken"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: LindsayWeir_ID,
+                  label: LindsayWeir_FullName,
+                  gender: "F"
+                },
+              },
+              {
+                content: {
+                  id: KenMiller_ID,
+                  label: KenMiller_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+
+      // Sam 
+        // Family 
+          {
+            id: generateId("Sam and Jean"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: JeanWeir_ID,
+                  label: JeanWeir_FullName,
+                  gender: "F"
+                },
+                older: true
+              },
+            ]
+          },
+          {
+            id: generateId("Sam and Harold"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: HaroldWeir_ID,
+                  label: HaroldWeir_FullName,
+                  gender: "M"
+                },
+                older: true
+              },
+            ]
+          },
+
+        // Friendships
+          {
+            id: generateId("Sam and Neal"),
+            type: "Friendship",
+            kindOfFriendship: "Best Friend",
+            characters: [
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: NealSchweiber_ID,
+                  label: NealSchweiber_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Sam and Bill"),
+            type: "Friendship",
+            kindOfFriendship: "Best Friend",
+            characters: [
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: BillHaverchuck_ID,
+                  label: BillHaverchuck_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Sam and Harris"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: HarrisTrinsky_ID,
+                  label: HarrisTrinsky_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Sam and Gordon"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: GordonCrisp_ID,
+                  label: GordonCrisp_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Sam and Maureen"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: MaureenSampson_ID,
+                  label: MaureenSampson_FullName,
+                  gender: "F"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Sam and Daniel"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: DanielDesario_ID,
+                  label: DanielDesario_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+        
+        // Romances
+           {
+            id: generateId("Sam and Cindy"),
+            type: "Romantic",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            characters: [
+              {
+                content: {
+                  id: SamWeir_ID,
+                  label: SamWeir_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: CindySanders_ID,
+                  label: CindySanders_FullName,
+                  gender: "F"
+                },
+              },
+            ]
+          },
+      
+      // Daniel
+        //  Friendships
+           {
+            id: generateId("Nick and Daniel"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: NickAndopolis_ID,
+                  label: NickAndopolis_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: DanielDesario_ID,
+                  label: DanielDesario_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Ken and Daniel"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: KenMiller_ID,
+                  label: KenMiller_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: DanielDesario_ID,
+                  label: DanielDesario_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+
+        // Romances 
+          {
+            id: generateId("Kim and Daniel"),
+            type: "Romantic",
+            romantic: "Ex-Boyfriend/Ex-Girlfriend",
+            characters: [
+              {
+                content: {
+                  id: KimKelly_ID,
+                  label: KimKelly_FullName,
+                  gender: "F"
+                },
+              },
+              {
+                content: {
+                  id: DanielDesario_ID,
+                  label: DanielDesario_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+
+      // Neal
+        // Family 
+          {
+            id: generateId("Neal and Vic"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: NealSchweiber_ID,
+                  label: NealSchweiber_FullName,
+                  gender: "M"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: VicSchweiber_ID,
+                  label: VicSchweiber_FullName,
+                  gender: "M"
+                },
+                older: true
+              },
+            ]
+          },
+          {
+            id: generateId("Neal and Lydia"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: NealSchweiber_ID,
+                  label: NealSchweiber_FullName,
+                  gender: "M"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: LydiaSchweiber_ID,
+                  label: LydiaSchweiber_FullName,
+                  gender: "F"
+                },
+                older: true
+              },
+            ]
+          },
+
+      // Ken 
+         {
+            id: generateId("Ken and Nick"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: KenMiller_ID,
+                  label: KenMiller_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: NickAndopolis_ID,
+                  label: NickAndopolis_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Ken and Kim"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: KenMiller_ID,
+                  label: KenMiller_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: KimKelly_ID,
+                  label: KimKelly_FullName,
+                  gender: "F"
+                },
+              },
+            ]
+          },
+
+        // Romances
+          {
+            id: generateId("Ken and Amy"),
+            type: "Romantic",
+            romantic: "Girlfriend/Boyfriend",
+            characters: [
+              {
+                content: {
+                  id: KenMiller_ID,
+                  label: KenMiller_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: AmyAndrews_ID,
+                  label: AmyAndrews_FullName,
+                  gender: "F"
+                },
+              },
+            ]
+          },
+
+      // Nick
+        //  Family 
+           {
+            id: generateId("Nick and Mr. Andopolis"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: NickAndopolis_ID,
+                  label: NickAndopolis_FullName,
+                  gender: "M"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: MrAndopolis_ID,
+                  label: MrAndopolis_FullName,
+                  gender: "M"
+                },
+                older: true
+              },
+            ]
+          },
+
+        // Friends 
+          {
+            id: generateId("Nick and Kim"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: NickAndopolis_ID,
+                  label: NickAndopolis_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: KimKelly_ID,
+                  label: KimKelly_FullName,
+                  gender: "F"
+                },
+              },
+            ]
+          },
+
+        // Romances 
+          {
+            id: generateId("Nick and Sara"),
+            type: "Romantic",
+            romantic: "Girlfriend/Boyfriend",
+            characters: [
+              {
+                content: {
+                  id: NickAndopolis_ID,
+                  label: NickAndopolis_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: Sara_ID,
+                  label: Sara_Name,
+                  gender: "F"
+                },
+              },
+            ]
+          },
+
+      // Bill
+        // Family 
+           {
+            id: generateId("Bill and Gloria"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: BillHaverchuck_ID,
+                  label: BillHaverchuck_FullName,
+                  gender: "M"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: GloriaHaverchuck_ID,
+                  label: GloriaHaverchuck_FullName,
+                  gender: "F"
+                },
+                older: true
+              },
+            ]
+          },
+          {
+            id: generateId("Bill and Ben"),
+            type: "Family",
+            typeOfFamily: "Step",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: BillHaverchuck_ID,
+                  label: BillHaverchuck_FullName,
+                  gender: "M"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: BenFredricks_ID,
+                  label: BenFredricks_FullName,
+                  gender: "M"
+                },
+                older: true
+              },
+            ]
+          },
+
+        // Friendships
+          {
+            id: generateId("Bill and Harris"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: BillHaverchuck_ID,
+                  label: BillHaverchuck_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: HarrisTrinsky_ID,
+                  label: HarrisTrinsky_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+          {
+            id: generateId("Bill and Gordon"),
+            type: "Friendship",
+            kindOfFriendship: "Normal",
+            characters: [
+              {
+                content: {
+                  id: BillHaverchuck_ID,
+                  label: BillHaverchuck_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: GordonCrisp_ID,
+                  label: GordonCrisp_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+
+        // Romances
+           {
+            id: generateId("Bill and Vicki"),
+            type: "Romantic",
+            romantic: "Kissed",
+            characters: [
+              {
+                content: {
+                  id: BillHaverchuck_ID,
+                  label: BillHaverchuck_FullName,
+                  gender: "M"
+                },
+              },
+              {
+                content: {
+                  id: VickiAppleby_ID,
+                  label: VickiAppleby_FullName,
+                  gender: "F"
+                },
+              },
+            ]
+          },
+          
+        // Jean and Harold
+          {
+            id: generateId("Jean and Harold"),
+            type: "Romantic",
+            romantic: "Wife/Husband",
+            characters: [
+              {
+                content: {
+                  id: JeanWeir_ID,
+                  label: JeanWeir_FullName,
+                  gender: "F"
+                },
+              },
+              {
+                content: {
+                  id: HaroldWeir_ID,
+                  label: HaroldWeir_FullName,
+                  gender: "M"
+                },
+              },
+            ]
+          },
+
+
+        // Kim
+          {
+            id: generateId("Kim and Cookie"),
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Parent/Child",
+            characters: [
+              {
+                content: {
+                  id: KimKelly_ID,
+                  label: KimKelly_FullName,
+                  gender: "F"
+                },
+                older: false
+              },
+              {
+                content: {
+                  id: CookieKelly_ID,
+                  label: CookieKelly_FullName,
+                  gender: "F"
+                },
+                older: true
+              },
+            ]
+          },
+    ],
+    recurring: [
       {
+        id: JeffRosso_ID,
+        firstName: Jeff_Name,
+        lastName: "Rosso",
+        actor: "Dave \"Gruber\" Allen"
+      },
+      {
+         id: BenFredricks_ID,
+         firstName: Ben_Name,
+         lastName: "Fredricks",
+         actor: "Tom Wilson"
+      },
+      {
+        id: CindySanders_ID,
+        actor: "Natasha Melnick",
+        firstName: Cindy_Name,
+        lastName: Sanders_Name
+      },
+      {
+        id: MillieKentner_ID,
+        actor: "Sarah Hagan",
+        firstName: "Millie",
+        lastName: "Kentner"
+      },
+      {
+        id: HarrisTrinsky_ID,
+        actor: "Stephen Lea Sheppard",
+        firstName: "Harris",
+        lastName: "Trinsky"
+      },
+      {
+        id: GordonCrisp_ID,
+        actor: "Jerry Messing",
+        firstName: "Gordon",
+        lastName: "Crisp"
+      },
+      {
+        id: AlanWhite_ID,
+        actor: "Chauncey Leopardi",
+        firstName: "Alan",
+        lastName: "White"
+      },
+      {
+        id: VickiAppleby_ID,
+        actor: "JoAnna Garcia",
+        firstName: "Vicki",
+        lastName: "Appleby"
+      },
+      {
+        id: MaureenSampson_ID,
+        actor: "Kayla Ewell",
+        firstName: "Maureen",
+        lastName: "Sampson"
+      },
+      {
+        id: ToddSchellinger_ID,
+        actor: "Riley Smith",
+        firstName: "Todd",
+        lastName: "Schellinger"
+      },
+      {
+        id: AmyAndrews_ID,
+        actor: "Jessica Campbell",
+        firstName: "Amy",
+        lastName: "Andrews"
+      },
+      {
+        id: HectorLacovara_ID,
+        actor: "Trace Beaulieu",
+        firstName: "Hector",
+        lastName: "Lacovara"
+      },
+      {
+        id: CookieKelly_ID,
+        actor: "Ann Dowd",
+        firstName: "Cookie",
+        lastName: Kelly_Name
+      },
+      {
+        id: MrAndopolis_ID,
+        actor: "Kevin Tighe",
+        firstName: "Mr.",
+        lastName: "Andopolis"
+      },
+      {
+        id: VicSchweiber_ID,
+        actor: "Sam McMurray",
+        firstName: "Vic",
+        lastName: "Schweiber"
+      },
+      {
+        id: LydiaSchweiber_ID,
+        actor: "Amy Aquino",
+        firstName: "Lydia",
+        lastName: "Schweiber"
+      },
+      {
+        id: GloriaHaverchuck_ID,
+        actor: "Claudia Christian",
+        firstName: "Gloria",
+        lastName: "Haverchuck"
+      },
+      {
+        id: Eli_ID,
+        actor: "Ben Foster",
+        firstName: Eli_Name,
+      },
+      {
+        id: Sara_ID,
+        actor: "Lizzy Caplan",
+        firstName: Sara_Name,
+      },
+      {
+        id: Sean_ID,
+        actor: "Shaun Weiss",
+        firstName: "Sean",
+      },
+      {
+        id: Joel_ID,
+        actor: "Joel Hodgson",
+        firstName: "Joel",
+      },
+    ],
+    seasons: [
+      { 
         id: "freaks-and-geeks-season-1",
         seasonNumber: 1,
         premiereDate:  "September 25, 1999" ,
@@ -24376,13 +25457,189 @@ tags: ["Drama", "Sports", "Teen drama"],
         posterUrl:
           toImage("https://image.tmdb.org/t/p/original/b099jmImbcYkcVLCpqkWN3PSjvw.jpg", "Poster image"),
         episodeCount: 18,
-        episodeBreakdown: [],
-    soundtrack: [
-      {
-        id: "freaks-and-geeks-soundtrack",
-        noImage: true,
-        noSeason: 1,
-      }
+        episodeBreakdown: [
+          {
+            id: generateId(fng_Title + " " + "Pilot"),
+            seasonNumber: 1,
+            episodeNumber: 1,
+            episodeTitle: "Pilot",
+            plot: "A group of high school students in 1980 faces various social struggles. High school junior Lindsay Weir rebels by hanging out with a crowd of \"freaks\", including charismatic burnout Daniel Desario, the mild-mannered Nick, and the sarcastic and wise-cracking Ken. Lindsay's affiliation with this gang of freaks and her quitting the mathletes worries her parents, Harold and Jean, as well as her former best friend Millie. Lindsay's brother, freshman Sam Weir, struggles to find the courage not only to confront his and his friends' bully Alan, who labels Sam's friends as \"geeks\", but also to ask cheerleader Cindy Sanders to the homecoming dance. Lindsay attempts to stop the bullying of a special education student, Eli, which goes terribly wrong and ends in him being injured. Lindsay reveals to Sam that her struggles started after the recent passing of their grandmother, causing her to question the accepted norms of religion and social structure.",
+            director: "Jake Kasdan",
+            writtenBy: "Paul Feig",
+            releaseDate: "September 25, 1999",
+          },
+          {
+            id: generateId(fng_Title + " " + "Beers and Weirs"),
+            seasonNumber: 1,
+            episodeNumber: 2,
+            episodeTitle: "Beers and Weirs",
+            plot: "When the Weir parents go out of town for the weekend, Lindsay's new friends suggest she throw a party. Lindsay hesitantly agrees in the hopes of impressing Daniel, who has broken up with his girlfriend Kim. She asks Sam not to tell their parents; he agrees, though an anti-alcohol assembly held at school causes him to hesitate over the thought of serving beer at the party. When Sam discusses the matter with his close friends Bill and Neal, Bill suggests that they switch the real beer with non-alcoholic beer. Despite the fake beer, the rowdy teenagers begin to think they are drunk. While Neal and Sam patrol the party, Bill gets drunk off of the real beer while watching television in Sam's room. Lindsay finds herself having a terrible time when she sees that Daniel is back with Kim. Nick comforts Lindsay, but she brushes him off when he tries to make a move on her.",
+            director: "Jake Kasdan",
+            writtenBy: "J. Elvis Weinstein & Judd Apatow",
+            releaseDate: "October 2, 1999",
+          },
+          {
+            id: generateId(fng_Title + " " + "Tricks and Treats"),
+            seasonNumber: 1,
+            episodeNumber: 3,
+            episodeTitle: "Tricks and Treats",
+            plot: "Halloween approaches and Sam persuades Bill and Neal to go trick-or-treating with him. The neighborhood reacts awkwardly to Sam and his friends, believing they are too old to be trick-or-treating, and things only become worse when Alan picks a fight with the geeks. Lindsay agrees to stay home and hand out homemade cookies with her mom on Halloween night, although the cookies are rejected by multiple parents due to fears of contamination. When Lindsay gets an invite to go cruise around town with Nick, Daniel, Ken and Kim, she ditches her mom to hang out with them, much to Jean's dismay. Lindsay enjoys her first taste of vandalism with the freak gang, but she accidentally takes things too far when she pelts Sam with eggs as he walks home.",
+            director: "Bryan Gordon",
+            writtenBy: "Paul Feig",
+            releaseDate: "October 30, 1999",
+          },
+          {
+            id: generateId(fng_Title + " " + "Kim Kelly Is My Friend"),
+            seasonNumber: 1,
+            episodeNumber: 4,
+            episodeTitle: "Kim Kelly Is My Friend",
+            plot: "Kim's friend, Karen, bullies Sam by writing \"Pygmy Geek\" on his locker; Sam is blamed for the incident and is assigned to write a 500-word essay about vandalism in school. Sam does not take kindly to Karen's label and finds himself in an argument with Neal over who is geekier. Kim, who has been openly hostile towards Lindsay, suddenly befriends Lindsay and invites her to dinner. When Lindsay questions her intentions, Kim explains that she needs to introduce a nice friend to her parents, so they will stop hassling her to sell her AMC Gremlin, which she inherited from her now-deceased aunt. After Lindsay finds out what an abusive home Kim is living in, the two flee the scene in Kim's car. When Lindsay suggests that Kim lie low at the Weir house, the Weirs find themselves in for a long night as Daniel arrives to attempt to make amends.",
+            director: "Lesli Linka Glatter",
+            writtenBy: "Mike White",
+            releaseDate: "September 5, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "Tests and Breasts"),
+            seasonNumber: 1,
+            episodeNumber: 5,
+            episodeTitle: "Tests and Breasts",
+            plot: "Daniel's Algebra teacher, Mr. Kowchevski, threatens to force him to repeat the class if he does not pass an upcoming test. Lindsay offers to help Daniel study, but Daniel would much rather cheat. After Mr. Kowchevski dismisses Daniel as a loser who will never amount to anything, a furious Lindsay agrees to help Daniel cheat by giving him the answers of a stolen test. Sam begins sex education class with Coach Fredericks but is mystified by a dirty joke told by two athletes. Daniel tries to help Sam understand by giving him a pornographic film, but this only deepens his confusion. Eventually, Coach Fredericks, off the record, helps Sam understand the situation better, including why the joke is funny. Lindsay and Daniel are accused of cheating and called before a disciplinary committee consisting of Mr. Rosso and Mr. Kowchevski, during which Daniel makes an impassioned plea about being pigeonholed as a dumb kid. Realizing that it is the same speech he used to motivate her, Lindsay bursts into laughter.",
+            director: "Ken Kwapis",
+            writtenBy: "Bob Nickman",
+            releaseDate: "November 6, 1999",
+          },
+          {
+            id: generateId(fng_Title + " " + "I'm with the Band"),
+            seasonNumber: 1,
+            episodeNumber: 6,
+            episodeTitle: "I'm with the Band",
+            plot: "Nick realizes that if he does not make a career out of being a drummer, his father is going to make him join the Army. Lindsay attempts to remedy this first by pressuring the band – consisting of Nick on drums, Daniel on guitar, Ken on vocals and Sean on bass – to practice more, which results in the band breaking up when Nick demands they take it more seriously. Lindsay then gets Nick an audition for the band Dimension. However, the audition goes miserably, and Nick is depressed over the fact that his drumming is not going to save him from joining the Army. Lindsay kisses him to cheer him up. Meanwhile, when the physical education department at McKinley mandates that all students must shower after class, Sam avoids the shower at all costs, afraid to be naked in front of his peers. This leads to Alan locking him out of the gym with no clothes on, resulting in Sam streaking involuntarily in front of the entire school.",
+            director: "Judd Apatow",
+            writtenBy: "Gabe Sachs & Jeff Judah",
+            releaseDate: "November 13, 1999",
+          },
+          {
+            id: generateId(fng_Title + " " + "Carded and Discarded"),
+            seasonNumber: 1,
+            episodeNumber: 7,
+            episodeTitle: "Carded and Discarded",
+            plot: "Sam, Neal and Bill befriend Maureen, a very pretty and friendly new transfer student at McKinley. When the popular crowd shows interest in her, the geeks take Maureen out on a night of all-you-can-eat dining in an attempt to keep from losing her. Harold and Jean struggle to spend time with their kids; Harold tries to force the family to spend quality time together, but Jean ultimately convinces him to let their kids be more independent. Lindsay and the freaks try to buy fake IDs from Millie's brother to see the band Feedback perform at a local bar. However, after they go through the trouble of getting their IDs and going into the bar, the group is stunned to find out who the hot local band's lead singer is: Mr. Rosso.",
+            director: "Judd Apatow",
+            writtenBy: "Judd Apatow & Paul Feig",
+            releaseDate: "January 10, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "Girlfriends and Boyfriends"),
+            seasonNumber: 1,
+            episodeNumber: 8,
+            episodeTitle: "Girlfriends and Boyfriends",
+            plot: "Nick begins making more aggressive advances toward Lindsay, most of which end up making her feel more disturbed than lovestruck. Lindsay also discovers that everyone, even her parents, assume she is going to have sex with Nick, although Lindsay is unsure of what she herself wants to do. Nick invites Lindsay over to his house and professes his love for her with a performance of Styx's \"Lady\", leaving Lindsay more bewildered. Tension is created between Sam and Bill when Bill is paired with Cindy as a science partner. Sam is able to spend more time with Cindy by joining her in the yearbook club, and the two bond. However, Cindy confesses to Sam her crush on Todd Schellinger, the school's star basketball player, and thanks Sam for his brotherly friendship. Although disappointed, Sam continues to stand by Cindy when Todd finally asks her out.",
+            director: "Lesli Linka Glatter",
+            writtenBy: "Patty Lin & Paul Feig",
+            releaseDate: "January 17, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "We've Got Spirit"),
+            seasonNumber: 1,
+            episodeNumber: 9,
+            episodeTitle: "We've Got Spirit",
+            plot: "Sam, hoping to become closer to Cindy, becomes the McKinley basketball team's new mascot after the former mascot breaks his arm. Instead of winning Cindy's heart, however, Sam increasingly becomes frustrated with her apparent desire to be nothing more than friends, as well as her and Todd's relationship. After witnessing them kiss, he eventually becomes so fed up that he allows Neal be the mascot during a basketball game. However, Neal is much more interested in getting laughs than following orders from Vicki, the bossy head cheerleader, and ends up ruining the act. Lindsay feels smothered by Nick and tries to figure out the best way to break up with him. She confides in her mother, who inadvertently breaks the news to Nick. The freaks, meanwhile, have a sudden interest in sports and school spirit after they get beaten up by a gang of McKinley's rivals at Lincoln.",
+            director: "Danny Leiner",
+            writtenBy: "Mike White",
+            releaseDate: "January 24, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "The Diary"),
+            seasonNumber: 1,
+            episodeNumber: 10,
+            episodeTitle: "The Diary",
+            plot: "Lindsay's parents fear that her new friends are having a negative effect on her, and they prevent her from hanging out with Kim. They read Lindsay's diary at the persuasion of Kim's mother, but are stunned when reading Lindsay's thoughts on the dynamic of her parents' relationship. Bill is tired of being confined to deep right field during PE baseball games and always being the last one picked. He is constantly embarrassed by Coach Fredericks in front of his classmates and is convinced he could be a great athlete if he were simply given a chance. Instead of confronting Coach Fredricks with this dilemma directly, Bill makes two prank phone calls to him, one of which consists entirely of insults. While Fredericks is reasonably angered by the prank calls, he listens to Bill's concerns and gives him a chance to shine by appointing him captain the next softball game, during which time the geeks play with reasonable facility.",
+            director: "Ken Olin",
+            writtenBy: "Story by: Judd Apatow & Rebecca Kirshner; Teleplay by: Rebecca Kirshner",
+            releaseDate: "January 31, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "Looks and Books"),
+            seasonNumber: 1,
+            episodeNumber: 11,
+            episodeTitle: "Looks and Books",
+            plot: "After Lindsay crashes the Weir family car while trying to help the freaks' band pick up gear for a gig, her parents indefinitely ground her and forbid her from seeing the freaks again. Shaken by the experience, Lindsay happily abides and tries to re-associate herself with her old friends, including Millie. In the process, she rejoins the mathletes team and reveals her competitive side, inadvertently impressing the freaks with her mental prowess. Meanwhile, after a new hairstyle does not impress Cindy, Sam decides to dress more attractively, buying a powder-blue disco jumpsuit. The attire only attracts negative attention toward him, and Mr. Rosso talks to him about the inner nature of confidence. After the freaks discuss their plans after high school, Daniel grows self-conscious upon realizing he does not have any future aspirations. Lindsay ultimately leaves the mathletes again, realizing that she has grown beyond them.",
+            director: "Ken Kwapis",
+            writtenBy: "Paul Feig",
+            releaseDate: "February 7, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "The Garage Door"),
+            seasonNumber: 1,
+            episodeNumber: 12,
+            episodeTitle: "The Garage Door",
+            plot: "Sam and Bill both admire Neal's father until Sam, at the mall with his mother, sees Mr. Schweiber hugging a strange woman. Mr. Schweiber tries to downplay the entire thing, claiming he is trying to buy Neal an Atari; Sam, fearing that Mr. Schweiber may be cheating on his wife, tells Bill and then Neal. Soon after, Neal finds an unfamiliar garage door remote control in his father's car. The geeks start hunting around the neighborhood on their bicycles, clicking the remote to find what house it belongs to. Meanwhile, Ken reveals his crush on \"Tuba Girl\", a girl named Amy who plays the sousaphone in McKinley's marching band. The freaks, along with Amy, go to the local laser dome to see a laser show, where Ken and Amy kiss. Sam and Bill return home due to the late hour; Neal, alone, finds a garage door opening in response to the remote control with his father's car parked within.",
+            director: "Bryan Gordon",
+            writtenBy: "Gabe Sachs & Jeff Judah & Patty Lin",
+            releaseDate: "March 13, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "Chokin' and Tokin'"),
+            seasonNumber: 1,
+            episodeNumber: 13,
+            episodeTitle: "Chokin' and Tokin'",
+            plot: "At Nick's suggestion, Lindsay smokes marijuana for the first time. Moments later, Harold reminds her that she had promised to babysit for their neighbors that night. Afraid to babysit by herself, Lindsay pleads Millie to babysit with her. Millie not only takes care of the child they are babysitting, but also takes care of Lindsay while she anxiously deals with the effects of smoking pot. After Bill reveals he is deathly allergic to peanuts, Alan believes Bill is lying and secretly puts peanuts into Bill's sandwich. Bill is rushed to the hospital after eating one bite of the sandwich. Alan visits a seemingly-unconscious Bill at the hospital and profusely apologizes; it is revealed that Alan shared similar interests with the geeks, but harbored resentment towards them for rejecting him in his efforts to befriend them when they were younger. Later revealing that he was conscious, a grateful Bill invites Alan to join them at a sci-fi convention. Alan nearly accepts, but cannot bring himself to join along.",
+            director: "Miguel Arteta",
+            writtenBy: "Judd Apatow",
+            releaseDate: "March 20, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "Dead Dogs and Gym Teachers"),
+            seasonNumber: 1,
+            episodeNumber: 14,
+            episodeTitle: "Dead Dogs and Gym Teachers",
+            plot: "Lindsay and Kim accidentally run over Millie's dog one night. Lindsay wants to come clean to Millie, but Kim advises against confessing and instead strikes up a friendship with Millie, bonding over the loss of her own dog years ago. Grieving, Millie begins to rebel and accepts Kim's invitation to join the freaks in watching The Who live in concert. However, Kim confesses to running over Millie's dog when Millie is about to drink her first beer, after which Millie returns to her former personality. In an attempt to win back Lindsay, Nick teaches himself to play guitar and writes a love ballad, but Ken prevents him at the last minute from playing it in front of Lindsay. Bill is devastated to hear that his mother has been dating Coach Fredericks after they met during Bill's allergic reaction. He is initially unwilling to accept the relationship, so Coach Fredericks attempts to win him over by taking the geeks go-karting. This backfires when Coach Fredericks accidentally causes Bill to crash, but he later gives a heartfelt speech proclaiming his genuine love and care for Bill's mother. The two of them later bond over television.",
+            director: "Judd Apatow",
+            writtenBy: "Judd Apatow & Bob Nickman",
+            releaseDate: "October 10, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "Noshing and Moshing"),
+            seasonNumber: 1,
+            episodeNumber: 15,
+            episodeTitle: "Noshing and Moshing",
+            plot: "While trying to escape his problems with his parents and Kim, Daniel becomes attracted to Jenna Zank, a dropout from McKinley who is into the punk scene. To try to impress her, Daniel changes his appearance and meets her at a punk show. After seeing Jenna kiss somebody else, Daniel leaves and reconciles with Kim. Neal loses interest in schoolwork and instead focuses on his new ventriloquism act, and is resistant when Sam and Bill try to get to him to admit that this is a way to cope with his father's infidelity. He confesses the matter to his older brother Barry, who has come home from college to attend the Schweibers' annual party for their father's dentistry clients; Barry counsels him to keep it a secret. At the party, Lindsay flees with Barry and the two kiss, which Neal witnesses. Further enraged by this, Neal is forced to perform his act and makes unkind jokes about his father. Neal, confronted by his mother afterwards, tearfully tells her about the affair. Mrs. Schweiber admits that she knows, and that she and her husband are \"working on it\".",
+            director: "Jake Kasdan",
+            writtenBy: "J. Elvis Weinstein",
+            releaseDate: "October 17, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "Smooching and Mooching"),
+            seasonNumber: 1,
+            episodeNumber: 16,
+            episodeTitle: "Smooching and Mooching",
+            plot: "Nick's father gets rid of Nick's prized drum kit due to his unsatisfactory report card. Angered, Nick leaves his father's house and finagles an invitation to stay with the Weirs indefinitely. Harold encourages not only Nick's love of drumming, but that he apply himself more aggressively, offering him a part-time job and paying for his first drum lesson. Lindsay, though pleased to see Nick flourishing, is upset to see her parents bonding with him more easily than they do with her; Harold explains that Lindsay does not need anywhere near the help Nick does. After breaking up with Todd, Cindy confides to Bill that she has a crush on Sam, communicating through him that she would like Sam to invite her to a party. At the party, the geeks join in playing spin the bottle; Neal only succeeds at landing on Bill, whereas Bill's spins land three times on Vicki. Though initially repulsed by his appearance, the two bond over Bill's confidence, and end up kissing. Sam, who retreats to a spare bedroom with Cindy, meets the same fate.",
+            director: "Jake Kasdan",
+            writtenBy: "Steve Bannos",
+            releaseDate: "July 8, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "The Little Things"),
+            seasonNumber: 1,
+            episodeNumber: 17,
+            episodeTitle: "The Little Things",
+            plot: "Ken begins to question his sexuality when Amy reveals to him that she was born an intersex woman; his over-analysis of his relationship with her leads him to the conclusion that he has to break up with her. Sam is having a terrible time dating Cindy, who reveals herself to be demanding, rude, and egotistical, and his time with her limits his interactions with Neal and Bill. Sam and Ken cross paths in the restroom at school, and Sam makes Ken realize that he enjoys his relationship with Amy, which Sam cannot claim about Cindy. Ken finds Amy and reaffirms his care for her, while Sam solemnly breaks up with Cindy. Meanwhile, Vice President George Bush visits the school. Mr. Rosso chooses Lindsay to ask the first question during a meet-and-greet assembly, but Bush's people censor her proposed question and request she ask about his favorite restaurant instead. Lindsay defies orders and asks him a third question: why he is scared to have an honest discourse with high-school students.",
+            director: "Jake Kasdan",
+            writtenBy: "Story by: Jon Kasdan & Judd Apatow & Mike White; Teleplay by: Jon Kasdan",
+            releaseDate: "July 8, 2000",
+          },
+          {
+            id: generateId(fng_Title + " " + "Discos and Dragons"),
+            seasonNumber: 1,
+            episodeNumber: 18,
+            episodeTitle: "Discos and Dragons",
+            plot: "By chance, Lindsay and the freaks find out that Nick has been dating Sara and she has been teaching him to dance for an upcoming disco competition. Daniel, afraid of failing another test, is caught trying to pull the fire alarm. As punishment, he is forced to join the Audio/Visual club – a group whose membership consists solely of the geeks. They respond to his presence coldly at first, but they later invite him to a game of Dungeons & Dragons, where he excels. Lindsay, as a result of outstanding grades, receives an invitation to an academic summit at the University of Michigan taking place for two weeks during the summer. Confessing the pressure to Mr. Rosso, she is gifted his copy of the Grateful Dead's American Beauty, and she bonds with the music. Lindsay later pretends to leave for Ann Arbor on a bus but disembarks at the next stop where she and Kim meet up with two Deadhead classmates. The episode, and the series, ends as the four leave for a series of Grateful Dead concerts in Colorado.",
+            director: "Paul Feig",
+            writtenBy: "Paul Feig",
+            releaseDate: "July 8, 2000",
+          },
+        ],
+      },
     ],
     themeSong: ["'Bad Reputation' by Joan Jett"],
     creator: ["Paul Feig"],
@@ -24403,8 +25660,449 @@ tags: ["Drama", "Sports", "Teen drama"],
     prodLocation: ["Santa Clarita, California"],
     prodCompanies: ["Apatow Productions", "DreamWorks Television"],
     network: ["NBC"],
-  },
-  ]
+    episodeBreakdown: [
+    ],
+    soundtrack: [
+      {
+        id: "freaks-and-geeks-soundtrack",
+        type: "soundtrack",
+        noImage: true,
+        noSeason: 1,
+        songs: [
+          {
+            episodeTitle: pilotLabel,
+            song: [
+              {
+                id: generateId("Runnin' With the Devil Van Halen"),
+                title: "Runnin' With the Devil",
+                artist: "Van Halen"
+              },
+              {
+                id: generateId("Bad Reputation Joan Jett"),
+                title: "Bad Reputation",
+                artist: "Joan Jett"
+              },
+              {
+                id: generateId("I'm Alright Kenny Loggins"),
+                title: "I'm Alright",
+                artist: "Kenny Loggins"
+              },
+              {
+                id: generateId("Renegade Styx"),
+                title: "Renegade",
+                artist: "Styx"
+              },
+              {
+                id: generateId("Come Sail Away Styx"),
+                title: "Come Sail Away",
+                artist: "Styx"
+              },
+            ],
+          },
+          {
+            episodeTitle: "Beers and Weirs",
+            song: [
+              {
+                id: generateId("Jesus Is Just Alright With Me Sarah Hagan and Jason Segel"),
+                title: "Jesus Is Just Alright With Me",
+                artist: "Sarah Hagan and Jason Segel"
+              },
+              {
+                id: generateId("Bad Reputation Joan Jett"),
+                title: "Bad Reputation",
+                artist: "Joan Jett"
+              },
+              {
+                id: generateId("Do You Love Me? KISS"),
+                title: "Do You Love Me?",
+                artist: "KISS"
+              },
+              {
+                id: generateId("Hush Deep Purple"),
+                title: "Hush",
+                artist: "Deep Purple"
+              },
+              {
+                id: generateId("Rock and Roll, Hoochie Koo Rick Derringer"),
+                title: "Rock and Roll, Hoochie Koo",
+                artist: "Rick Derringer"
+              },
+              {
+                id: generateId("No One to Depend On Santana"),
+                title: "No One to Depend On",
+                artist: "Santana"
+              },
+              {
+                id: generateId("Ain't Talkin' 'Bout Love Van Halen"),
+                title: "Ain't Talkin' 'Bout Love",
+                artist: "Van Halen"
+              },
+              {
+                id: generateId("Maybe Janis Joplin"),
+                title: "Maybe",
+                artist: "Janis Joplin"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Tricks and Treats",
+            song: [
+              {
+                id: generateId("Monster Mash Becky Ann Baker and John Francis Daley"),
+                title: "Monster Mash",
+                artist: "Becky Ann Baker and John Francis Daley"
+              },
+              {
+                id: generateId("Bad Reputation Joan Jett"),
+                title: "Bad Reputation",
+                artist: "Joan Jett"
+              },
+              {
+                id: generateId("Gonna Raise Hell Cheap Trick"),
+                title: "Gonna Raise Hell",
+                artist: "Cheap Trick"
+              },
+              {
+                id: generateId("Roller April Wine"),
+                title: "Roller",
+                artist: "April Wine"
+              },
+              {
+                id: generateId("Free-for-All Ted Nugent"),
+                title: "Free-for-All",
+                artist: "Ted Nugent"
+              },
+            ]
+          },
+          { 
+            episodeTitle: "Kim Kelly Is My Friend",
+            song: [
+               {
+                 id: generateId("Jamie's Cryin' Van Halen"),
+                 title: "Jamie's Cryin'",
+                 artist: "Van Halen"
+               },
+               {
+                 id: generateId("Bad Reputation Joan Jett"),
+                 title: "Bad Reputation",
+                 artist: "Joan Jett"
+               },
+               {
+                 id: generateId("Ice Cream Man Van Halen"),
+                 title: "Ice Cream Man",
+                 artist: "Van Halen"
+               },
+               {
+                 id: generateId("King Tut Steve Martin"),
+                 title: "King Tut",
+                 artist: "Steve Martin"
+               },
+               {
+                 id: generateId("Reminiscing Little River Band"),
+                 title: "Reminiscing",
+                 artist: "Little River Band"
+               },
+            ],
+          },
+          {
+            episodeTitle: "Tests and Breasts",
+            song: [
+              {
+                id: generateId("Takin' Care of Business Bachman-Turner Overdrive"),
+                title: "Takin' Care of Business",
+                artist: "Bachman-Turner Overdrive"
+              },
+              {
+                id: generateId("Takin' Care of Business Bachman-Turner Overdrive"),
+                title: "Takin' Care of Business",
+                artist: "Bachman-Turner Overdrive"
+              },
+              {
+                id: generateId("Bad Reputation Joan Jett"),
+                title: "Bad Reputation",
+                artist: "Joan Jett"
+              },
+              {
+                id: generateId("Bad Reputation Joan Jett"),
+                title: "Bad Reputation",
+                artist: "Joan Jett"
+              },
+              {
+                id: generateId("Superfly Curtis Mayfield"),
+                title: "Superfly",
+                artist: "Curtis Mayfield"
+              },
+              {
+                id: generateId("Superfly Curtis Mayfield"),
+                title: "Superfly",
+                artist: "Curtis Mayfield"
+              },
+              {
+                id: generateId("Love's Theme The Love Unlimited Orchestra"),
+                title: "Love's Theme",
+                artist: "The Love Unlimited Orchestra"
+              },
+              {
+                id: generateId("Love's Theme The Love Unlimited Orchestra"),
+                title: "Love's Theme",
+                artist: "The Love Unlimited Orchestra"
+              },
+              {
+                id: generateId("Little Dreamer Van Halen"),
+                title: "Little Dreamer",
+                artist: "Van Halen"
+              },
+              {
+                id: generateId("Little Dreamer Van Halen"),
+                title: "Little Dreamer",
+                artist: "Van Halen"
+              },
+              {
+                id: generateId("Debris The Faces"),
+                title: "Debris",
+                artist: "The Faces"
+              },
+              {
+                id: generateId("Debris The Faces"),
+                title: "Debris",
+                artist: "The Faces"
+              },
+            ]
+          },
+          {
+            episodeTitle: "I'm with the Band",
+            song: [
+               {
+                 id: generateId("The Spirit of Radio Jason Segel"),
+                 title: "The Spirit of Radio",
+                 artist: "Jason Segel"
+               },
+               {
+                 id: generateId("Bad Reputation Joan Jett"),
+                 title: "Bad Reputation",
+                 artist: "Joan Jett"
+               },
+               {
+                 id: generateId("Sunshine of Your Love Seth Rogen"),
+                 title: "Sunshine of Your Love",
+                 artist: "Seth Rogen"
+               },
+               {
+                 id: generateId("Crossroads Michael Andrews"),
+                 title: "Crossroads",
+                 artist: "Michael Andrews"
+               },
+               {
+                 id: generateId("One Step Beyond Madness"),
+                 title: "One Step Beyond",
+                 artist: "Madness"
+               },
+               {
+                 id: generateId("White Room Cream"),
+                 title: "White Room",
+                 artist: "Cream"
+               },
+               {
+                 id: generateId("Crossroads Paul Feig, Jason Segel and Demension"),
+                 title: "Crossroads",
+                 artist: "Paul Feig, Jason Segel and Demension"
+               },
+            ] 
+          },
+          {
+            episodeTitle: "Carded and Discarded",
+            song: [
+                 {
+                   id: generateId("I'm Eighteen Dave 'Gruber' Allen"),
+                   title: "I'm Eighteen",
+                   artist: "Dave 'Gruber' Allen"
+                 },
+                 {
+                   id: generateId("Bad Reputation Joan Jett"),
+                   title: "Bad Reputation",
+                   artist: "Joan Jett"
+                 },
+                 {
+                   id: generateId("American Band Dave 'Gruber' Allen and Feedback"),
+                   title: "American Band",
+                   artist: "Dave 'Gruber' Allen and Feedback"
+                 },
+                 {
+                   id: generateId("Rosalinda's Eyes Billy Joel"),
+                   title: "Rosalinda's Eyes",
+                   artist: "Billy Joel"
+                 },
+                 {
+                   id: generateId("Don't Ask Me Why Billy Joel"),
+                   title: "Don't Ask Me Why",
+                   artist: "Billy Joel"
+                 },
+                 {
+                   id: generateId("C'etait toi (You Were the One) Billy Joel"),
+                   title: "C'etait toi (You Were the One)",
+                   artist: "Billy Joel"
+                 },
+            ]
+          },
+          {
+            episodeTitle: "Boyfriends and Girlfriends",
+            song: [
+                 {
+                   id: generateId("Whipping Post The Allman Brothers Band"),
+                   title: "Whipping Post",
+                   artist: "The Allman Brothers Band"
+                 },
+                 {
+                   id: generateId("Bad Reputation Joan Jett"),
+                   title: "Bad Reputation",
+                   artist: "Joan Jett"
+                 },
+                 {
+                   id: generateId("Lovin', Touchin', Squeezin' Journey"),
+                   title: "Lovin', Touchin', Squeezin'",
+                   artist: "Journey"
+                 },
+                 {
+                   id: generateId("Nights in White Satin The Moody Blues"),
+                   title: "Nights in White Satin",
+                   artist: "The Moody Blues"
+                 },
+                 {
+                   id: generateId("Lady Styx"),
+                   title: "Lady",
+                   artist: "Styx"
+                 },
+            ]
+          },
+          {
+            episodeTitle: "We've Got Spirit",
+            song: [             
+              {
+                id: generateId("Bad Reputation Joan Jett"),
+                title: "Bad Reputation",
+                artist: "Joan Jett"
+              },
+              {
+                id: generateId("Dust in the Wind Kansas"),
+                title: "Dust in the Wind",
+                artist: "Kansas"
+              },
+              {
+                id: generateId("How Funky is Your Chicken John Francis Daley, Natasha Melnick, JoAnna Garcia Swisher, and Samm Levine"),
+                title: "How Funky is Your Chicken",
+                artist: "John Francis Daley, Natasha Melnick, JoAnna Garcia Swisher, and Samm Levine"
+              },
+              {
+                id: generateId("Keep Yourself Alive Queen"),
+                title: "Keep Yourself Alive",
+                artist: "Queen"
+              },
+              {
+                id: generateId("Everybody Wants Some!! Van Halen"),
+                title: "Everybody Wants Some!!",
+                artist: "Van Halen"
+              },
+              {
+                id: generateId("Stranglehold Ted Nugent"),
+                title: "Stranglehold",
+                artist: "Ted Nugent"
+              },
+              {
+                id: generateId("The Song is Over The Who"),
+                title: "The Song is Over",
+                artist: "The Who"
+              },
+              {
+                id: generateId("Do You Wanna Touch Me Joan Jett"),
+                title: "Do You Wanna Touch Me",
+                artist: "Joan Jett"
+              },
+              {
+                id: generateId("Hava Nagila Samm Levine"),
+                title: "Hava Nagila",
+                artist: "Samm Levine"
+              },
+              {
+                id: generateId("Hello Susie The Move"),
+                title: "Hello Susie",
+                artist: "The Move"
+              },
+            ]
+          },
+          {
+            episodeTitle: "The Diary",
+            song: [
+              {
+                id: generateId("Bad Reputation Joan Jett"),
+                title: "Bad Reputation",
+                artist: "Joan Jett"
+              },
+              {
+                id: generateId("Journey to the Center of the Mind The Amboy Dukes"),
+                title: "Journey to the Center of the Mind",
+                artist: "The Amboy Dukes"
+              },
+              {
+                id: generateId("No Language in Our Lungs XTC"),
+                title: "No Language in Our Lungs",
+                artist: "XTC"
+              },
+              {
+                id: generateId("It Takes Diff'rent Strokes Alan Thicke"),
+                title: "It Takes Diff'rent Strokes",
+                artist: "Alan Thicke"
+              },
+              {
+                id: generateId("What's Happening!! Henry Mancini"),
+                title: "What's Happening!!",
+                artist: "Henry Mancini"
+              },
+              {
+                id: generateId("Gonna Fly Now (Theme from Rocky) Deetta West and Nelson Pigford"),
+                title: "Gonna Fly Now (Theme from Rocky)",
+                artist: "Deetta West and Nelson Pigford"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Looks and Books",
+            song: [
+              {
+                id: generateId("Bad Reputation Joan Jett"),
+                title: "Bad Reputation",
+                artist: "Joan Jett"
+              },
+              {
+                id: generateId("I'm the Man Joe Jackson"),
+                title: "I'm the Man",
+                artist: "Joe Jackson"
+              },
+              {
+                id: generateId("Look Sharp! Joe Jackson"),
+                title: "Look Sharp!",
+                artist: "Joe Jackson"
+              },
+              {
+                id: generateId("Flamethrower The J. Geils Band"),
+                title: "Flamethrower",
+                artist: "The J. Geils Band"
+              },
+              {
+                id: generateId("Take the Long Way Home Supertramp"),
+                title: "Take the Long Way Home",
+                artist: "Supertramp"
+              },
+            ]
+          }, 
+          // {
+          //   episodeTitle: "The Garage Door",
+          //   song: [
+
+          //   ] 
+          // }
+        ]
+      }
+    ],
   },
   {
     id: "gilmore-girls",
@@ -28463,7 +30161,7 @@ tags: ["drama", "Romance", "lgbtq", "school"],
       },
       {
         id: "ben-hope",
-        firstName: "Ben",
+        firstName: Ben_Name,
         lastName: "Hope",
         imageUrl:
           toImage("https://dnm.nflximg.net/api/v6/BvVbc2Wxr2w6QuoANoSpJKEIWjQ/AAAAQVG6PEnuVfg5MW0ywSqUf2P3Grq4i9-Qvv8B1-hfL15Wm5hazbodGyFbLHw6k7C1ciAv158v3RI7DhszMaJx-5TVgRS-dKvHYyu2aBR3A8O1eDUIvaSBqRxG-RpjT_5ie3XR6r-c9ccHCTiE-pvvjau7tIA.jpg?r=d6e", "Character image"),
@@ -28602,7 +30300,7 @@ tags: ["drama", "netflix", "boarding-school", "Romance"],
       },
       {
         id: "sara-eriksson",
-        firstName: "Sara",
+        firstName: Sara_Name,
         lastName: "Eriksson",
         actor: "Frida Argento",
         imageUrl: toImage("https://pbs.twimg.com/media/F3cZ56YWAAAAyfO.jpg", "Character image"),
@@ -29491,7 +31189,7 @@ tags: ["drama", "netflix", "school", "coming-of-age"],
       },
       {
         id: "ben-gross",
-        firstName: "Ben",
+        firstName: Ben_Name,
         lastName: "Gross",
         actor: "Jaren Lewison",
         imageUrl:
@@ -29856,7 +31554,7 @@ tags: ["drama", "MTV", "School", "Dramedy"],
     mainCharacters: [
       {
         id: "jenna-hamilton",
-        firstName: "Jenna",
+        firstName: Jenna_Name,
         lastName: "Hamilton",
         actor: "Ashley Rickards",
         imageUrl:

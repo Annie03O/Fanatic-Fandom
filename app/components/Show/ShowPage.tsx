@@ -33,14 +33,14 @@ const ShowPage = ({genre}: ShowPageProps) => {
     const seasons = series?.seasons ?? [];
     const season = seasons.find((s) => s.id);
     const movies = series?.movies ?? [];
-    const soundtrack = series?.soundtrack.find((i) => i.id);
+    const soundtrack = series?.soundtrack?.find((i) => i.id);
 
-    if (soundtrack === undefined) return console.error("Soundtrack not found");
-    
 
     // Shows without seasons keep episodes on the series itself; otherwise fall back to the first season.
-    const episodeBreakdownList = series?.episodeBreakdown ?? season?.episodeBreakdown ?? EMPTY_EPISODES;
+    const episodeBreakdownList = season?.episodeBreakdown ?? EMPTY_EPISODES;
     
+
+
     const episodes = useMemo(() => {
       const episodeNumbers = episodeBreakdownList.flatMap((episode) =>
         Array.isArray(episode.episodeNumber)
@@ -50,6 +50,8 @@ const ShowPage = ({genre}: ShowPageProps) => {
       return Array.from(new Set(episodeNumbers)).sort((a, b) => a - b);
     }, [episodeBreakdownList]);
     
+    
+
     const visibleEpisodes = useMemo(() => {
        if (selectedEpisode === null) return episodeBreakdownList;
        return episodeBreakdownList.filter((episode) =>
@@ -193,7 +195,7 @@ const ShowPage = ({genre}: ShowPageProps) => {
                                 `
                               }
                               >
-                            { <SoundtrackBreakDown showSoundtrack={showSoundtrack} songs={series.soundtrack}/>}
+                            { <SoundtrackBreakDown showSoundtrack={showSoundtrack} songs={soundtrack?.songs ?? []}/>}
                         </section>
 
                     </section>

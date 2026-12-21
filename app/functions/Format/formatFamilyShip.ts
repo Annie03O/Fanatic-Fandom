@@ -1,8 +1,9 @@
-import { faL } from "@fortawesome/free-solid-svg-icons";
 import { MiniCharacter, Relationship } from "../../models/types/structure/Relationship";
 
-export function formatFamilyShip(ship: Relationship, gender: "F"  | "M" | "Non-Binary", charater: MiniCharacter) {
+export function formatFamilyShip(ship: Relationship, gender: "F"  | "M" | "Non-Binary", character: MiniCharacter) {
 
+  console.log(character);
+  
   const named = (relation: string) =>
     ship.name ? `${ship.name} (${relation})` : relation;
 
@@ -28,9 +29,9 @@ export function formatFamilyShip(ship: Relationship, gender: "F"  | "M" | "Non-B
         if (ship.half === "Paternal") return named(`Paternal Half-${base}`)
         }
 
-      return ship.older === undefined
+      return ship.older === undefined || character.older === undefined
       ? named(base)
-      : named(`${ship.older ? "Older" : ship.older === false ? "Younger" : ""} ${base}`);
+      : named(`${ship.older === true || character.older === true ? "Older" : ship.older === false || character.older === false ? "Younger" : ""} ${base}`);
     }
     const tof = ship.typeOfFamily;
 
@@ -46,8 +47,8 @@ export function formatFamilyShip(ship: Relationship, gender: "F"  | "M" | "Non-B
         "Child"
 
       const base = 
-        charater.older === true ? parent :
-        charater.older === false ? child :
+        character.older === true ? parent :
+        character.older === false ? child :
         "Parent/Child"
         
       if (!tof) return named(base);
@@ -76,8 +77,8 @@ export function formatFamilyShip(ship: Relationship, gender: "F"  | "M" | "Non-B
         : "Grandchild"
 
       const base =
-        charater.older === true ? grandparent
-        : charater.older === false ? grandchild
+        character.older === true ? grandparent
+        : character.older === false ? grandchild
         : "Grandparent/Grandchild"
 
       // mest specifikt först
@@ -91,7 +92,7 @@ export function formatFamilyShip(ship: Relationship, gender: "F"  | "M" | "Non-B
     }
 
     if (ship.extended === true) {
-      const side = ship.ifExtended === "Maternal" && charater.older === true ? "Maternal" : charater.older === true ? "Paternal" : ""
+      const side = ship.ifExtended === "Maternal" && character.older === true ? "Maternal" : character.older === true ? "Paternal" : ""
       if (ship.family === "Pibling/Nibling") {
         const pibling =
           gender === "F" ? "Aunt" :
@@ -104,8 +105,8 @@ export function formatFamilyShip(ship: Relationship, gender: "F"  | "M" | "Non-B
           "Nibling"
 
         const base = 
-          charater.older === true ? pibling 
-          : charater.older === false ? nibling 
+          character.older === true ? pibling 
+          : character.older === false ? nibling 
           : "Pibling/Nibling"
     
         if (!tof) return named(base);

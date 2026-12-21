@@ -129,6 +129,9 @@ export function convertToCharacterInfobox(show: Show, character: Character) {
 
       if (!miniCharacter) return null;
 
+      
+      
+
       return formatFamilyShip(relationship, relationshipGender, miniCharacter);
     })
     .filter((s): s is string => Boolean(s));
