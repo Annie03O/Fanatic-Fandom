@@ -24291,6 +24291,35 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: LindsayWeir_ID,
         firstName: Lindsay_Name,
         lastName: Weir_Name,
+        personality: "Lindsay is intelligent, thoughtful and restless, someone who questions everything and can't go along with something just because it's expected of her. She's compassionate and has a strong sense of justice, always drawn to outsiders and quick to defend them, though her urge to help can turn into meddling or a slightly condescending need to fix people. She wants to be seen as rebellious, but she's conscientious at heart, and usually ends up racked with guilt when she breaks the rules or hurts someone. She can be moody, self-righteous and dismissive of her family and of old friends like Millie, often without realizing how good she has it. Under the sarcasm and the army jacket, she's uncertain and searching, brave enough to walk away from a life that doesn't fit but not yet sure what she wants instead.",
+        minorRelationships: [
+          {
+            name: "Unnamed",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Grandparent/Grandchild",
+            older: true,
+            dead: true
+          }
+        ],
+        gender: "F",
+        status: "Alive",
+        birthday: "1964",
+        residence: [
+          {
+            place: "Michigan",
+            wasBornHere: true,
+            hasEnded: false,
+          }   
+        ],
+        education: [
+          {
+            place: "William Mckinley High School",
+            started: "1977",
+            hasEnded: true,
+            ended: "1981",
+          }
+        ],
         characterArc: [
           {
             seasonNumber: 1,
@@ -24307,17 +24336,45 @@ tags: ["Drama", "Sports", "Teen drama"],
         imageUrl: toImage("https://m.media-amazon.com/images/M/MV5BZTVmMDVhMzItYjgzMS00ZjU1LTg5OGEtYjhiNDU4OTE0MzdhXkEyXkFqcGc@._V1_.jpg", "Character image"),
         posterUrl:  toImage("https://www.rollingstone.com/wp-content/uploads/2019/05/lindsey-weir-deadhead-freaks-and-geeks.jpg", "Poster image"),
         promo: true,
+        everyEpisode: true,
       },
       {
         id: SamWeir_ID,
         firstName: Sam_Name,
         lastName: Weir_Name,
         actor: "John Francis Daley",
+        personality: "Sam is sweet, earnest and a little timid, a kid who's still attached to childhood while everyone around him seems to be racing out of it. He's easily embarrassed and very aware of being small and young for his age, which makes him anxious about fitting in and sometimes too eager to change himself to impress people. He's a romantic who tends to idealize things, Cindy above all, and is disappointed when reality doesn't match. He's also thoughtful and decent, with a strong sense of right and wrong, and he worries about the people he loves, including Lindsay. He can be naive, and occasionally whiny or judgmental, but he has more backbone than he seems to: when it matters, he's honest with himself and willing to choose what makes him happy over what looks good.",
         minorRelationships: [
           {
             name: MaureenSampson_FullName,
             type: "Romantic",
             romantic: "Crush",
+          },
+          {
+            name: "Unnamed",
+            type: "Family",
+            typeOfFamily: "Biological",
+            family: "Grandparent/Grandchild",
+            older: true,
+            dead: true
+          }
+        ],
+        gender: "M",
+        status: "Alive",
+        birthday: "1966",
+        residence: [
+          {
+            place: "Michigan",
+            wasBornHere: true,
+            hasEnded: false,
+          }   
+        ],
+        education: [
+          {
+            place: "William Mckinley High School",
+            started: "1980",
+            hasEnded: true,
+            ended: "1984",
           }
         ],
         characterArc: [
@@ -24335,11 +24392,37 @@ tags: ["Drama", "Sports", "Teen drama"],
         imageUrl: toImage("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVlEhOAqJfDKg1BgRxZqWLygVZWbClOx5tvM54-E3e63dHKfUaUd8ujdZT-110ehii6vowNrzHViChQonK5m9hxnJj3aKjmhs9vJSLJn0H88ntntg1DfGscjxb1DMqcq_KwMWndQ/w1200-h630-p-k-no-nu/freaks-looks4.jpg", "Character image"),
         posterUrl:  toImage("https://preview.redd.it/ive-never-seen-freaks-and-geeks-before-but-baby-sweets-is-v0-8welnki2vnef1.jpeg?auto=webp&s=9aeedefba8d09e52b1d25fe3da89a7ed3035c788", "Poster image"),
         promo: true,
+        everyEpisode: true,
       },
       {
         id: DanielDesario_ID,
         firstName: Daniel_Name,
         lastName: "Desario",
+        personality: "Daniel is charming, easygoing and effortlessly magnetic, the kind of person others want to follow even when he has no idea where he's going. He knows the effect he has and uses it, talking his way out of trouble and getting people to do things for him, sometimes with real manipulation. He's impulsive and unreliable, avoids responsibility, and can be careless with people's feelings, especially Kim's. Behind the laid-back cool, though, he's deeply insecure about his intelligence and convinced that he's already been written off as a loser, so he often quits or cheats rather than risk trying and failing. He's not mean-spirited, and he can be kind, curious and surprisingly open-minded. He's at his best when he forgets about his image and lets himself enjoy something.",
+        gender: "M",
+        status: "Alive",
+        birthday: "1964",
+        residence: [
+          {
+            place: "Michigan",
+            wasBornHere: true,
+            hasEnded: false,
+          }   
+        ],
+        education: [
+          {
+            place: "William Mckinley High School",
+            started: "1977",
+            hasEnded: true,
+            ended: "1981",
+          }
+        ],
+        occupation: [
+          {
+            title: "Guitarist in the Creation",
+            hasEnded: false
+          }
+        ],
         characterArc: [
           {
             seasonNumber: 1,
@@ -24389,11 +24472,31 @@ tags: ["Drama", "Sports", "Teen drama"],
         imageUrl: toImage("https://pbs.twimg.com/media/CMBn7ZkWsAAIstT.jpg", "Character image"),
         posterUrl: toImage("https://i.pinimg.com/736x/10/2a/fe/102afe8b7ac03cb144244226c77f56a8.jpg", "Poster image"),
         promo: true,
+        everyEpisode: true,
       },
       {
         id: NealSchweiber_ID,
         firstName: "Neal",
         lastName: "Schweiber",
+        personality: "Neal is talkative, theatrical and full of bravado, a born performer who treats every conversation as a chance to do a bit. He sees himself as witty, worldly and irresistible to women, and hands out advice with a confidence his experience doesn't remotely support. He can be a know-it-all, a little vain and quick to needle his friends, but he's also smart, truly funny and enthusiastic about the things he loves, especially classic comedy and science fiction. Much of that swagger covers insecurity and a strong need to be admired. He feels things more deeply than he likes to show, and when he's hurt, his jokes turn sharper and more bitter. Beneath the showmanship, he's a sensitive kid who cares a great deal about his family and friends.",
+        gender: "M",
+        status: "Alive",
+        birthday: "1966",
+        residence: [
+          {
+            place: "Michigan",
+            wasBornHere: true,
+            hasEnded: false,
+          }   
+        ],
+        education: [
+          {
+            place: "William Mckinley High School",
+            started: "1977",
+            hasEnded: true,
+            ended: "1981",
+          }
+        ],
         characterArc: [
           {
             seasonNumber: 1,
@@ -24439,11 +24542,37 @@ tags: ["Drama", "Sports", "Teen drama"],
         imageUrl: toImage("https://pagesix.com/wp-content/uploads/sites/3/2019/09/tsdfran_ec023.jpg?quality=75&strip=all&w=1200", "Character image"),
         posterUrl:  toImage("https://static.wikia.nocookie.net/freaksandgeeks/images/a/a0/Neal-Schweiber-imdb-62.jpg/revision/latest?cb=20150130071809", "Poster image"),
         promo: true,
+        everyEpisode: true,
       },
       {
         id: KenMiller_ID,
         firstName: "Ken",
         lastName: Miller_Name,
+        gender: "M",
+        status: "Alive",
+        birthday: "1964",
+        residence: [
+          {
+            place: "Michigan",
+            wasBornHere: true,
+            hasEnded: false,
+          }   
+        ],
+        education: [
+          {
+            place: "William Mckinley High School",
+            started: "1977",
+            hasEnded: true,
+            ended: "1981",
+          }
+        ],
+        occupation: [
+          {
+            title: "Singer in Creation",
+            hasEnded: false,
+          }
+        ],
+        personality: "Ken is dry, sarcastic and perpetually unimpressed, the one in the group who hangs back and then punctures the moment with a perfectly timed insult. He's cynical about nearly everything, including school, disco and his friends' big dreams, and his jokes can be harsh, sometimes landing on people who don't deserve them. He acts as if he doesn't care, but that's largely a way of keeping people at a distance, and he tends to deflect with humor when things get personal. When someone does get past it, as Amy does, he turns out to be sincere, awkward and unexpectedly tender. He can be immature and doesn't always react well at first, but he's capable of honest self-reflection and of admitting when he's gotten something wrong.",
         characterArc: [
           {
             seasonNumber: 1,
@@ -24464,6 +24593,31 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: NickAndopolis_ID,
         firstName: Nick_Name,
         lastName: "Andopolis",
+        gender: "M",
+        status: "Alive",
+        birthday: "1964",
+        residence: [
+          {
+            place: "Michigan",
+            wasBornHere: true,
+            hasEnded: false,
+          }   
+        ],
+        education: [
+          {
+            place: "William Mckinley High School",
+            started: "1977",
+            hasEnded: true,
+            ended: "1981",
+          }
+        ],
+        occupation: [
+          {
+            title: "Drummer in Creation",
+            hasEnded: false,
+          }
+        ],
+        personality: "Nick is sweet, earnest and intensely emotional, a romantic who throws himself completely into whatever he loves, whether that's drumming, a girl or, eventually, disco. He's friendly and affectionate, with a goofy enthusiasm that makes him easy to like, and he's much more open about his feelings than the other freaks. That openness can tip into neediness: he falls hard, moves too fast, and struggles to notice or accept when someone doesn't feel the same way. He's a dreamer who often mistakes passion for ability, and he tends to drift or lean on pot when things get difficult. Beneath it all is a deep hunger for approval, shaped by a harsh father, and he does best around people who are both kind to him and willing to expect something of him.",
         characterArc: [
           {
             seasonNumber: 1,
@@ -24488,11 +24642,37 @@ tags: ["Drama", "Sports", "Teen drama"],
         imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThvK4DykQBENgbPhBPh-deR-XoMyyKfJCzuQ-kZGmlMzAb9fcu1dipLeqL&s=10", "Character image"),
         posterUrl: toImage("https://preview.redd.it/who-do-i-look-like-i-always-wondered-v0-wf8z2texjz7f1.jpeg?width=426&format=pjpg&auto=webp&s=604d14661f58f4ad4264905c008401c30d4b6f20", "Poster image"),
         promo: true,
+        everyEpisode: true,
       },
       {
         id: BillHaverchuck_ID,
         firstName: "Bill",
         lastName: "Haverchuck",
+        personality: "Bill is gentle, eccentric and wonderfully unselfconscious, with a slow, deadpan way of speaking that makes it hard to tell whether he's joking. He can seem spacey, but he's more perceptive than people expect, and often cuts straight to the truth with a simple, blunt remark. He loves TV, comedy and food, and enjoys them wholeheartedly without worrying about whether they're cool. He's sensitive, and feels loneliness and humiliation deeply, but he rarely turns bitter, and has a stubborn streak that comes out when something strikes him as unfair. He's also a loyal and honest friend, happy to call out Sam or Neal when they're being ridiculous. More than almost anyone else on the show, he's comfortable being exactly who he is.",
+        gender: "M",
+        status: "Alive",
+        birthday: "1966",
+        residence: [
+          {
+            place: "Michigan",
+            wasBornHere: true,
+            hasEnded: false,
+          }   
+        ],
+        education: [
+          {
+            place: "William Mckinley High School",
+            started: "1979",
+            hasEnded: true,
+            ended: "1983",
+          }
+        ],
+        occupation: [
+          {
+            title: "Singer in Creation",
+            hasEnded: false,
+          }
+        ],
         characterArc: [
           {
             seasonNumber: 1,
@@ -24532,12 +24712,16 @@ tags: ["Drama", "Sports", "Teen drama"],
         imageUrl: toImage("https://preview.redd.it/this-is-one-of-the-best-characters-in-television-history-v0-qeq42pg6yapb1.jpg?auto=webp&s=c5a63dde16125d1ef59fe0fa04a152db8cde5e13", "Character image"),
         posterUrl:  toImage("https://static.wikia.nocookie.net/freaksandgeeks/images/6/6d/Bill-Haverchuck-imdb-61.jpg/revision/latest?cb=20150128065541", "Poster image"),
         promo: true,
+        everyEpisode: true,
       },
       {
         id: JeanWeir_ID,
         firstName: "Jean",
         lastName: Weir_Name,
+        gender: "F",
+        birthday: "Approx. Mid 40s",
         actor: "Becky Ann Baker",
+        personality: "Jean is warm, nurturing and relentlessly upbeat, someone who shows love through home-cooked meals, small traditions and constant attention to how everyone is doing. She's gentler and more trusting than Harold, inclined to see the best in people and to smooth over conflict rather than confront it. That sweetness can shade into naivety, and her kids sometimes take her for granted or find her embarrassing. She's more sensitive than she lets on, easily hurt when her efforts go unappreciated, and she sometimes quietly wonders whether there should be more to her life than routine. Still, she isn't a pushover: she'll stand up to Harold when she thinks he's being too hard, and her kindness is a real strength that makes her home feel safe, even to kids who aren't her own.",
         characterArc: [
           {
             seasonNumber: 1,
@@ -24550,14 +24734,35 @@ tags: ["Drama", "Sports", "Teen drama"],
             ]
           }
         ],
+        occupation: [
+          {
+            title: "Stay-at-home-mom",
+            hasEnded: false,
+          }
+        ],
         imageUrl: toImage("https://preview.redd.it/tv-show-scenes-the-hit-you-in-the-feels-for-you-for-me-the-v0-1vbw6xvoe89h1.png?width=940&format=png&auto=webp&s=9d0123846443754ca6662402bf371c72b9be80c8", "Character image"),
         posterUrl: toImage("https://preview.redd.it/becky-ann-baker-loreen-aka-jean-weir-freaks-and-geeks-v0-6t51mn57k4af1.jpeg?auto=webp&s=fb67a77db4e7fb16a51796187d13140fa20bbc10", "Poster image"),
         promo: true,
+        everyEpisode: true,
       },
       {
         id: HaroldWeir_ID,
         firstName: "Harold",
         lastName: Weir_Name,
+        gender: "M",
+        occupation: [
+          {
+            title: "Owner",
+            place: "A-1 Sporting Goods",
+            hasEnded: false,
+          },
+          {
+            title: "Veteran in the Korean War",
+            hasEnded: true,
+          }
+        ],
+        birthday: "Approx. Mid 40s",
+        personality: "Harold is gruff, stern and old-fashioned, a man who believes in hard work, clear rules and the educational value of a good cautionary tale about someone who died. He's quick to lecture, suspicious of anything new, and often blunt to the point of tactlessness, with a dry humor that may or may not be intentional. He can be stubborn and slow to pick up on other people's feelings, especially when a situation calls for more than practical advice. But his strictness comes from worry rather than a need for control, and he's steady, principled and deeply devoted to his family. He shows love less through words than by being there, and when someone needs help, he's far more generous and softhearted than his grumbling suggests.",
         characterArc: [
           "Harold Weir, Lindsay and Sam's father, is introduced as a running joke: a gruff sporting goods store owner who answers every misstep at the dinner table with a story about someone who did the same thing and died. He's strict, old-fashioned and baffled by his daughter's transformation. What the show gradually reveals is that the bluster comes from fear, because he loves his kids and can't think of a better way to protect them than scaring them.",
           "His conflict with Lindsay runs through the season. He distrusts her new friends, and when she crashes the family car, he's furious and blames their influence. She sees him as rigid and out of touch, and sometimes he is. But he's also dependable in a way that few other fathers on the show are, which becomes clearer as we see the freaks' homes and Neal's father's betrayal.",
@@ -24569,11 +24774,31 @@ tags: ["Drama", "Sports", "Teen drama"],
         imageUrl: toImage("https://planetclaire.tv/wp-content/uploads/2015/04/freaks-and-geeks-mr-weir.jpg", "Character image"),
         posterUrl:  toImage("https://npr.brightspotcdn.com/dims4/default/1cf5fb1/2147483647/strip/true/crop/480x720+0+0/resize/1760x2640!/format/webp/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fsites%2Fwesa%2Ffiles%2F201603%2Fflaherty.jpg", "Poster image"),
         promo: true,
+        everyEpisode: true,
       },
       {
         id: KimKelly_ID,
         firstName: "Kim",
         lastName: Kelly_Name,
+        gender: "M",
+        status: "Alive",
+        birthday: "1964",
+        residence: [
+          {
+            place: "Michigan",
+            wasBornHere: true,
+            hasEnded: false,
+          }   
+        ],
+        education: [
+          {
+            place: "William Mckinley High School",
+            started: "1978",
+            hasEnded: true,
+            ended: "1981",
+          }
+        ],
+        personality: "Kim is tough, volatile and confrontational, the kind of person who attacks first so that nobody gets the chance to hurt her. She's quick to anger, jealous, and often cruel to people she sees as weak or privileged, but much of that is armor built up in a home where she's constantly yelled at and put down. Underneath, she's insecure about her worth and her future, and tends to expect that people will let her down. She's also sharp, funny and brutally honest, with little patience for pretension or self-pity. Her trust is hard to earn, but once she gives it, she's fiercely loyal and surprisingly caring, with a stronger conscience than she'd like anyone to notice.",
         characterArc: [
           {
             seasonNumber: 1,
@@ -24621,7 +24846,7 @@ tags: ["Drama", "Sports", "Teen drama"],
       },
     ],
     relationships: [
-      // Lindsey
+      // Lindsay
         // Family
           {
             id: generateId("Lindsey and Jean"),
