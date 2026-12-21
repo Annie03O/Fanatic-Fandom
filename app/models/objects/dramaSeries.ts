@@ -24291,6 +24291,18 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: LindsayWeir_ID,
         firstName: Lindsay_Name,
         lastName: Weir_Name,
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "Lindsay Weir begins the series as a 16-year-old star student and former mathlete, shaken by her grandmother's death. She was alone with her at the end, and her grandmother said she saw nothing: no light, no God. Lindsay stops believing that following the rules leads anywhere, so she puts on her father's old army jacket, drifts from her devout childhood friend Millie, and starts hanging around the \"freaks\": Daniel, Nick, Ken and Kim.",
+              "Much of the season follows her awkward attempts to belong. She throws a disastrous keg party, gets drawn into helping Daniel cheat, crashes her parents' car, and tries pot and hates it. After the crash, she briefly returns to her old life and the mathletes, but although she's still excellent at it, it no longer satisfies her.",
+              "Along the way, she learns that the freaks aren't simply freer than she is, since many have difficult home lives and fewer options. Her relationship with Nick, driven partly by pity, teaches her that kindness isn't the same as love, while Kim goes from hostile to being one of her closest friends. Lindsay's urge to rescue people often backfires, but her empathy is real.",
+              "In the finale, she's chosen for a prestigious academic summit at the University of Michigan. Her guidance counselor, Mr. Rosso, lends her the Grateful Dead's *American Beauty*, and it strikes a chord. She says goodbye to her family and boards the bus, then secretly meets Kim to follow the Dead on tour instead.",
+              "The show was canceled after one season, so the ending stays open, and it can be read as liberation, reckless escape, or both. Lindsay never really turns from a \"geek\" into a \"freak\"; she comes to see that neither label fits her, and finally makes a choice that's her own.",
+            ]
+          }
+        ],
         actor: "Linda Cardellini",
         imageUrl: toImage("https://m.media-amazon.com/images/M/MV5BZTVmMDVhMzItYjgzMS00ZjU1LTg5OGEtYjhiNDU4OTE0MzdhXkEyXkFqcGc@._V1_.jpg", "Character image"),
         posterUrl:  toImage("https://www.rollingstone.com/wp-content/uploads/2019/05/lindsey-weir-deadhead-freaks-and-geeks.jpg", "Poster image"),
@@ -24308,6 +24320,18 @@ tags: ["Drama", "Sports", "Teen drama"],
             romantic: "Crush",
           }
         ],
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [ 
+              "Sam Weir, Lindsay's younger brother, starts the series as a small, late-blooming 14-year-old freshman who would mostly like high school to stop happening to him. He's bullied by Alan, terrified of showering in gym class, and happiest with his fellow geeks Neal and Bill, quoting comedies and talking about *Star Wars*. While Lindsay is trying to escape her childhood, Sam is being pushed out of his before he's ready.",
+              "His main thread is his crush on Cindy Sanders, a popular cheerleader. In the pilot he works up the nerve to ask her to dance, only for the slow song to speed up as they reach the floor. For much of the season she sees him as a sweet, safe friend and confides in him about the boys she actually likes. He tries to seem older and cooler, most memorably by wearing a disastrous powder-blue disco jumpsuit to school, and each attempt teaches him that he can't simply dress his way into a new self.",
+              "He also starts to see adults more clearly. When he discovers that Neal's father is having an affair, he has to face the fact that the families around him aren't as solid as they look.",
+              "Late in the season, he finally gets to date Cindy, and it's a letdown. They have little in common, she's dismissive of his friends, and she doesn't laugh at *The Jerk*, one of his favorite movies. In the end he breaks up with her, realizing he'd fallen for an idea of her and would rather be with people he has fun with.",
+              "By the finale, he's back with his friends playing Dungeons & Dragons, with Daniel, one of the coolest freaks, joining in and loving it. It's a neat mirror of Lindsay's ending: she leaves to find out who she is, while Sam grows up by becoming more comfortable with who he already was.",
+            ]
+          }
+        ],
         imageUrl: toImage("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVlEhOAqJfDKg1BgRxZqWLygVZWbClOx5tvM54-E3e63dHKfUaUd8ujdZT-110ehii6vowNrzHViChQonK5m9hxnJj3aKjmhs9vJSLJn0H88ntntg1DfGscjxb1DMqcq_KwMWndQ/w1200-h630-p-k-no-nu/freaks-looks4.jpg", "Character image"),
         posterUrl:  toImage("https://preview.redd.it/ive-never-seen-freaks-and-geeks-before-but-baby-sweets-is-v0-8welnki2vnef1.jpeg?auto=webp&s=9aeedefba8d09e52b1d25fe3da89a7ed3035c788", "Poster image"),
         promo: true,
@@ -24316,6 +24340,18 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: DanielDesario_ID,
         firstName: Daniel_Name,
         lastName: "Desario",
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "Daniel Desario starts out as the show's idea of cool: handsome, laid-back, the unofficial leader of the freaks, and part of what draws Lindsay to the group. The series then slowly shows how little is behind that image besides charm, and how aware of this he is himself.",
+              "Early on, he gets by on that charm. When he's failing math, he gets Lindsay to help him cheat, winning her over with a moving story about being put on the \"dumb\" track as a kid and coming to believe the label. The twist is that it's a speech he has used before. The show leaves it ambiguous, though: he's manipulating her, but the hurt underneath seems real. His home life is hard too, with a sick father and a mother who leans on him, and school has largely written him off.",
+              "His on-and-off relationship with Kim is volatile, full of fights and reunions, but they understand each other in a way few others do. During one rough patch, he tries to reinvent himself as a punk to impress a girl named Jenna, spiking his hair and going to a punk show. He soon finds that he's only posing, and ends up back with Kim. Like Lindsay, he's trying on identities, but with much less of a safety net.",
+              "His best moment comes in the finale. Caught pulling the fire alarm to get out of a test, he's sentenced to time with the AV club, where he meets the geeks on their own turf. They invite him to play Dungeons & Dragons, and as Carlos the Dwarf, he has a great time and is actually good at it. He half-jokingly wonders whether this makes him a geek, or them cool.",
+              "It's a small ending, but a hopeful one. Daniel has spent years stuck in the role of the cool screwup, and for one night he gets to be imaginative, capable and welcome without having to perform.",
+            ]
+          }
+        ],
         minorRelationships: [
           // Family
              {
@@ -24358,6 +24394,17 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: NealSchweiber_ID,
         firstName: "Neal",
         lastName: "Schweiber",
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "Neal Schweiber begins as the most confident of the geeks, at least in his own mind. He's a fast-talking 14-year-old who does impressions, reveres old-school comedians, and carries himself like a middle-aged nightclub act. He considers himself the sophisticated one of the trio, dispenses advice about women he's in no position to give, and has a hopeless crush on Lindsay. For much of the season he's mainly comic relief.",
+              "That changes with his father, a charming, funny dentist whom Neal idolizes and has clearly modeled himself on. Sam spots Dr. Schweiber with another woman and eventually tells Neal, who first tries to explain it away. Then he finds an unfamiliar garage door opener in his father's car and rides his bike around the neighborhood, clicking it at house after house until one finally opens. It's one of the show's most quietly devastating scenes.",
+              "Afterwards, he retreats into comedy, becoming obsessed with ventriloquism and using his dummy to say what he can't say himself. When his older brother Barry comes home from college, Neal learns that Barry already knew about the affairs. At a party thrown by his parents, he performs with the dummy and turns the act into a string of barbed jokes aimed at his father. His mother then admits that she knows too, and is staying for now, at least while Neal is still at home.",
+              "There's no neat resolution. Neal goes back to joking with Sam and Bill, and by the finale he's happily playing Dungeons & Dragons with them. But his humor reads differently by then: what looked like simple showing off is also how he protects himself. His arc is about losing a hero, and learning that being funny can cover up pain without making it go away.    ",
+            ]
+          }
+        ],
         minorRelationships: [
           // Family
              {
@@ -24397,6 +24444,17 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: KenMiller_ID,
         firstName: "Ken",
         lastName: Miller_Name,
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "Ken Miller spends most of the series on the sidelines, as the freaks' deadpan, sarcastic one. He has a cutting remark for everything and seems not to care about much, and for a long time the show gives little hint of what's behind that. He's the last of the main freaks to get real development, which comes only in the later episodes.",
+              "It starts when he falls for Amy, a tuba player in the school marching band. It's a funny mismatch on paper, but she's as quick and dry as he is, and she isn't put off by his sarcasm. Around her, he becomes nervous, sincere and even sweet. He also reveals a little about his background: his family has money, but his parents were distant, and he was largely raised by a nanny. It makes his detachment look less like coolness and more like habit.",
+              "The real test comes when Amy trusts him with something private: she was born with ambiguous genitalia, and her parents and doctors decided that she would be raised as a girl. Ken wants to be supportive but panics, and starts questioning what it says about his own sexuality, even taking his confusion to Mr. Rosso. What settles it is a chance conversation with Sam, who is miserable with Cindy despite her being his dream girl. Hearing that, Ken realizes he actually has what Sam is missing: someone he really likes being with. He goes to Amy, apologizes, and they stay together.",
+              "The storyline was unusually compassionate for a teen show in 2000, and it works because Ken handles it imperfectly before getting it right. He's still the same wisecracker in the finale, mocking disco to the end, but we now know he's capable of real tenderness. His arc is about someone who hides behind not caring finding a person worth caring about openly.",
+            ]
+          }
+        ],
         actor: "Seth Rogen",
         imageUrl: toImage("https://planetclaire.tv/wp-content/uploads/2015/04/freaks-and-geeks-ken-miller.jpg", "Character image"),
         posterUrl:  toImage("https://pbs.twimg.com/media/GYWBZWuXEAMwPgw?format=jpg&name=large", "Poster image"),
@@ -24406,6 +24464,18 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: NickAndopolis_ID,
         firstName: Nick_Name,
         lastName: "Andopolis",
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "Nick Andopolis is the most openhearted of the freaks: a sweet, intense stoner who dreams of being a great rock drummer like John Bonham. He has an enormous drum kit, endless enthusiasm, and not nearly enough skill or discipline to match. His strict military father considers it all a waste of time and holds the threat of the army over him. He'd already lost his place on the basketball team over smoking pot, so music is what he has left.",
+              "With Lindsay's encouragement, he auditions for a more serious local band and is painfully outclassed. She kisses him to comfort him, and he takes it as the start of a great love story. As her boyfriend he's devoted but smothering, serenading her with Styx's \"Lady\" and moving much faster emotionally than she can. She eventually breaks up with him, and he spends a long time afterwards hoping to win her back, sometimes touchingly and sometimes uncomfortably.",
+              "His home life explains much of that neediness. When his father sells his drums, Nick leaves home and stays with the Weirs for a while. There, Lindsay's gruff father, Harold, unexpectedly becomes the kind of dad he's been missing, playing him jazz drummers and pushing him to take proper lessons and work at it. It's one of the show's loveliest pairings, and a sign that Nick thrives when someone combines expectations with warmth.",
+              "In the finale, he's dating Sara, has given up pot, and has thrown himself into disco, to his friends' horror. He's sincerely trying to win a dance contest, though he still seems to have feelings for Lindsay. It's unclear whether he has found something of his own or is just shaping himself around another girlfriend.",
+              "That's the heart of his arc: Nick gives himself completely to whatever he loves, but he keeps looking to music or a girl to make him feel whole. By the end he's healthier and a little more hopeful, but still searching.",
+            ]
+          }
+        ],
         minorRelationships: [
           {
             name: "Heidi Hendersen",
@@ -24423,6 +24493,18 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: BillHaverchuck_ID,
         firstName: "Bill",
         lastName: "Haverchuck",
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "Bill Haverchuck looks at first like the oddest and most vulnerable of the geeks: gangly, bespectacled, slow-talking and allergic to seemingly everything. He's also quietly the most self-assured. Sam wants to seem older and Neal wants to seem sophisticated, but Bill is just himself, whether he's dressing as the Bionic Woman for Halloween or offering some deadpan non sequitur.",
+              "Because he doesn't change much, his arc is more about other people learning to see him properly. Tired of always being picked last in gym, he prank-calls Coach Fredricks and then argues that the unathletic kids never get a fair chance. Given one in a baseball game, he makes a catch and celebrates as though he's won the World Series. In a darker episode, Alan slips peanuts into his sandwich, not believing the allergy is real, and Bill ends up in the hospital. A frightened Alan admits at his bedside that he'd once wanted to be friends with the geeks.",
+              "His home life gives him his most emotional story. He's raised by his single mother, Gloria, and often comes home to an empty house. In one celebrated, nearly wordless scene, he eats a grilled cheese sandwich and cake alone in front of the TV, laughing helplessly at a stand-up comedian. So when Gloria starts dating Fredricks, the gym teacher he associates with humiliation, he feels his one safe place is being invaded. The coach makes a real effort, and Bill slowly, reluctantly starts to let him in.",
+              "He also gets an unlikely triumph at a make-out party, when spin the bottle pairs him with the popular cheerleader Vicki. She's dismissive at first, but his honesty wins her over, and they end up really kissing.",
+              "By the finale, he's happily playing Dungeons & Dragons with his friends and Daniel. While nearly everyone else on the show is searching for an identity, Bill already has one, and his victories come when the world briefly catches up.   ",
+            ]
+          }
+        ],
         minorRelationships: [
           // Family
             {
@@ -24456,6 +24538,18 @@ tags: ["Drama", "Sports", "Teen drama"],
         firstName: "Jean",
         lastName: Weir_Name,
         actor: "Becky Ann Baker",
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "Jean Weir, Lindsay and Sam's mother, is warm, cheerful and endlessly accommodating, usually the soft counterweight to Harold's grim lectures about people who broke the rules and died. She doesn't have a dramatic arc so much as a gradual one: she's a woman who has built her life around her family, slowly noticing that her children are growing past needing her in the way she's used to.",
+              "The Halloween episode captures this best. Jean loves the holiday and bakes homemade cookies, only to find that parents are throwing them away because they no longer trust unwrapped treats. Lindsay, who had promised to hand out candy with her, ditches her to drive around with the freaks. It's a small disappointment by most standards, but the show treats her hurt seriously, and Lindsay eventually comes home to make it up to her.",
+              "Her other key story comes when she and Harold, worried about Lindsay's friendship with Kim, read Lindsay's diary. Instead of scandalous secrets, they find a scathing description of their own marriage as dull and robotic. Harold brushes it off, but Jean is stung, partly because she fears it's true. She tries to shake up their routine, and after some friction the two of them rediscover real affection for each other. It's a rare glimpse of her as a wife and a person in her own right, not just someone's mom.",
+              "She also shows generosity that others don't, making room at her table for kids like Nick, whose own homes are much colder. Next to the freaks' families, the Weir household Lindsay finds so stifling looks like a real gift.",
+              "That makes the finale especially poignant. Jean lovingly sends Lindsay off to what she believes is an academic summit, not knowing her daughter is about to follow the Grateful Dead instead. The show ends before she finds out, leaving her as someone who loves her daughter deeply but no longer fully knows her.   ",
+            ]
+          }
+        ],
         imageUrl: toImage("https://preview.redd.it/tv-show-scenes-the-hit-you-in-the-feels-for-you-for-me-the-v0-1vbw6xvoe89h1.png?width=940&format=png&auto=webp&s=9d0123846443754ca6662402bf371c72b9be80c8", "Character image"),
         posterUrl: toImage("https://preview.redd.it/becky-ann-baker-loreen-aka-jean-weir-freaks-and-geeks-v0-6t51mn57k4af1.jpeg?auto=webp&s=fb67a77db4e7fb16a51796187d13140fa20bbc10", "Poster image"),
         promo: true,
@@ -24464,6 +24558,13 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: HaroldWeir_ID,
         firstName: "Harold",
         lastName: Weir_Name,
+        characterArc: [
+          "Harold Weir, Lindsay and Sam's father, is introduced as a running joke: a gruff sporting goods store owner who answers every misstep at the dinner table with a story about someone who did the same thing and died. He's strict, old-fashioned and baffled by his daughter's transformation. What the show gradually reveals is that the bluster comes from fear, because he loves his kids and can't think of a better way to protect them than scaring them.",
+          "His conflict with Lindsay runs through the season. He distrusts her new friends, and when she crashes the family car, he's furious and blames their influence. She sees him as rigid and out of touch, and sometimes he is. But he's also dependable in a way that few other fathers on the show are, which becomes clearer as we see the freaks' homes and Neal's father's betrayal.",
+          "The diary episode shows a more private side of him. When he and Jean read Lindsay's description of their marriage as robotic, he shrugs it off, while Jean is hurt. He's content with their routine and slow to understand why she isn't, but he comes around, and it's clear that he's still very much in love with her.",
+          "His finest moments come with Nick, who stays with the Weirs after his own father sells his drums. Harold is hardly thrilled to house his daughter's ex-boyfriend, but he sees a kid who needs guidance. He plays him the great jazz drummers, showing him what real skill sounds like, and pushes him to take lessons and put in the work. He offers the discipline Nick needs without the coldness he's used to.",
+          "Harold doesn't change dramatically; mostly, our view of him does. By the finale, when he sends Lindsay off to the summit she'll never attend, he's no longer just the dad with the doom-laden stories. He's a decent man doing his best, who's about to have a real reason to worry.",
+        ],
         actor: "Joe Flaherty",
         imageUrl: toImage("https://planetclaire.tv/wp-content/uploads/2015/04/freaks-and-geeks-mr-weir.jpg", "Character image"),
         posterUrl:  toImage("https://npr.brightspotcdn.com/dims4/default/1cf5fb1/2147483647/strip/true/crop/480x720+0+0/resize/1760x2640!/format/webp/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fsites%2Fwesa%2Ffiles%2F201603%2Fflaherty.jpg", "Poster image"),
@@ -24473,6 +24574,18 @@ tags: ["Drama", "Sports", "Teen drama"],
         id: KimKelly_ID,
         firstName: "Kim",
         lastName: Kelly_Name,
+        characterArc: [
+          {
+            seasonNumber: 1,
+            summary: [
+              "Kim Kelly begins as the closest thing the freaks have to a villain. She's hostile, quick to fight, and openly contemptuous of Lindsay, whom she sees as a rich-kid tourist and a possible threat to her relationship with Daniel. She torments Sam and his friends, too. For the first few episodes, she's mostly someone to be afraid of.",
+              "That changes when she abruptly invites Lindsay to dinner, and it turns out she needs a respectable friend to show her parents. Lindsay sees a chaotic, frightening home, with a mother and stepfather who scream at her, belittle her, and want to take away the car her aunt gave her. Kim's aggression suddenly makes sense as armor. The episode was considered rough enough that NBC didn't air it during the original run.",
+              "From there, she and Lindsay slowly become real friends. Kim is blunt, funny and fiercely loyal once she trusts someone, and she tells Lindsay truths that others won't. Her relationship with Daniel stays stormy, full of jealousy, breakups and reunions, and she often seems to expect to be let down.",
+              "One of her most revealing stories involves Millie. After accidentally hitting and killing Millie's dog with her car, Kim befriends her out of guilt without saying why. When Millie starts acting out in her grief, Kim finally confesses, even though it would be easier to stay quiet. It shows a conscience that the Kim of the early episodes kept well hidden.",
+              "In the finale, she's the one who joins Lindsay to follow the Grateful Dead. For Lindsay, the trip means walking away from a promising future; for Kim, who doesn't believe she has one waiting, it's a rare chance to get out at all. It's a striking endpoint: the girl who wanted Lindsay gone in the pilot has become the person she runs away with.",
+            ]
+          }
+        ],
         actor: "Busy Philipps",
         imageUrl: toImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZ_GQhbtWL6XbYsCwHGZKinKysladebJse82jm4slEsdFza-PXBZaIQ_-&s=10", "Character image"),
         posterUrl:  toImage("https://hips.hearstapps.com/elleuk.cdnds.net/15/37/2048x2730/2048x2730-e32db-assets-elleuk-com-gallery-2953-1394193218-busy-philipps-audrey-liddell-dawsons-creek-getty-jpg.jpg", "Poster image"),
