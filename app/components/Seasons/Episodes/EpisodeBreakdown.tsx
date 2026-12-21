@@ -68,6 +68,8 @@ export const EpisodeBreakdown = ({ episode, page, slug} : Props) => {
         toggleImage(episodeImage.src, setChosenImage)
         setIsModalOpen(true);
     }
+
+    
     
     return <section className="flex flex-col border-b p-2 text-[#d1c3e3]">
                <section>

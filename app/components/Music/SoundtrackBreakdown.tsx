@@ -63,16 +63,22 @@ export const SoundtrackBreakDown = ({songs, showSoundtrack}: Props) => {
                                             </section>                                
                                         </header>
                                         
-                                        {songs.map((s) => (
-                                            <section>
-                                                {s.song?.map((i, songIndex) => {                
-                                                  return <SongBreakdown song={i} songIndex={songIndex}/>
-                                                }
-                                                )
-                                                }
-                                                
-                                             </section>
-                                                ))}
+                                        {songs.map((s, episodeIndex) => (
+                                            <section key={`${s.episodeTitle}-${episodeIndex}`} className="flex">
+                                                {s.episodeTitle !== undefined && (
+                                                    <section className="flex w-1/3 justify-center items-center border-b border-gray-500 p-2">
+                                                        {capitalizeFirstLetter(s.episodeTitle)}
+                                                    </section>
+                                                )}
+                                                <section className={`flex flex-col ${s.episodeTitle !== undefined ? "w-2/3" : "w-full"}`}>
+                                                    {!s.song
+                                                        ? "No songs featured in this episode"
+                                                        : s.song.map((i, songIndex) => (
+                                                            <SongBreakdown key={`${i.id ?? `${i.title}-${i.artist}`}-${songIndex}`} song={i} songIndex={songIndex}/>
+                                                        ))}
+                                                </section>
+                                            </section>
+                                        ))}
                                       </section>
     )
 }
