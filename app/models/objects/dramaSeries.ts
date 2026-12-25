@@ -201,6 +201,7 @@ import {
   vmS2Ep13_Title,
   vmS2Ep16_Title, } from "../helpers/drama/veronicamars";
 import { AlanWhite_ID, BenFredricks_ID, BillHaverchuck_FullName, BillHaverchuck_ID, CindySanders_ID, DanielDesario_ID, fng_Title, GordonCrisp_ID, HaroldWeir_FullName, HaroldWeir_ID, HarrisTrinsky_ID, JeanWeir_FullName, JeanWeir_ID, JeffRosso_ID, KenMiller_FullName, KenMiller_ID, KimKelly_FullName, KimKelly_ID, LindsayWeir_FullName, LindsayWeir_ID, MillieKentner_FullName, MillieKentner_ID, NealSchweiber_FullName, NealSchweiber_ID, NickAndopolis_FullName, NickAndopolis_ID, SamWeir_FullName, SamWeir_ID, Weir_Name, VickiAppleby_ID, MaureenSampson_ID, ToddSchellinger_ID, AmyAndrews_ID, HectorLacovara_ID, CookieKelly_ID, MrAndopolis_ID, VicSchweiber_ID, LydiaSchweiber_ID, GloriaHaverchuck_ID, Eli_ID, Sara_ID, Sean_ID, Joel_ID, CindySanders_FullName, MaureenSampson_FullName, GordonCrisp_FullName, DanielDesario_FullName, HarrisTrinsky_FullName, VicSchweiber_FullName, LydiaSchweiber_FullName, VickiAppleby_FullName, AmyAndrews_FullName, MrAndopolis_FullName, GloriaHaverchuck_FullName, BenFredricks_FullName, CookieKelly_FullName } from "../helpers/drama/freaksandgeeks";
+import { AdiescarChase_Name, Heartstopper_Label } from "../helpers/drama/heartstopper";
 
 const toImage = (src: string, alt: string): Image => ({
   src,
@@ -30415,8 +30416,8 @@ tags: ["drama", "superhero", "high-school", "origin-story"],
     
   },
   {
-    id: "heartstopper",
-    title: "Heartstopper",
+    id: generateId(Heartstopper_Label),
+    title: Heartstopper_Label,
     posterUrl:
       toImage("https://m.media-amazon.com/images/I/617CNUVUToL._AC_UF10001000_QL80_.jpg", "Poster image"),
     country: "UK",
@@ -30427,7 +30428,7 @@ tags: ["drama", "superhero", "high-school", "origin-story"],
     numberOfSeasons: 3,
     numberOfEpisodes: 24,
     genre: "drama",
-tags: ["drama", "Romance", "lgbtq", "school"],
+    tags: ["drama", "Romance", "lgbtq", "school"],
     plot: "Two British teens become friends at school and slowly fall for each other, learning about love, identity, and what it means to be honest with themselves and the people they care about.",
     mainCharacters: [
       {
@@ -30508,6 +30509,9 @@ tags: ["drama", "Romance", "lgbtq", "school"],
         promo: true,
       },
     ],
+    relationships: [
+      
+    ],
     seasons: [
       {
         id: "heartstopper-season-1",
@@ -30516,9 +30520,100 @@ tags: ["drama", "Romance", "lgbtq", "school"],
         premiereEpisode: "Meet",
         finaleEpisode: "Boyfriend",
         title: "Heartstopper, Season 1",
+        plot: "Charlie is gentle and thoughtful, and Nick lives for rugby. When the two meet at secondary school, nobody expects them to become friends, least of all them. But as they grow closer, their friendship begins to turn into something more, and both boys find themselves falling in love. Alongside their close-knit group of friends, Charlie and Nick face the ups and downs of working out who they are, learning to accept themselves and helping one another find the courage to live openly and honestly.",
         posterUrl:
           toImage("https://resizing.flixster.com/9RkRsNGeamxues_B3XajjI28Q90=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vZTE3N2VkNjEtMDlmYi00MGRlLTliYTEtMmIxMTM1OTU2ZThjLmpwZw==", "Poster image"),
         episodeCount: 8,
+        episodeBreakdown: [
+          {
+            id: "meet",
+            seasonNumber: 1,
+            episodeNumber: 1,
+            episodeTitle: ["Meet"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Truham Grammar School student Charlie Spring is in a secret relationship with Ben Hope. In his new form, Charlie is assigned to sit next to Nick Nelson, a rugby player for whom he develops feelings. They become friends, though Charlie is unsure of Nick's sexuality. Charlie sees Ben in the corridor and greets him, but Ben pretends not to know him. Later, Ben apologises. Nick invites Charlie to join the rugby team and he accepts. After seeing Ben kissing a girl and realising his own unhappiness in the relationship, Charlie tells Ben he does not want to meet up any more. Later, Charlie reluctantly meets with Ben again, who forcibly kisses him but is fended off by Nick. Meanwhile, one of Charlie's friends, Elle Argent, has moved to Higgs Girls School after coming out as a transgender girl.",
+            releaseDate: "April 22, 2022",
+          },
+          {
+            id: "crush",
+            seasonNumber: 1,
+            episodeNumber: 2,
+            episodeTitle: ["Crush"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Charlie vents to Nick about his relationship with Ben, whom Nick condemns. Charlie's friend Tao Xu assumes that Nick is heterosexual and tells Charlie to abandon his feelings, but he refuses. Tao tells him that Nick has a crush on a girl named Tara Jones, whom Elle soon learns is in a same-sex relationship with Darcy Olsson. While hanging out at Charlie's house, Nick tries to hold Charlie's hand while he is sleeping and begins to question his sexuality.",
+            releaseDate: "April 22, 2022",
+          },
+          {
+            id: "kiss",
+            seasonNumber: 1,
+            episodeNumber: 3,
+            episodeTitle: ["Kiss"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Nick is invited to his friend Harry Greene's 16th birthday party and invites Charlie, who accepts. Tao is unhappy that Nick has been causing his and Charlie's friendship to become more distant. At the party, Harry and his group try to set Nick up with Tara. Tara comes out to Nick, who tells off Harry after he makes fun of Charlie. Imogen Heaney, one of Nick's friends, tells Nick she likes him. Charlie tells Ben to leave him alone. Nick and Charlie go to a secluded room, where they kiss; Nick is dumbfounded and leaves after he hears Harry looking for him. Though heartbroken, Charlie is surprised to see Nick at his doorstep the next day in the pouring rain.",
+            releaseDate: "April 22, 2022",
+          },
+          {
+            id: "secret",
+            seasonNumber: 1,
+            episodeNumber: 4,
+            episodeTitle: ["Secret"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Charlie apologises to Nick for what happened the previous day. Nick kisses him, explaining that he is still closeted and confused; Charlie says he does not need to publicly declare anything. At school, they spend more time together while eating lunch. After a rugby game, Nick visits Charlie in the sick bay and is briefly interrupted by their friend, Isaac Henderson. Tao and Elle overhear Nick reluctantly agreeing to a peer-pressured date with Imogen.",
+            releaseDate: "April 22, 2022",
+          },
+          {
+            id: "friend",
+            seasonNumber: 1,
+            episodeNumber: 5,
+            episodeTitle: ["Friend"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Nick is about to cancel his date with Imogen when she reveals that her dog died, and Nick reverts his plan because he feels sorry for her. Charlie invites Nick to his 15th birthday celebration, which happens to be on the same day, but Nick decides to be with Charlie. Tao tells Charlie about Nick and Imogen. Nick overhears the two of them, later clarifying matters to Charlie before explicitly admitting his feelings for him, which Charlie reciprocates. The next day, Nick explains to Imogen that he does not like her romantically, and she thanks him for his honesty.",
+            releaseDate: "April 22, 2022",
+          },
+          {
+            id: "girls",
+            seasonNumber: 1,
+            episodeNumber: 6,
+            episodeTitle: ["Girls"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Nick thinks he might be bisexual; Charlie tells him to take his time. Nick comes out to Tara and Darcy, who suggest a double date. After Elle reveals she has feelings for Tao, the group secretly makes it a triple date in the hope of setting the two up. On the date, Elle notices their intentions and confronts them, saying she does not want any more change in her life and wants to protect her friendship with Tao, though she is happy for Nick and Charlie. Later, Tara angrily leaves an orchestral concert after hearing homophobic comments, but Darcy calms her down and they return to perform.",
+            releaseDate: "April 22, 2022",
+          },
+          {
+            id: "bully",
+            seasonNumber: 1,
+            episodeNumber: 7,
+            episodeTitle: ["Bully"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Nick invites Charlie to the cinema with his friends, reassuring him that Ben and Harry are not coming. However, they both turn up, and Harry bullies Charlie about his sexuality. After Charlie leaves, Nick tells Harry to stop the bullying. Harry calls Charlie a fag and a fight breaks out. At the car park, Ben tells Charlie that Nick does not care for him and that no one could. Tao feels guilty for unintentionally worsening Charlie's situation by verbally attacking Harry, but as Charlie continues to ignore him, he gets into a fight with Harry and confronts Charlie for not telling him about his relationship with Nick.",
+            releaseDate: "April 22, 2022",
+          },
+          {
+            id: "boyfriend",
+            seasonNumber: 1,
+            episodeNumber: 8,
+            episodeTitle: ["Boyfriend"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Harry is suspended for the fight and Charlie's friendship with Tao is still strained. Depressed, Charlie quits rugby and ignores Nick. Nick and Tao bond and find common ground in wanting Charlie to be happy. Tao reconciles with Charlie, who also confronts Ben for being abusive. Nick tells Charlie that he does not want to break up and they kiss. On a date at the seaside, Nick reveals his plan to come out and tell their friends. Later that day, he comes out to his mother, who accepts him.",
+            releaseDate: "April 22, 2022",
+          },
+        ]
       },
       {
         id: "heartstopper-season-2",
@@ -30530,6 +30625,97 @@ tags: ["drama", "Romance", "lgbtq", "school"],
         posterUrl:
           toImage("https://dnm.nflximg.net/api/v6/2DuQlx0fM4wd1nzqm5BFBi6ILa8/AAAAQXqZK6UIYnN3JvQvjn2soKZ99RnF-qqUXRsm0XyovTD_LJXnQC4JFV4ttnfsc9AuSHOeH56fiPG_5myg-jA6CyxoC8PoAwCYZqJmVUn65L9mnuzkiMKKpQizAvxZrD-gPMxo4knnCBUuEGwyql7rVoOF.jpg?r=e1f", "Poster image"),
         episodeCount: 8,
+        plot: "Now that Nick and Charlie are officially together, they have to figure out what being a couple really looks like. Tara and Darcy's relationship is tested in ways neither of them saw coming, while Tao and Elle wonder whether their friendship could become something more, and whether it's worth the risk. Add looming exams, a school trip to Paris and a prom that won't plan itself, and the friends have their hands full as they grow up, fall in love and lean on each other along the way.",
+        episodeBreakdown: [
+          {
+            id: "out",
+            seasonNumber: 2,
+            episodeNumber: 1,
+            episodeTitle: ["Out"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "As Nick and Charlie's relationship matures, Nick faces the challenge of opening up to others outside their friend circle. At a sleepover with Charlie's friend group, he gradually manages to come out to Imogen, who acknowledges that she already knows, and reveals that she is dating Ben. Elle and Tao face uncertainties about forming a relationship. Charlie rejoins Truham's rugby team and opens up to his parents about his relationship; however, his father bans Nick from coming over to prevent any sexual behaviour. Charlie vows to be there for Nick in his coming-out process.",
+            releaseDate: "August 3, 2023",
+          },
+          {
+            id: "family",
+            seasonNumber: 2,
+            episodeNumber: 2,
+            episodeTitle: ["Family"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "With grades coming in, Charlie's parents ban him from visiting Nick until he has improved his grades and finished a school essay. Tao begins to feel distant and jealous of Elle as she visits the Lambert School of Art and makes new friends. His mother encourages him to fight to keep her as a friend, and he admits to Charlie and Isaac that he likes her. Nick's brother David returns from university and disapproves of Nick and Charlie's relationship. Nick grows worried about Imogen dating Ben; when she asks what Ben has done, Nick says he cannot tell her.",
+            releaseDate: "August 3, 2023",
+          },
+          {
+            id: "promise",
+            seasonNumber: 2,
+            episodeNumber: 3,
+            episodeTitle: ["Promise"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Charlie finishes his essay and motivates Nick for his final GCSE exam, in which he succeeds. Nick tries to come out to his rugby friends but is constantly interrupted by Harry. Recognising his stress, Charlie suggests that Nick forget about coming out for now. After doing some research on how to impress a crush, Tao asks Elle out and she accepts. Following a failed date, Tao becomes jealous of Elle getting closer to her new friends from Lambert, then blames himself for seemingly ruining every situation.",
+            releaseDate: "August 3, 2023",
+          },
+          {
+            id: "challenge",
+            seasonNumber: 2,
+            episodeNumber: 4,
+            episodeTitle: ["Challenge"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "The students go on a school trip to Paris. Charlie, Nick, Tao and Isaac are assigned to the same hotel room, while Tara, Darcy, Elle and Sahar Zahid share another. Tao and Elle begin to warm towards each other and decide to remain friends; Tao apologises for his earlier outburst. Charlie and Tara discuss the problems with their respective partners. Imogen breaks up with Ben after he ignores her and obsesses over Charlie; Nick and Charlie comfort her. Nick gives Charlie a hickey on his neck while they make out.",
+            releaseDate: "August 3, 2023",
+          },
+          {
+            id: "heat",
+            seasonNumber: 2,
+            episodeNumber: 5,
+            episodeTitle: ["Heat"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Charlie's hickey prompts speculation among the other students about who gave it to him. Charlie forgives Tao for unintentionally causing him to be outed in the past and challenges his pessimism regarding him and Elle. Later, while spending time together, Elle kisses Tao, who kisses her back. Tara confronts Darcy for not responding when Tara said \"I love you\".",
+            releaseDate: "August 3, 2023",
+          },
+          {
+            id: "truth/dare",
+            seasonNumber: 2,
+            episodeNumber: 6,
+            episodeTitle: ["Truth/Dare"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Nick introduces Charlie to his French father Stéphane, who reveals his plan to visit England. As an apology, Darcy arranges a party in the hotel room on Tara's birthday. Fellow student James McEwan, who has a crush on Isaac, kisses him but Isaac does not reciprocate. Harry apologises for his past bullying, but Charlie rejects the apology. During a game of truth or dare?, Nick comes out and says he is fine with people knowing his sexuality. After the party, Darcy reciprocates Tara's declaration of love. Meanwhile, supervising teachers Mr Ajayi and Mr Farouk develop feelings for each other and kiss.",
+            releaseDate: "August 3, 2023",
+          },
+          {
+            id: "sorry",
+            seasonNumber: 2,
+            episodeNumber: 7,
+            episodeTitle: ["Sorry"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Elle is accepted into Lambert; Tao says he has gotten over his envy, and Elle says she is still undecided. Isaac discovers he is asexual. Before leaving Truham, Ben asks Charlie to forgive his past actions, but Charlie refuses, saying Ben's apology only seeks self-validation. During a dinner at the Nelson home, Nick confronts David for his bullying and his father for being uninterested in his life, then tells his father that Charlie is his boyfriend. Following an argument with Darcy's homophobic mother, Darcy leaves home.",
+            releaseDate: "August 3, 2023",
+          },
+          {
+            id: "perfect",
+            seasonNumber: 2,
+            episodeNumber: 8,
+            episodeTitle: ["Perfect"],
+            imageUrl: toImage("", "Character image"),
+            director: "Euros Lyn",
+            writtenBy: "Alice Oseman",
+            plot: "Nick comes out publicly on Instagram. Elle tells Tao she is going to Lambert, then accepts his proposal to be his girlfriend. At the school prom, Darcy later arrives and opens up to Tara about problems at home. Nick and Charlie's friend group leave the prom to celebrate at Nick's house. After everyone leaves, Nick asks Charlie about his past bullying. Charlie opens up about it and how it caused him to cut himself, although he no longer does so. Nick asks Charlie to tell him if he is ever stressed, and Charlie promises to do so. On the way home, Charlie composes a text to Nick that says \"I love you\".",
+            releaseDate: "August 3, 2023",
+          },
+        ]
       },
       {
         id: "heartstopper-season-3",
@@ -30538,9 +30724,100 @@ tags: ["drama", "Romance", "lgbtq", "school"],
         premiereEpisode: "Love",
         finaleEpisode: "Apart",
         title: "Heartstopper, Season 3",
+        plot: "Charlie is ready to say \"I love you\" to Nick, but Nick has something weighing on his mind that he needs to share too. As summer fades and a new school year gathers pace, the group discovers that the months ahead will bring hard times as well as happy ones. Between parties, deepening relationships and big decisions about university, they are all still learning about themselves and each other. And when things don't turn out the way they'd hoped, they find out how much it matters to have people who love them close by.",
         posterUrl:
           toImage("https://substackcdn.com/image/fetch/$s_!crBs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3d54535-c8e2-423f-bb72-25c7388adef6_1080x1350.jpeg", "Poster image"),
         episodeCount: 8,
+        episodeBreakdown: [
+           {
+             id: "love",
+             seasonNumber: 3,
+             episodeNumber: 1,
+             episodeTitle: ["Love"],
+             imageUrl: toImage("", "Character image"),
+             director: "Andy Newbery",
+             writtenBy: "Alice Oseman",
+             plot: "Charlie resolves to tell Nick he loves him before the latter leaves for a Menorca holiday. The two and their friends take a day trip to the beach. Before Charlie has the chance to confess his love, Nick confronts him with his fears that Charlie has an eating disorder, but Charlie denies it. Tara convinces Darcy to move out of Tara's house and live with Darcy's grandmother Ivy. After Tao tries too hard to have a \"summer of romance\" with Elle, she assures him he does not have to impress her. Later, Charlie confesses his love to Nick through the bathroom door and hurriedly leaves, but Nick chases after him and they declare their feelings face-to-face.",
+             releaseDate: "October 3, 2024",
+           },
+           {
+             id: "home",
+             seasonNumber: 3,
+             episodeNumber: 2,
+             episodeTitle: ["Home"],
+             imageUrl: toImage("", "Character image"),
+             director: "Andy Newbery",
+             writtenBy: "Alice Oseman",
+             plot: "Nick leaves for Menorca with his aunt Diane and her family, whom he tells about his relationship. Everyone receives their GCSE results. Isaac notices Charlie pulling away, but Charlie insists he is fine. Tori later finds eating-disorder research on Charlie's computer after noticing him avoiding both food and their mother, and messages Nick that she is worried. Elle soothes Tao's fear of abandonment after linking it to his father's death, and the two confess their love. Nick calls an increasingly despairing Charlie, who admits that he may have an eating disorder. Diane tells Nick that he alone cannot address Charlie's mental illness and urges him to help Charlie find professional treatment.",
+             releaseDate: "October 3, 2024",
+           },
+           {
+             id: "talk",
+             seasonNumber: 3,
+             episodeNumber: 3,
+             episodeTitle: ["Talk"],
+             imageUrl: toImage("", "Character image"),
+             director: "Andy Newbery",
+             writtenBy: "Alice Oseman",
+             plot: "Everyone returns to school and Nick and Charlie reunite. Nick increasingly worries about Charlie, who plans a zoo trip for Nick's birthday. There, Isaac expresses his frustration at feeling left out because most of the friend group are in relationships, coming out as asexual and aromantic. Elle convinces Tao to apologise to Isaac for ignoring him. Tao and Nick notice Charlie is becoming concerningly lethargic. Later, Nick convinces Charlie to tell his parents about his mental-health struggles and seek treatment.",
+             releaseDate: "October 3, 2024",
+           },
+           {
+             id: "journey",
+             seasonNumber: 3,
+             episodeNumber: 4,
+             episodeTitle: ["Journey"],
+             imageUrl: toImage("", "Character image"),
+             director: "Andy Newbery",
+             writtenBy: "Alice Oseman",
+             plot: "In December, Nick journals about the past few months. Earlier, in September, Charlie receives a referral for eating-disorder treatment but cannot get an appointment until January. His mental health and eating disorder worsen, and he starts self-harming again. He agrees to go to an inpatient mental-health clinic. At a Halloween party, Nick breaks down from missing Charlie and is comforted by Tao. Charlie later calls Nick from the clinic and reveals he has been diagnosed with anorexia nervosa and obsessive–compulsive disorder. The episode then depicts events from Charlie's point of view as he steadily recovers with the help of the clinic staff before returning home in December.",
+             releaseDate: "October 3, 2024",
+           },
+           {
+             id: "winter",
+             seasonNumber: 3,
+             episodeNumber: 5,
+             episodeTitle: ["Winter"],
+             imageUrl: toImage("", "Character image"),
+             director: "Andy Newbery",
+             writtenBy: "Alice Oseman",
+             plot: "On Christmas Day, Tori and Charlie dread the family gathering. After several awkward conversations about his mental health, Charlie fights with his mother and leaves for Nick's house. Nick argues with David over their father. Elle reveals to Tao her worries that having sex will make her feel gender dysphoria. Charlie meets Nick's extended family, including Aunt Diane. Tori later arrives in the rain to bring Charlie home and reminds him that she is there for support. On New Year's Eve, Charlie reunites with his friends at Harry's party.",
+             releaseDate: "October 3, 2024",
+           },
+           {
+             id: "body",
+             seasonNumber: 3,
+             episodeNumber: 6,
+             episodeTitle: ["Body"],
+             imageUrl: toImage("", "Character image"),
+             director: "Andy Newbery",
+             writtenBy: "Alice Oseman",
+             plot: "In April, Charlie and his therapist Geoff review his return to school in January and a fight with Nick in February about his eating that led to a self-harm relapse. Geoff congratulates Charlie on being three months clean and on his strengthening relationship with Nick. Tao and Isaac help Charlie realise he is ready to have sex, which he drunkenly expresses to Nick at his birthday party. Charlie's friends meet Tori's new friend Michael, who Charlie suspects is her boyfriend. Tara has a panic attack about her future and university, but Charlie helps calm her down. Nick takes Charlie to meet his celebrity crush for his birthday. Later, Charlie's intense body consciousness prevents him and Nick from having sex.",
+             releaseDate: "October 3, 2024",
+           },
+           {
+             id: "together",
+             seasonNumber: 3,
+             episodeNumber: 7,
+             episodeTitle: ["Together"],
+             imageUrl: toImage("", "Character image"),
+             director: "Andy Newbery",
+             writtenBy: "Alice Oseman",
+             plot: "Nick and Charlie grow increasingly desperate to have sex. Charlie seeks advice from Tao and Nick from Tara, who reminds him to look after himself. Mr Ajayi and Mr Farouk nominate Charlie to be Head Boy. Darcy travels to see Tara's dance class, after which Darcy tells Tara that they are exploring a non-binary identity. Tao makes a home movie of Elle to cheer her up after her disappointing radio interview. Charlie tries to get his mother to let him sleep over at Nick's, but their argument escalates. After Charlie storms off to Nick's, Nick tells him he fears he has no identity without him. The two then have sex for the first time, with Charlie keeping his shirt on.",
+             releaseDate: "October 3, 2024",
+           },
+           {
+             id: "apart",
+             seasonNumber: 3,
+             episodeNumber: 8,
+             episodeTitle: ["Apart"],
+             imageUrl: toImage("", "Character image"),
+             director: "Andy Newbery",
+             writtenBy: "Alice Oseman",
+             plot: "Charlie's mother apologises to him and shares her difficult relationship with her overbearing mother. Nick, Elle, Tara and Imogen take a road trip to visit university options. At the University of Oxford, Imogen tells Nick that she does not like boys and has been struggling with compulsory heterosexuality. Tara realises she does not like Oxford and ponders her future, while Nick admits he preferred the University of Leeds. Charlie prepares to play drums with Sahar's band at a summer fête and encourages Tori to open herself to others, especially Michael. Later, Charlie's parents let him sleep over at Nick's, where the two have sex again.",
+             releaseDate: "October 3, 2024",
+           }, 
+        ]
       },
     ],
     soundtrack: [
@@ -30550,6 +30827,304 @@ tags: ["drama", "Romance", "lgbtq", "school"],
         imgUrl: "https://www.musiconvinyl.com/cdn/shop/files/MOVATM461-Cover.webp?v=1787147039&width=1946",
         noImage: false,
         noSeason: 1,
+        songs: [
+          {
+            episodeTitle: "Meet",
+            song: [
+              {
+                id: generateId("Want Me Baby Queen"),
+                title: "Want Me",
+                artist: "Baby Queen"
+              },
+              {
+                id: generateId("Love Sick Peace"),
+                title: "Love Sick",
+                artist: "Peace"
+              },
+              {
+                id: generateId("Dover Beach Baby Queen"),
+                title: "Dover Beach",
+                artist: "Baby Queen"
+              },
+              {
+                id: generateId("Don't Delete the Kisses Wolf Alice"),
+                title: "Don't Delete the Kisses",
+                artist: "Wolf Alice"
+              },
+            ]
+          },
+          {
+           episodeTitle: "Crush",
+           song: [
+              {
+                id: generateId("Sappho Frankie Cosmos"),
+                title: "Sappho",
+                artist: "Frankie Cosmos"
+              },
+              {
+                id: generateId("Girls Marie Ulven"),
+                title: "Girls",
+                artist: "Marie Ulven"
+              },
+              {
+                id: generateId("Dance with Me Beabadoobee"),
+                title: "Dance with Me",
+                artist: "Beabadoobee"
+              },
+              {
+                id: generateId("Why Am I Like This? Orla Gartland"),
+                title: "Why Am I Like This?",
+                artist: "Orla Gartland"
+              },
+           ] 
+          },
+          {
+            episodeTitle: "Kiss",
+            song: [
+              {
+                id: generateId("My Own Person Smoothboi Ezra"),
+                title: "My Own Person",
+                artist: "Smoothboi Ezra"
+              },
+              {
+                id: generateId("Telephone Waterparks"),
+                title: "Telephone",
+                artist: "Waterparks"
+              },
+              {
+                id: generateId("LUCID Rina Sawayama"),
+                title: "LUCID",
+                artist: "Rina Sawayama"
+              },
+              {
+                id: generateId("Clearest Blue Chvrches"),
+                title: "Clearest Blue",
+                artist: "Chvrches"
+              },
+              {
+                id: generateId("Alaska (Toby Green Remix) Maggie Rogers"),
+                title: "Alaska (Toby Green Remix)",
+                artist: "Maggie Rogers"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Secret",
+            song: [
+              {
+                id: generateId("kiss " + AdiescarChase_Name),
+                title: "Kiss",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("What's It Gonna Be? Shura" ),
+                title: "What's It Gonna Be?",
+                artist: "Shura"
+              },
+              {
+                id: generateId("possibillities " + AdiescarChase_Name),
+                title: "Possibillities",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("heart flor" ),
+                title: "heart",
+                artist: "flor"
+              },
+              {
+                id: generateId("clash " + AdiescarChase_Name),
+                title: "Clash",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("the lads " + AdiescarChase_Name),
+                title: "The Lads",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("rugby match " + AdiescarChase_Name),
+                title: "Rugby Match",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Wanna Go out Sometime " + AdiescarChase_Name),
+                title: "Wanna Go out Sometime",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Happy Complications " + AdiescarChase_Name),
+                title: "Happy Complications",
+                artist: AdiescarChase_Name
+              },
+            ],
+          },
+          {
+            episodeTitle: "Friend",
+            song: [
+              {
+                id: generateId("nothing else i could do ella jane"),
+                title: "nothing else i could do",
+                artist: "ella jane"
+              },
+              {
+                id: generateId("UrbanAngel1999 Thomas Headon"),
+                title: "UrbanAngel1999",
+                artist: "Thomas Headon"
+              },
+              {
+                id: generateId("If You Want To Beabadoobee"),
+                title: "If You Want To",
+                artist: "Beabadoobee"
+              },
+              {
+                id: generateId("Buzzkill Baby Queen"),
+                title: "Buzzkill",
+                artist: "Baby Queen"
+              },
+              {
+                id: generateId("Fever Dream Mxmtoon"),
+                title: "Fever Dream",
+                artist: "Mxmtoon"
+              },
+              {
+                id: generateId("Paper Mache World Matilda Mann"),
+                title: "Paper Mache World",
+                artist: "Matilda Mann"
+              },
+              {
+                id: generateId("I Want to Be with You Chloe Moriondo"),
+                title: "I Want to Be with You",
+                artist: "Chloe Moriondo"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Girls",
+            song: [
+              {
+                id: generateId("Exploration " + AdiescarChase_Name),
+                title: "Exploration",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Falling Leaves " + AdiescarChase_Name),
+                title: "Falling Leaves",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Knock Me Off My Feet SOAK"),
+                title: "Knock Me Off My Feet",
+                artist: "SOAK"
+              },
+              
+              {
+                id: generateId("Milkshakes " + AdiescarChase_Name),
+                title: "Milkshakes",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Happy Complications " + AdiescarChase_Name),
+                title: "Happy Complications",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Flirting With Her Sir Babygirl"),
+                title: "Flirting With Her",
+                artist: "Sir Babygirl"
+              },
+              {
+                id: generateId("Encore " + AdiescarChase_Name),
+                title: "Encore",
+                artist: AdiescarChase_Name
+              },
+            ]
+          },
+          {
+            episodeTitle: "Bully",
+            song: [
+              {
+                id: generateId("X " + AdiescarChase_Name),
+                title: "X",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("On the Move " + AdiescarChase_Name),
+                title: "On the Move",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Electricity " + AdiescarChase_Name),
+                title: "Electricity",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Tired  beabadoobee"),
+                title: "Tired",
+                artist: "beabadoobee"
+              },
+              {
+                id: generateId("Any Other Way Tomberlin"),
+                title: "Any Other Way",
+                artist: "Tomberlin"
+              },
+              {
+                id: generateId("Angst " + AdiescarChase_Name),
+                title: "Angst",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Smokey Eyes Lincoln"),
+                title: "Smokey Eyes",
+                artist: "Lincoln"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Boyfriend",
+            song: [
+               {
+                id: generateId("Falling Leaves " + AdiescarChase_Name),
+                title: "Falling Leaves",
+                artist: AdiescarChase_Name
+              },       
+              {
+                id: generateId("Our Window Noah & The Whale"),
+                title: "Our Window",
+                artist: "Noah & The Whale"
+              },
+              {
+                id: generateId("Sports Day " + AdiescarChase_Name),
+                title: "Sports Day",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Because I Love You Montagaine"),
+                title: "Because I Love You",
+                artist: "Montagaine"
+              },
+              {
+                id: generateId(Heartstopper_Label + " " + AdiescarChase_Name),
+                title: Heartstopper_Label,
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("Moment In The Sun Sunflower Bean"),
+                title: "Moment In The Sun",
+                artist: "Sunflower Bean"
+              },
+              {
+                id: generateId("Electricity " + AdiescarChase_Name),
+                title: "Electricity",
+                artist: AdiescarChase_Name
+              },
+              {
+                id: generateId("I Belong In Your Arms Chairlift"),
+                title: "I Belong In Your Arms",
+                artist: "Chairlift"
+              },
+            ]
+          }
+        ]
       },
       {
         id: "heartstopper-season-2-sountrack",
@@ -30557,6 +31132,353 @@ tags: ["drama", "Romance", "lgbtq", "school"],
         imgUrl: "https://atthemoviesshop.com/cdn/shop/files/MOVATM462-Cover_720x.webp?v=1787218448",
         noImage: false,
         noSeason: 2,
+        songs: [
+          {
+            episodeTitle: "Out",
+            song: [
+              {
+                id: generateId("Shatter Maggie Rogers"),
+                title: "Shatter",
+                artist: "Maggie Rogers"
+              },
+              {
+                id: generateId("Out of My League Fitz and The Tantrums"),
+                title: "Out of My League",
+                artist: "Fitz and The Tantrums"
+              },
+              {
+                id: generateId("Pressure to Party Julia Jacklin"),
+                title: "Pressure to Party",
+                artist: "Julia Jacklin"
+              },
+              {
+                id: generateId("The Beach Wolf Alice"),
+                title: "The Beach",
+                artist: "Wolf Alice"
+              },
+              {
+                id: generateId("Gold Saint Joan"),
+                title: "Gold",
+                artist: "Saint Joan"
+              },
+              {
+                id: generateId("See it all Mona Rue"),
+                title: "See it all",
+                artist: "Mona Rue"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Family",
+            song: [
+              {
+                id: generateId("coming of age mxmtoon"),
+                title: "coming of age",
+                artist: "mxmtoon"
+              },
+              {
+                id: generateId("Paradise Carmody"),
+                title: "Paradise",
+                artist: "Carmody"
+              },
+              {
+                id: generateId("welcome to the sidelines amy michelle"),
+                title: "welcome to the sidelines",
+                artist: "amy michelle"
+              },
+              {
+                id: generateId("You Wouldn't Like Me Tegan and Sara"),
+                title: "You Wouldn't Like Me",
+                artist: "Tegan and Sara"
+              },
+              {
+                id: generateId("Retrospect Vistas"),
+                title: "Retrospect",
+                artist: "Vistas"
+              },
+              {
+                id: generateId("Paradise Kenny G"),
+                title: "Paradise",
+                artist: "Kenny G"
+              },   
+            ]
+          },
+          {
+            episodeTitle: "Promise",
+            song: [
+                 {
+                   id: generateId("Retrospect Vistas"),
+                   title: "Retrospect",
+                   artist: "Vistas"
+                 },
+                 {
+                   id: generateId("School Trip Adiescar Chase"),
+                   title: "School Trip",
+                   artist: "Adiescar Chase"
+                 },
+                 {
+                   id: generateId("Things Will Be Fine (Bratty Remix) Metronomy, Bratty"),
+                   title: "Things Will Be Fine (Bratty Remix)",
+                   artist: "Metronomy, Bratty"
+                 },
+                 {
+                   id: generateId("The Sound The 1975"),
+                   title: "The Sound",
+                   artist: "The 1975"
+                 },
+                 {
+                   id: generateId("I Think Ur Rlly Cool carpetgarden"),
+                   title: "I Think Ur Rlly Cool",
+                   artist: "carpetgarden"
+                 },
+                 {
+                   id: generateId("Le temps de l'amour - Stereo Mix Francoise Hardy"),
+                   title: "Le temps de l'amour - Stereo Mix",
+                   artist: "Francoise Hardy"
+                 },
+                 {
+                   id: generateId("Kiss Ur Face Forever Orla Gartland"),
+                   title: "Kiss Ur Face Forever",
+                   artist: "Orla Gartland"
+                 },
+                 {
+                   id: generateId("foreplay siouxxie sixxsta"),
+                   title: "foreplay",
+                   artist: "siouxxie sixxsta"
+                 },
+                 {
+                   id: generateId("Lovesong beabadoobee"),
+                   title: "Lovesong",
+                   artist: "beabadoobee"
+                 },
+           ]
+          },
+          {
+            episodeTitle: "Challenge",
+            song: [
+              {
+                id: generateId("Obsessed Hatchie"),
+                title: "Obsessed",
+                artist: "Hatchie"
+              },
+              {
+                id: generateId("School Trip Adiescar Chase"),
+                title: "School Trip",
+                artist: "Adiescar Chase"
+              },
+              {
+                id: generateId("Trésor Hervé"),
+                title: "Trésor",
+                artist: "Hervé"
+              },
+              {
+                id: generateId("Un peu plus souvent Alexia Gredy"),
+                title: "Un peu plus souvent",
+                artist: "Alexia Gredy"
+              },
+              {
+                id: generateId("All That Mattered Adiescar Chase"),
+                title: "All That Mattered",
+                artist: "Adiescar Chase"
+              },
+              {
+                id: generateId("mona lisa mxmtoon"),
+                title: "mona lisa",
+                artist: "mxmtoon"
+              },
+              {
+                id: generateId("Freak Out Miya Folick"),
+                title: "Freak Out",
+                artist: "Miya Folick"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Heat",
+            song: [
+              {
+                id: generateId("Nobody Really Cares Baby Queen"),
+                title: "Nobody Really Cares",
+                artist: "Baby Queen"
+              },
+              {
+                id: generateId("Doesn't Matter Christine and the Queens"),
+                title: "Doesn't Matter",
+                artist: "Christine and the Queens"
+              },
+              {
+                id: generateId("Fall In Love With A Girl (feat. Orla Gartland) Cavetown"),
+                title: "Fall In Love With A Girl (feat. Orla Gartland)",
+                artist: "Cavetown"
+              },
+              {
+                id: generateId("Never Be the Same Gabrielle Aplin"),
+                title: "Never Be the Same",
+                artist: "Gabrielle Aplin"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Truth / Dare",
+            song: [
+              {
+                id: generateId("On était beau Louane"),
+                title: "On était beau",
+                artist: "Louane"
+              },
+              {
+                id: generateId("He Doesn't Know Me Adiescar Chase"),
+                title: "He Doesn't Know Me",
+                artist: "Adiescar Chase"
+              },
+              {
+                id: generateId("Bros Wolf Alice"),
+                title: "Bros",
+                artist: "Wolf Alice"
+              },
+              {
+                id: generateId("3D Feelings Alfie Templeman"),
+                title: "3D Feelings",
+                artist: "Alfie Templeman"
+              },
+              {
+                id: generateId("Then It All Goes Away Dayglow"),
+                title: "Then It All Goes Away",
+                artist: "Dayglow"
+              },
+              {
+                id: generateId("Hot & Heavy Lucy Dacus"),
+                title: "Hot & Heavy",
+                artist: "Lucy Dacus"
+              },
+              {
+                id: generateId("Pretty Girl Lie Baby Queen"),
+                title: "Pretty Girl Lie",
+                artist: "Baby Queen"
+              },
+              {
+                id: generateId("I'm Bi Actually Adiescar Chase"),
+                title: "I'm Bi Actually",
+                artist: "Adiescar Chase"
+              },
+              {
+                id: generateId("Out Adiescar Chase"),
+                title: "Out",
+                artist: "Adiescar Chase"
+              },
+              {
+                id: generateId("Deep End Holly Humberstone"),
+                title: "Deep End",
+                artist: "Holly Humberstone"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Sorry",
+            song: [
+                {
+                   id: generateId("We Can Be Anything Baby Queen"),
+                   title: "We Can Be Anything",
+                   artist: "Baby Queen"
+                 },
+                 {
+                   id: generateId("Misperceptions Adiescar Chase"),
+                   title: "Misperceptions",
+                   artist: "Adiescar Chase"
+                 },
+                 {
+                   id: generateId("People Watching Conan Gray"),
+                   title: "People Watching",
+                   artist: "Conan Gray"
+                 },
+                 {
+                   id: generateId("Cry! Caroline Rose"),
+                   title: "Cry!",
+                   artist: "Caroline Rose"
+                 },
+                 {
+                   id: generateId("Crush Culture Conan Gray"),
+                   title: "Crush Culture",
+                   artist: "Conan Gray"
+                 },
+                 {
+                   id: generateId("Skin Carmody"),
+                   title: "Skin",
+                   artist: "Carmody"
+                 },
+                 {
+                   id: generateId("Sorry Adiescar Chase"),
+                   title: "Sorry",
+                   artist: "Adiescar Chase"
+                 },
+                 {
+                   id: generateId("Blush Wolf Alice"),
+                   title: "Blush",
+                   artist: "Wolf Alice"
+                 },
+                 {
+                   id: generateId("What's Going On Marvin Gaye"),
+                   title: "What's Going On",
+                   artist: "Marvin Gaye"
+                 },
+            ]
+          },
+          {
+            episodeTitle: "Perfect",
+            song: [
+              {
+                id: generateId("Colours Of You Baby Queen"),
+                title: "Colours Of You",
+                artist: "Baby Queen"
+              },
+              {
+                id: generateId("Run Away With Me (ASTR Remix) Carly Rae Jepsen"),
+                title: "Run Away With Me (ASTR Remix)",
+                artist: "Carly Rae Jepsen"
+              },
+              {
+                id: generateId("Prom Adiescar Chase"),
+                title: "Prom",
+                artist: "Adiescar Chase"
+              },
+              {
+                id: generateId("Young Neon Capital, Kinck"),
+                title: "Young",
+                artist: "Neon Capital, Kinck"
+              },
+              {
+                id: generateId("Just Like Heaven Baby Queen"),
+                title: "Just Like Heaven",
+                artist: "Baby Queen"
+              },
+              {
+                id: generateId("All The Things Baby Queen"),
+                title: "All The Things",
+                artist: "Baby Queen"
+              },
+              {
+                id: generateId("seven Taylor Swift"),
+                title: "seven",
+                artist: "Taylor Swift"
+              },
+              {
+                id: generateId("ur so pretty Wasia Project"),
+                title: "ur so pretty",
+                artist: "Wasia Project"
+              },
+              {
+                id: generateId("All the Things Dual Core"),
+                title: "All the Things",
+                artist: "Dual Core"
+              },
+              {
+                id: generateId("Run Away With Me Carly Rae Jepsen"),
+                title: "Run Away With Me",
+                artist: "Carly Rae Jepsen"
+              },
+            ]
+          }
+        ]
       },
       {
         id: "heartstopper-season-3-sountrack",
@@ -30564,6 +31486,348 @@ tags: ["drama", "Romance", "lgbtq", "school"],
         imgUrl: "https://atthemoviesshop.com/cdn/shop/files/MOVATM463-Cover_720x.webp?v=1787218456",
         noImage: false,
         noSeason: 3,
+        songs: [
+          {
+            episodeTitle: "Love",
+            song: [
+              {
+                 id: generateId("the way things go beabadoobee"),
+                 title: "the way things go",
+                 artist: "beabadoobee"
+               },
+               {
+                 id: generateId("The Way Things Go (Instrumental) beabadoobee"),
+                 title: "The Way Things Go (Instrumental)",
+                 artist: "beabadoobee"
+               },
+               {
+                 id: generateId("It’s Euphoric Georgia"),
+                 title: "It’s Euphoric",
+                 artist: "Georgia"
+               },
+               {
+                 id: generateId("Paradise Calling Birdy"),
+                 title: "Paradise Calling",
+                 artist: "Birdy"
+               },
+               {
+                 id: generateId("Happy, Healthy, Well-Adjusted Max Bennett Kelly"),
+                 title: "Happy, Healthy, Well-Adjusted",
+                 artist: "Max Bennett Kelly"
+               },
+               {
+                 id: generateId("a letter to myself at 17 Baby Queen"),
+                 title: "a letter to myself at 17",
+                 artist: "Baby Queen"
+               },
+               {
+                 id: generateId("Superinlove (Roll Credits) Max Bennett Kelly"),
+                 title: "Superinlove (Roll Credits)",
+                 artist: "Max Bennett Kelly"
+               },
+               {
+                 id: generateId("Duet Frankie Cosmos"),
+                 title: "Duet",
+                 artist: "Frankie Cosmos"
+               },
+               {
+                 id: generateId("Best Day of My Life (Instrumental) Tom Odell"),
+                 title: "Best Day of My Life (Instrumental)",
+                 artist: "Tom Odell"
+               },
+               {
+                 id: generateId("Best Day Of My Life Tom Odell"),
+                 title: "Best Day Of My Life",
+                 artist: "Tom Odell"
+               },
+            ]
+          },
+          {
+            episodeTitle: "Home",
+            song: [
+              {
+                id: generateId("It Gets Better (Live @ Middle Farm) Martin Luke Brown"),
+                title: "It Gets Better (Live @ Middle Farm)",
+                artist: "Martin Luke Brown"
+              },
+              {
+                id: generateId("I’m Not Perfect (But I’m Trying) Rachel Chinouriri"),
+                title: "I’m Not Perfect (But I’m Trying)",
+                artist: "Rachel Chinouriri"
+              },
+              {
+                id: generateId("Shell Ethan Tasch"),
+                title: "Shell",
+                artist: "Ethan Tasch"
+              },
+              {
+                id: generateId("Abigail Frankie Cosmos"),
+                title: "Abigail",
+                artist: "Frankie Cosmos"
+              },
+              {
+                id: generateId("Vertigo Griff"),
+                title: "Vertigo",
+                artist: "Griff"
+              },
+              {
+                id: generateId("The Rightful Heir Trilogy"),
+                title: "The Rightful Heir",
+                artist: "Trilogy"
+              },
+              {
+                id: generateId("My Vine Wasia Project"),
+                title: "My Vine",
+                artist: "Wasia Project"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Talk",
+            song: [
+                {
+                  id: generateId("Car Park Nieve Ella"),
+                  title: "Car Park",
+                  artist: "Nieve Ella"
+                },
+                {
+                  id: generateId("Pretty Boy Leon"),
+                  title: "Pretty Boy",
+                  artist: "Leon"
+                },
+                {
+                  id: generateId("Genesis Grimes"),
+                  title: "Genesis",
+                  artist: "Grimes"
+                },
+                {
+                  id: generateId("One That Got Away MUNA"),
+                  title: "One That Got Away",
+                  artist: "MUNA"
+                },
+                {
+                  id: generateId("complex (demo) Katie Gregson-MacLeod"),
+                  title: "complex (demo)",
+                  artist: "Katie Gregson-MacLeod"
+                },
+            ]
+          },
+          {
+            episodeTitle: "Journey",
+            song: [
+                {
+                  id: generateId("I Spend Too Much Time in My Room [Instrumental version] The Band CAMINO"),
+                  title: "I Spend Too Much Time in My Room [Instrumental version]",
+                  artist: "The Band CAMINO"
+                },
+                {
+                  id: generateId("Black Friday Tom Odell"),
+                  title: "Black Friday",
+                  artist: "Tom Odell"
+                },
+                {
+                  id: generateId("BLUE Billie Eilish"),
+                  title: "BLUE",
+                  artist: "Billie Eilish"
+                },
+                {
+                  id: generateId("I Wanna Know The Hunna"),
+                  title: "I Wanna Know",
+                  artist: "The Hunna"
+                },
+                {
+                  id: generateId("Wide Eyes and Halos The Reytons"),
+                  title: "Wide Eyes and Halos",
+                  artist: "The Reytons"
+                },
+                {
+                  id: generateId("Liquor & Cigarettes (feat. ArrDee) Chase & Status, Hedex, ArrDee"),
+                  title: "Liquor & Cigarettes (feat. ArrDee)",
+                  artist: "Chase & Status, Hedex, ArrDee"
+                },
+                {
+                  id: generateId("darkwave sabbat siouxxie sixxsta"),
+                  title: "darkwave sabbat",
+                  artist: "siouxxie sixxsta"
+                },
+                {
+                  id: generateId("leavemealone (Nia Archives Remix) Fred again.., Baby Keem"),
+                  title: "leavemealone (Nia Archives Remix)",
+                  artist: "Fred again.., Baby Keem"
+                },
+                {
+                  id: generateId("Witchcraft Pendulum"),
+                  title: "Witchcraft",
+                  artist: "Pendulum"
+                },
+                {
+                  id: generateId("Wish on an Eyelash Mallrat"),
+                  title: "Wish on an Eyelash",
+                  artist: "Mallrat"
+                },      
+            ]
+          },
+          {
+            episodeTitle: "Winter",
+            song: [
+                {
+                  id: generateId("That Was the Worst Christmas Ever! Sufjan Stevens"),
+                  title: "That Was the Worst Christmas Ever!",
+                  artist: "Sufjan Stevens"
+                },
+                {
+                  id: generateId("Are You Ok? Wasuremono"),
+                  title: "Are You Ok?",
+                  artist: "Wasuremono"
+                },
+                {
+                  id: generateId("Bruises off the Peach Ryan Beatty"),
+                  title: "Bruises off the Peach",
+                  artist: "Ryan Beatty"
+                },
+                {
+                  id: generateId("So Clear Miya Folick"),
+                  title: "So Clear",
+                  artist: "Miya Folick"
+                },
+                {
+                  id: generateId("Too Much Time Together San Cisco"),
+                  title: "Too Much Time Together",
+                  artist: "San Cisco"
+                },
+                {
+                  id: generateId("Enjoy Your Life Romy"),
+                  title: "Enjoy Your Life",
+                  artist: "Romy"
+                },
+                {
+                  id: generateId("Rush Troye Sivan"),
+                  title: "Rush",
+                  artist: "Troye Sivan"
+                },
+                {
+                  id: generateId("Devotion Arlo Parks"),
+                  title: "Devotion",
+                  artist: "Arlo Parks"
+                },
+                {
+                  id: generateId("Loveher Romy"),
+                  title: "Loveher",
+                  artist: "Romy"
+                },
+                {
+                  id: generateId("In My Head Nell Mescal"),
+                  title: "In My Head",
+                  artist: "Nell Mescal"
+                },       
+              ]
+          },
+          {
+            episodeTitle: "Body",
+            song: [
+              {
+                id: generateId("I Used To Be Fun Teen Jesus and the Jean Teasers"),
+                title: "I Used To Be Fun",
+                artist: "Teen Jesus and the Jean Teasers"
+              },
+              {
+                id: generateId("A Young Understanding Sundara Karma"),
+                title: "A Young Understanding",
+                artist: "Sundara Karma"
+              },
+              {
+                id: generateId("Just Stay For Once Imani Graham"),
+                title: "Just Stay For Once",
+                artist: "Imani Graham"
+              },
+              {
+                id: generateId("good 4 u Olivia Rodrigo"),
+                title: "good 4 u",
+                artist: "Olivia Rodrigo"
+              },
+              {
+                id: generateId("sad disco mxmtoon"),
+                title: "sad disco",
+                artist: "mxmtoon"
+              },
+              {
+                id: generateId("A Running Start Sufjan Stevens"),
+                title: "A Running Start",
+                artist: "Sufjan Stevens"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Together",
+            song: [
+              {
+                id: generateId("Dive Olivia Dean"),
+                title: "Dive",
+                artist: "Olivia Dean"
+              },
+              {
+                id: generateId("Pegasus (ft. Phoebe Bridgers) Arlo Parks, Phoebe Bridgers"),
+                title: "Pegasus (ft. Phoebe Bridgers)",
+                artist: "Arlo Parks, Phoebe Bridgers"
+              },
+              {
+                id: generateId("Heartbreaker Birdy"),
+                title: "Heartbreaker",
+                artist: "Birdy"
+              },
+              {
+                id: generateId("The Most Beautiful Thing Thomas Headon"),
+                title: "The Most Beautiful Thing",
+                artist: "Thomas Headon"
+              },
+              {
+                id: generateId("Ode to a Conversation Stuck in Your Throat Del Water Gap"),
+                title: "Ode to a Conversation Stuck in Your Throat",
+                artist: "Del Water Gap"
+              },
+            ]
+          },
+          {
+            episodeTitle: "Apart",
+            song: [
+                 {
+                   id: generateId("Love You flowerovlove"),
+                   title: "Love You",
+                   artist: "flowerovlove"
+                 },
+                 {
+                   id: generateId("Right Here, For Now Bakar"),
+                   title: "Right Here, For Now",
+                   artist: "Bakar"
+                 },
+                 {
+                   id: generateId("Close One FIZZ"),
+                   title: "Close One",
+                   artist: "FIZZ"
+                 },
+                 {
+                   id: generateId("Joe Joesef"),
+                   title: "Joe",
+                   artist: "Joesef"
+                 },
+                 {
+                   id: generateId("A Good Thing Claud"),
+                   title: "A Good Thing",
+                   artist: "Claud"
+                 },
+                 {
+                   id: generateId("The Outsiders Max Bennett Kelly"),
+                   title: "The Outsiders",
+                   artist: "Max Bennett Kelly"
+                 },
+                 {
+                   id: generateId("Million Little Reasons Oscar Lang"),
+                   title: "Million Little Reasons",
+                   artist: "Oscar Lang"
+                 },
+            ]
+          }
+        ],
       },
     ],
     creator: ["Alice Oseman"],

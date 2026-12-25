@@ -50,7 +50,7 @@ function Season({ season, genre, slug }: Props) {
   }, [episodeBreakdownList, selectedEpisode]);
 
   return (
-    <main className="flex flex-col justify-center items-center text-[#d1c3e3] w-full">
+    <main className="flex flex-col items-center text-[#d1c3e3] w-full">
                 <article className="w-full p-1 flex flex-col">            
                     <h1 className="text-4xl">{season.title}</h1>
                     <section className=" flex flex-col-reverse md:flex-row  w-full pl-2">
